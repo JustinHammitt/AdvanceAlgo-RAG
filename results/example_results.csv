@@ -1,0 +1,157 @@
+﻿question,references,model,method,chunk_limit,context_budget,evidence_recall,precision,completeness,context_tokens,exact_match,answer_f1,no_query_match,preprocessing_ms,retrieval_ms,prediction,generation_status,generation_error,selected_spans,prompt
+Which scientist developed the theory of general relativity?,"[""Albert Einstein"", ""Einstein""]",qwen3.8:27b,Query-Anchored,128,512,1.0,0.5434782608695652,1,46,1.0,1.0,False,0.0,0.18662300135474652,Albert Einstein,complete,,"[{""document_id"": 0, ""start_token"": 0, ""end_token"": 21, ""start_char"": 0, ""end_char"": 139, ""text"": ""albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern"", ""matched_terms"": [""developed"", ""relativity"", ""theory""], ""relevance_score"": 0.46285714285714286, ""token_count"": 21}, {""document_id"": 0, ""start_token"": 21, ""end_token"": 46, ""start_char"": 140, ""end_char"": 316, ""text"": ""physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics"", ""matched_terms"": [""general"", ""relativity"", ""theory""], ""relevance_score"": 0.45599999999999996, ""token_count"": 25}]","Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.
+
+Context:
+albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern
+physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics
+
+Question: Which scientist developed the theory of general relativity?
+Answer:"
+Which scientist developed the theory of general relativity?,"[""Albert Einstein"", ""Einstein""]",qwen3.8:27b,Fixed-Size,128,512,1.0,0.5434782608695652,1,46,1.0,1.0,False,0.02610099909361452,0.023779997718520463,Albert Einstein,complete,,"[{""document_id"": 0, ""start_token"": 0, ""end_token"": 46, ""start_char"": 0, ""end_char"": 316, ""text"": ""albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics"", ""matched_terms"": [""developed"", ""general"", ""relativity"", ""theory""], ""relevance_score"": 0.5991304347826086, ""token_count"": 46}]","Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.
+
+Context:
+albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics
+
+Question: Which scientist developed the theory of general relativity?
+Answer:"
+Which scientist developed the theory of general relativity?,"[""Albert Einstein"", ""Einstein""]",qwen3.8:27b,Adaptive-Chunking,128,512,1.0,0.5434782608695652,1,46,1.0,1.0,False,2454.0770160092507,0.02728999243117869,Albert Einstein,complete,,"[{""document_id"": 0, ""start_token"": 0, ""end_token"": 46, ""start_char"": 0, ""end_char"": 316, ""text"": ""albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics"", ""matched_terms"": [""developed"", ""general"", ""relativity"", ""theory""], ""relevance_score"": 0.5991304347826086, ""token_count"": 46}]","Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.
+
+Context:
+albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics
+
+Question: Which scientist developed the theory of general relativity?
+Answer:"
+Which scientist developed the theory of general relativity?,"[""Albert Einstein"", ""Einstein""]",qwen3.8:27b,Query-Anchored,128,1024,1.0,0.5434782608695652,1,46,1.0,1.0,False,0.0,0.11275199358351529,Albert Einstein,complete,,"[{""document_id"": 0, ""start_token"": 0, ""end_token"": 21, ""start_char"": 0, ""end_char"": 139, ""text"": ""albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern"", ""matched_terms"": [""developed"", ""relativity"", ""theory""], ""relevance_score"": 0.46285714285714286, ""token_count"": 21}, {""document_id"": 0, ""start_token"": 21, ""end_token"": 46, ""start_char"": 140, ""end_char"": 316, ""text"": ""physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics"", ""matched_terms"": [""general"", ""relativity"", ""theory""], ""relevance_score"": 0.45599999999999996, ""token_count"": 25}]","Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.
+
+Context:
+albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern
+physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics
+
+Question: Which scientist developed the theory of general relativity?
+Answer:"
+Which scientist developed the theory of general relativity?,"[""Albert Einstein"", ""Einstein""]",qwen3.8:27b,Fixed-Size,128,1024,1.0,0.5434782608695652,1,46,1.0,1.0,False,0.01906100078485906,0.01361999602522701,Albert Einstein,complete,,"[{""document_id"": 0, ""start_token"": 0, ""end_token"": 46, ""start_char"": 0, ""end_char"": 316, ""text"": ""albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics"", ""matched_terms"": [""developed"", ""general"", ""relativity"", ""theory""], ""relevance_score"": 0.5991304347826086, ""token_count"": 46}]","Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.
+
+Context:
+albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics
+
+Question: Which scientist developed the theory of general relativity?
+Answer:"
+Which scientist developed the theory of general relativity?,"[""Albert Einstein"", ""Einstein""]",qwen3.8:27b,Adaptive-Chunking,128,1024,1.0,0.5434782608695652,1,46,1.0,1.0,False,0.006560992915183306,0.012200005585327744,Albert Einstein,complete,,"[{""document_id"": 0, ""start_token"": 0, ""end_token"": 46, ""start_char"": 0, ""end_char"": 316, ""text"": ""albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics"", ""matched_terms"": [""developed"", ""general"", ""relativity"", ""theory""], ""relevance_score"": 0.5991304347826086, ""token_count"": 46}]","Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.
+
+Context:
+albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics
+
+Question: Which scientist developed the theory of general relativity?
+Answer:"
+Which scientist developed the theory of general relativity?,"[""Albert Einstein"", ""Einstein""]",qwen3.8:27b,Query-Anchored,256,512,1.0,0.5434782608695652,1,46,1.0,1.0,False,0.0,0.08389100548811257,Albert Einstein,complete,,"[{""document_id"": 0, ""start_token"": 0, ""end_token"": 21, ""start_char"": 0, ""end_char"": 139, ""text"": ""albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern"", ""matched_terms"": [""developed"", ""relativity"", ""theory""], ""relevance_score"": 0.46285714285714286, ""token_count"": 21}, {""document_id"": 0, ""start_token"": 21, ""end_token"": 46, ""start_char"": 140, ""end_char"": 316, ""text"": ""physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics"", ""matched_terms"": [""general"", ""relativity"", ""theory""], ""relevance_score"": 0.45599999999999996, ""token_count"": 25}]","Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.
+
+Context:
+albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern
+physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics
+
+Question: Which scientist developed the theory of general relativity?
+Answer:"
+Which scientist developed the theory of general relativity?,"[""Albert Einstein"", ""Einstein""]",qwen3.8:27b,Fixed-Size,256,512,1.0,0.5434782608695652,1,46,1.0,1.0,False,0.01768999209161848,0.012869990314356983,Albert Einstein,complete,,"[{""document_id"": 0, ""start_token"": 0, ""end_token"": 46, ""start_char"": 0, ""end_char"": 316, ""text"": ""albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics"", ""matched_terms"": [""developed"", ""general"", ""relativity"", ""theory""], ""relevance_score"": 0.5991304347826086, ""token_count"": 46}]","Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.
+
+Context:
+albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics
+
+Question: Which scientist developed the theory of general relativity?
+Answer:"
+Which scientist developed the theory of general relativity?,"[""Albert Einstein"", ""Einstein""]",qwen3.8:27b,Adaptive-Chunking,256,512,1.0,0.5434782608695652,1,46,1.0,1.0,False,0.5772989970864728,0.018060003640130162,Albert Einstein,complete,,"[{""document_id"": 0, ""start_token"": 0, ""end_token"": 46, ""start_char"": 0, ""end_char"": 316, ""text"": ""albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics"", ""matched_terms"": [""developed"", ""general"", ""relativity"", ""theory""], ""relevance_score"": 0.5991304347826086, ""token_count"": 46}]","Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.
+
+Context:
+albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics
+
+Question: Which scientist developed the theory of general relativity?
+Answer:"
+Which scientist developed the theory of general relativity?,"[""Albert Einstein"", ""Einstein""]",qwen3.8:27b,Query-Anchored,256,1024,1.0,0.5434782608695652,1,46,1.0,1.0,False,0.0,0.08933100616559386,Albert Einstein,complete,,"[{""document_id"": 0, ""start_token"": 0, ""end_token"": 21, ""start_char"": 0, ""end_char"": 139, ""text"": ""albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern"", ""matched_terms"": [""developed"", ""relativity"", ""theory""], ""relevance_score"": 0.46285714285714286, ""token_count"": 21}, {""document_id"": 0, ""start_token"": 21, ""end_token"": 46, ""start_char"": 140, ""end_char"": 316, ""text"": ""physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics"", ""matched_terms"": [""general"", ""relativity"", ""theory""], ""relevance_score"": 0.45599999999999996, ""token_count"": 25}]","Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.
+
+Context:
+albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern
+physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics
+
+Question: Which scientist developed the theory of general relativity?
+Answer:"
+Which scientist developed the theory of general relativity?,"[""Albert Einstein"", ""Einstein""]",qwen3.8:27b,Fixed-Size,256,1024,1.0,0.5434782608695652,1,46,1.0,1.0,False,0.017669997760094702,0.012940014130435884,Albert Einstein,complete,,"[{""document_id"": 0, ""start_token"": 0, ""end_token"": 46, ""start_char"": 0, ""end_char"": 316, ""text"": ""albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics"", ""matched_terms"": [""developed"", ""general"", ""relativity"", ""theory""], ""relevance_score"": 0.5991304347826086, ""token_count"": 46}]","Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.
+
+Context:
+albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics
+
+Question: Which scientist developed the theory of general relativity?
+Answer:"
+Which scientist developed the theory of general relativity?,"[""Albert Einstein"", ""Einstein""]",qwen3.8:27b,Adaptive-Chunking,256,1024,1.0,0.5434782608695652,1,46,1.0,1.0,False,0.004289991920813918,0.011069991160184145,Albert Einstein,complete,,"[{""document_id"": 0, ""start_token"": 0, ""end_token"": 46, ""start_char"": 0, ""end_char"": 316, ""text"": ""albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics"", ""matched_terms"": [""developed"", ""general"", ""relativity"", ""theory""], ""relevance_score"": 0.5991304347826086, ""token_count"": 46}]","Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.
+
+Context:
+albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics
+
+Question: Which scientist developed the theory of general relativity?
+Answer:"
+Which scientist developed the theory of general relativity?,"[""Albert Einstein"", ""Einstein""]",qwen3.8:27b,Query-Anchored,512,512,1.0,0.5434782608695652,1,46,1.0,1.0,False,0.0,0.08018100925255567,Albert Einstein,complete,,"[{""document_id"": 0, ""start_token"": 0, ""end_token"": 21, ""start_char"": 0, ""end_char"": 139, ""text"": ""albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern"", ""matched_terms"": [""developed"", ""relativity"", ""theory""], ""relevance_score"": 0.46285714285714286, ""token_count"": 21}, {""document_id"": 0, ""start_token"": 21, ""end_token"": 46, ""start_char"": 140, ""end_char"": 316, ""text"": ""physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics"", ""matched_terms"": [""general"", ""relativity"", ""theory""], ""relevance_score"": 0.45599999999999996, ""token_count"": 25}]","Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.
+
+Context:
+albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern
+physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics
+
+Question: Which scientist developed the theory of general relativity?
+Answer:"
+Which scientist developed the theory of general relativity?,"[""Albert Einstein"", ""Einstein""]",qwen3.8:27b,Fixed-Size,512,512,1.0,0.5434782608695652,1,46,1.0,1.0,False,0.016991005395539105,0.011690004612319171,Albert Einstein,complete,,"[{""document_id"": 0, ""start_token"": 0, ""end_token"": 46, ""start_char"": 0, ""end_char"": 316, ""text"": ""albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics"", ""matched_terms"": [""developed"", ""general"", ""relativity"", ""theory""], ""relevance_score"": 0.5991304347826086, ""token_count"": 46}]","Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.
+
+Context:
+albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics
+
+Question: Which scientist developed the theory of general relativity?
+Answer:"
+Which scientist developed the theory of general relativity?,"[""Albert Einstein"", ""Einstein""]",qwen3.8:27b,Adaptive-Chunking,512,512,1.0,0.5434782608695652,1,46,1.0,1.0,False,0.5496489902725443,0.017559999832883477,Albert Einstein,complete,,"[{""document_id"": 0, ""start_token"": 0, ""end_token"": 46, ""start_char"": 0, ""end_char"": 316, ""text"": ""albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics"", ""matched_terms"": [""developed"", ""general"", ""relativity"", ""theory""], ""relevance_score"": 0.5991304347826086, ""token_count"": 46}]","Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.
+
+Context:
+albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics
+
+Question: Which scientist developed the theory of general relativity?
+Answer:"
+Which scientist developed the theory of general relativity?,"[""Albert Einstein"", ""Einstein""]",qwen3.8:27b,Query-Anchored,512,1024,1.0,0.5434782608695652,1,46,1.0,1.0,False,0.0,0.08789100684225559,Albert Einstein,complete,,"[{""document_id"": 0, ""start_token"": 0, ""end_token"": 21, ""start_char"": 0, ""end_char"": 139, ""text"": ""albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern"", ""matched_terms"": [""developed"", ""relativity"", ""theory""], ""relevance_score"": 0.46285714285714286, ""token_count"": 21}, {""document_id"": 0, ""start_token"": 21, ""end_token"": 46, ""start_char"": 140, ""end_char"": 316, ""text"": ""physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics"", ""matched_terms"": [""general"", ""relativity"", ""theory""], ""relevance_score"": 0.45599999999999996, ""token_count"": 25}]","Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.
+
+Context:
+albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern
+physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics
+
+Question: Which scientist developed the theory of general relativity?
+Answer:"
+Which scientist developed the theory of general relativity?,"[""Albert Einstein"", ""Einstein""]",qwen3.8:27b,Fixed-Size,512,1024,1.0,0.5434782608695652,1,46,1.0,1.0,False,0.017629994545131922,0.012329997844062746,Albert Einstein,complete,,"[{""document_id"": 0, ""start_token"": 0, ""end_token"": 46, ""start_char"": 0, ""end_char"": 316, ""text"": ""albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics"", ""matched_terms"": [""developed"", ""general"", ""relativity"", ""theory""], ""relevance_score"": 0.5991304347826086, ""token_count"": 46}]","Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.
+
+Context:
+albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics
+
+Question: Which scientist developed the theory of general relativity?
+Answer:"
+Which scientist developed the theory of general relativity?,"[""Albert Einstein"", ""Einstein""]",qwen3.8:27b,Adaptive-Chunking,512,1024,1.0,0.5434782608695652,1,46,1.0,1.0,False,0.003979992470704019,0.010510004358366132,Albert Einstein,complete,,"[{""document_id"": 0, ""start_token"": 0, ""end_token"": 46, ""start_char"": 0, ""end_char"": 316, ""text"": ""albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics"", ""matched_terms"": [""developed"", ""general"", ""relativity"", ""theory""], ""relevance_score"": 0.5991304347826086, ""token_count"": 46}]","Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.
+
+Context:
+albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics
+
+Question: Which scientist developed the theory of general relativity?
+Answer:"
+Which scientist developed the theory of general relativity?,"[""Albert Einstein"", ""Einstein""]",qwen3.8:27b,Query-Anchored,32,64,1.0,0.5434782608695652,1,46,1.0,1.0,False,0.0,0.07764199108351022,Albert Einstein,complete,,"[{""document_id"": 0, ""start_token"": 0, ""end_token"": 21, ""start_char"": 0, ""end_char"": 139, ""text"": ""albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern"", ""matched_terms"": [""developed"", ""relativity"", ""theory""], ""relevance_score"": 0.46285714285714286, ""token_count"": 21}, {""document_id"": 0, ""start_token"": 21, ""end_token"": 46, ""start_char"": 140, ""end_char"": 316, ""text"": ""physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics"", ""matched_terms"": [""general"", ""relativity"", ""theory""], ""relevance_score"": 0.45599999999999996, ""token_count"": 25}]","Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.
+
+Context:
+albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern
+physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics
+
+Question: Which scientist developed the theory of general relativity?
+Answer:"
+Which scientist developed the theory of general relativity?,"[""Albert Einstein"", ""Einstein""]",qwen3.8:27b,Fixed-Size,32,64,1.0,0.5434782608695652,1,46,1.0,1.0,False,0.017389989807270467,0.01558999065309763,Albert Einstein,complete,,"[{""document_id"": 0, ""start_token"": 0, ""end_token"": 32, ""start_char"": 0, ""end_char"": 216, ""text"": ""albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which"", ""matched_terms"": [""developed"", ""general"", ""relativity"", ""theory""], ""relevance_score"": 0.61625, ""token_count"": 32}, {""document_id"": 0, ""start_token"": 32, ""end_token"": 46, ""start_char"": 217, ""end_char"": 316, ""text"": ""describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics"", ""matched_terms"": [], ""relevance_score"": 0.0, ""token_count"": 14}]","Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.
+
+Context:
+albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which
+describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics
+
+Question: Which scientist developed the theory of general relativity?
+Answer:"
+Which scientist developed the theory of general relativity?,"[""Albert Einstein"", ""Einstein""]",qwen3.8:27b,Adaptive-Chunking,32,64,1.0,0.5434782608695652,1,46,1.0,1.0,False,1859.5431150024524,0.0318609963869676,Albert Einstein,complete,,"[{""document_id"": 0, ""start_token"": 0, ""end_token"": 32, ""start_char"": 0, ""end_char"": 216, ""text"": ""albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which"", ""matched_terms"": [""developed"", ""general"", ""relativity"", ""theory""], ""relevance_score"": 0.61625, ""token_count"": 32}, {""document_id"": 0, ""start_token"": 32, ""end_token"": 46, ""start_char"": 217, ""end_char"": 316, ""text"": ""describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics"", ""matched_terms"": [], ""relevance_score"": 0.0, ""token_count"": 14}]","Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.
+
+Context:
+albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which
+describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics
+
+Question: Which scientist developed the theory of general relativity?
+Answer:"

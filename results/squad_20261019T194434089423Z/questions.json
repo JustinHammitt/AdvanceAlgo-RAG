@@ -1,0 +1,6782 @@
+[
+  {
+    "id": "56d7270c0d65d214001983f5",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "How many touchdowns did Manning have at the end of the game?",
+    "answers": [
+      {
+        "answer_start": 75,
+        "text": "zero"
+      },
+      {
+        "answer_start": 75,
+        "text": "zero"
+      },
+      {
+        "answer_start": 75,
+        "text": "zero"
+      }
+    ],
+    "document_id": 52
+  },
+  {
+    "id": "56d2045de7d4791d009025f3",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "Who is the quarterback for the Panthers?",
+    "answers": [
+      {
+        "answer_start": 77,
+        "text": "Cam Newton"
+      },
+      {
+        "answer_start": 77,
+        "text": "Cam Newton"
+      },
+      {
+        "answer_start": 77,
+        "text": "Cam Newton"
+      }
+    ],
+    "document_id": 1
+  },
+  {
+    "id": "56be572b3aeaaa14008c9052",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "Who coached each Super Bowl 50 participant in their most recent Super Bowl appearance prior to Super Bowl 50?",
+    "answers": [
+      {
+        "answer_start": 636,
+        "text": "John Fox"
+      },
+      {
+        "answer_start": 636,
+        "text": "John Fox"
+      },
+      {
+        "answer_start": 641,
+        "text": "Fox"
+      }
+    ],
+    "document_id": 8
+  },
+  {
+    "id": "56be5523acb8001400a5032f",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "How much did it cost to build Levi's Stadium?",
+    "answers": [
+      {
+        "answer_start": 113,
+        "text": "$1.2 billion"
+      },
+      {
+        "answer_start": 113,
+        "text": "$1.2 billion"
+      },
+      {
+        "answer_start": 113,
+        "text": "$1.2 billion"
+      }
+    ],
+    "document_id": 7
+  },
+  {
+    "id": "56beb4343aeaaa14008c925b",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "How many points did the Panthers defense surrender?",
+    "answers": [
+      {
+        "answer_start": 34,
+        "text": "308"
+      },
+      {
+        "answer_start": 34,
+        "text": "308"
+      },
+      {
+        "answer_start": 34,
+        "text": "308"
+      }
+    ],
+    "document_id": 11
+  },
+  {
+    "id": "56bec4a33aeaaa14008c93b5",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "Who shared sideline reporting duties with Mark Malone?",
+    "answers": [
+      {
+        "answer_start": 156,
+        "text": "James Lofton"
+      },
+      {
+        "answer_start": 156,
+        "text": "James Lofton"
+      },
+      {
+        "answer_start": 156,
+        "text": "James Lofton and Mark Malone"
+      }
+    ],
+    "document_id": 39
+  },
+  {
+    "id": "56bec6ac3aeaaa14008c93fe",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "What did Lady Gaga sing?",
+    "answers": [
+      {
+        "answer_start": 69,
+        "text": "the national anthem"
+      },
+      {
+        "answer_start": 69,
+        "text": "the national anthem"
+      },
+      {
+        "answer_start": 73,
+        "text": "national anthem"
+      }
+    ],
+    "document_id": 43
+  },
+  {
+    "id": "56d704430d65d214001982e1",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "Prior to Manning, who was the oldest quarterback to play in a Super Bowl?",
+    "answers": [
+      {
+        "answer_start": 204,
+        "text": "John Elway"
+      },
+      {
+        "answer_start": 204,
+        "text": "John Elway"
+      },
+      {
+        "answer_start": 209,
+        "text": "Elway"
+      },
+      {
+        "answer_start": 209,
+        "text": "Elway"
+      }
+    ],
+    "document_id": 18
+  },
+  {
+    "id": "56d728a10d65d21400198413",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "How many yards was the pass on the first drive?",
+    "answers": [
+      {
+        "answer_start": 89,
+        "text": "18"
+      },
+      {
+        "answer_start": 89,
+        "text": "18"
+      },
+      {
+        "answer_start": 134,
+        "text": "22-yard"
+      }
+    ],
+    "document_id": 45
+  },
+  {
+    "id": "56be5523acb8001400a5032c",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "When was Levi's Stadium awarded the right to host Super Bowl 50?",
+    "answers": [
+      {
+        "answer_start": 3,
+        "text": "May 21, 2013"
+      },
+      {
+        "answer_start": 3,
+        "text": "May 21, 2013"
+      },
+      {
+        "answer_start": 3,
+        "text": "May 21, 2013,"
+      }
+    ],
+    "document_id": 7
+  },
+  {
+    "id": "56d723560d65d214001983ad",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "Paramount paid fo, 10 Cloverfield Lane and which other film trailer to be aired during the game?",
+    "answers": [
+      {
+        "answer_start": 295,
+        "text": "Teenage Mutant Ninja Turtles: Out of the Shadows"
+      },
+      {
+        "answer_start": 295,
+        "text": "Teenage Mutant Ninja Turtles: Out of the Shadows"
+      },
+      {
+        "answer_start": 295,
+        "text": "Teenage Mutant Ninja Turtles"
+      }
+    ],
+    "document_id": 38
+  },
+  {
+    "id": "56bec2013aeaaa14008c9374",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "On what game console was the CBS Sports app available?",
+    "answers": [
+      {
+        "answer_start": 108,
+        "text": "Xbox One"
+      },
+      {
+        "answer_start": 108,
+        "text": "Xbox One"
+      },
+      {
+        "answer_start": 108,
+        "text": "Xbox One"
+      }
+    ],
+    "document_id": 34
+  },
+  {
+    "id": "56d9b7dcdc89441400fdb740",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "What network aired Super Bowl 50?",
+    "answers": [
+      {
+        "answer_start": 48,
+        "text": "CBS"
+      },
+      {
+        "answer_start": 48,
+        "text": "CBS"
+      },
+      {
+        "answer_start": 48,
+        "text": "CBS"
+      }
+    ],
+    "document_id": 32
+  },
+  {
+    "id": "56d9943fdc89441400fdb577",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "When did the league go from 15 to 16 games in the regular season?",
+    "answers": [
+      {
+        "answer_start": 324,
+        "text": "1978."
+      },
+      {
+        "answer_start": 324,
+        "text": "1978"
+      },
+      {
+        "answer_start": 324,
+        "text": "1978"
+      }
+    ],
+    "document_id": 9
+  },
+  {
+    "id": "56d9b389dc89441400fdb6ed",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "How many people are likely to visit Justin Herman Plaza during the week of the Super Bowl?",
+    "answers": [
+      {
+        "answer_start": 292,
+        "text": "More than 1 million"
+      },
+      {
+        "answer_start": 292,
+        "text": "More than 1 million"
+      },
+      {
+        "answer_start": 302,
+        "text": "1 million"
+      }
+    ],
+    "document_id": 26
+  },
+  {
+    "id": "56d71ed50d65d2140019837c",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "Which television network aired the Super Bowl?",
+    "answers": [
+      {
+        "answer_start": 48,
+        "text": "CBS"
+      },
+      {
+        "answer_start": 48,
+        "text": "CBS"
+      },
+      {
+        "answer_start": 48,
+        "text": "CBS"
+      }
+    ],
+    "document_id": 32
+  },
+  {
+    "id": "56d20362e7d4791d009025e9",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "What team was the AFC champion?",
+    "answers": [
+      {
+        "answer_start": 177,
+        "text": "Denver Broncos"
+      },
+      {
+        "answer_start": 177,
+        "text": "Denver Broncos"
+      },
+      {
+        "answer_start": 177,
+        "text": "Denver Broncos"
+      }
+    ],
+    "document_id": 0
+  },
+  {
+    "id": "56bec5233aeaaa14008c93d0",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "Who handled play-by-play for the Denver radio market?",
+    "answers": [
+      {
+        "answer_start": 179,
+        "text": "Dave Logan"
+      },
+      {
+        "answer_start": 120,
+        "text": "KOA (850 AM) and KRFX (103.5 FM)"
+      },
+      {
+        "answer_start": 179,
+        "text": "Dave Logan"
+      }
+    ],
+    "document_id": 40
+  },
+  {
+    "id": "56d602631c85041400946edb",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "Who were special guests for the Super Bowl halftime show?",
+    "answers": [
+      {
+        "answer_start": 233,
+        "text": "Beyonc\u00e9 and Bruno Mars"
+      },
+      {
+        "answer_start": 233,
+        "text": "Beyonc\u00e9 and Bruno Mars"
+      },
+      {
+        "answer_start": 233,
+        "text": "Beyonc\u00e9 and Bruno Mars"
+      }
+    ],
+    "document_id": 3
+  },
+  {
+    "id": "56d7270c0d65d214001983f4",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "How many interceptions did Manning have at the end of the game?",
+    "answers": [
+      {
+        "answer_start": 54,
+        "text": "one"
+      },
+      {
+        "answer_start": 54,
+        "text": "one"
+      },
+      {
+        "answer_start": 54,
+        "text": "one"
+      }
+    ],
+    "document_id": 52
+  },
+  {
+    "id": "56becaf93aeaaa14008c9484",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "What player played in the Super Bowl after breaking his arm two weeks before?",
+    "answers": [
+      {
+        "answer_start": 1056,
+        "text": "Thomas Davis"
+      },
+      {
+        "answer_start": 1056,
+        "text": "Thomas Davis"
+      },
+      {
+        "answer_start": 1063,
+        "text": "Davis"
+      }
+    ],
+    "document_id": 52
+  },
+  {
+    "id": "56be4e1facb8001400a502f9",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "How many appearances have the Denver Broncos made in the Super Bowl?",
+    "answers": [
+      {
+        "answer_start": 467,
+        "text": "8"
+      },
+      {
+        "answer_start": 601,
+        "text": "eight"
+      },
+      {
+        "answer_start": 601,
+        "text": "eight"
+      }
+    ],
+    "document_id": 1
+  },
+  {
+    "id": "56d9c660dc89441400fdb7e8",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "Who sacked Newton a few plays after the challenge?",
+    "answers": [
+      {
+        "answer_start": 389,
+        "text": "Von Miller"
+      },
+      {
+        "answer_start": 389,
+        "text": "Von Miller"
+      },
+      {
+        "answer_start": 393,
+        "text": "Miller"
+      }
+    ],
+    "document_id": 46
+  },
+  {
+    "id": "56bebc383aeaaa14008c9320",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "When did sideline jackets and hats start to feature gold-trimmed logos?",
+    "answers": [
+      {
+        "answer_start": 290,
+        "text": "week 7"
+      },
+      {
+        "answer_start": 72,
+        "text": "2015"
+      },
+      {
+        "answer_start": 290,
+        "text": "week 7,"
+      }
+    ],
+    "document_id": 25
+  },
+  {
+    "id": "56d9a7addc89441400fdb6a8",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "What type of numeral did the latest Super Bowl use to designate the game number?",
+    "answers": [
+      {
+        "answer_start": 214,
+        "text": "Arabic"
+      },
+      {
+        "answer_start": 214,
+        "text": "Arabic numerals"
+      },
+      {
+        "answer_start": 214,
+        "text": "Arabic"
+      }
+    ],
+    "document_id": 24
+  },
+  {
+    "id": "56bf3c633aeaaa14008c9580",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "What is the name of San Francisco's stadium when looked at as a possibility for Super Bowl 50?",
+    "answers": [
+      {
+        "answer_start": 153,
+        "text": "Levi's Stadium"
+      },
+      {
+        "answer_start": 153,
+        "text": "Levi's Stadium"
+      },
+      {
+        "answer_start": 153,
+        "text": "Levi's Stadium."
+      }
+    ],
+    "document_id": 5
+  },
+  {
+    "id": "56bebbbf3aeaaa14008c9317",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "Who is the NFL's vice president of brand and creative?",
+    "answers": [
+      {
+        "answer_start": 339,
+        "text": "Jaime Weston"
+      },
+      {
+        "answer_start": 339,
+        "text": "Jaime Weston"
+      },
+      {
+        "answer_start": 345,
+        "text": "Weston"
+      }
+    ],
+    "document_id": 24
+  },
+  {
+    "id": "56bec4a33aeaaa14008c93b2",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "Who did play-by-play on Westwood One?",
+    "answers": [
+      {
+        "answer_start": 64,
+        "text": "Kevin Harlan"
+      },
+      {
+        "answer_start": 64,
+        "text": "Kevin Harlan"
+      },
+      {
+        "answer_start": 64,
+        "text": "Kevin Harlan"
+      }
+    ],
+    "document_id": 39
+  },
+  {
+    "id": "56d9c6e0dc89441400fdb7f4",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "How did Denver score at the end of the drive?",
+    "answers": [
+      {
+        "answer_start": 813,
+        "text": "field goal"
+      },
+      {
+        "answer_start": 813,
+        "text": "field goal"
+      },
+      {
+        "answer_start": 813,
+        "text": "field goal"
+      }
+    ],
+    "document_id": 47
+  },
+  {
+    "id": "56bf3a223aeaaa14008c9575",
+    "title": "Super_Bowl_50",
+    "split": "dev",
+    "question": "What injury did Thomas Davis suffer from repeatedly, for a total of three times, during his career?",
+    "answers": [
+      {
+        "answer_start": 103,
+        "text": "ACL tears"
+      },
+      {
+        "answer_start": 103,
+        "text": "ACL tears"
+      },
+      {
+        "answer_start": 103,
+        "text": "ACL"
+      }
+    ],
+    "document_id": 17
+  },
+  {
+    "id": "56e190bce3433e1400422fc9",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "What are the two simple word responses to a decision problem?",
+    "answers": [
+      {
+        "answer_start": 179,
+        "text": "yes or no"
+      },
+      {
+        "answer_start": 179,
+        "text": "yes or no"
+      },
+      {
+        "answer_start": 179,
+        "text": "yes or no"
+      }
+    ],
+    "document_id": 6
+  },
+  {
+    "id": "56e181d9e3433e1400422fa3",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "In the encoding of mathematical objects, what is the way in which integers are commonly expressed?",
+    "answers": [
+      {
+        "answer_start": 349,
+        "text": "binary notation"
+      },
+      {
+        "answer_start": 349,
+        "text": "binary notation"
+      },
+      {
+        "answer_start": 349,
+        "text": "binary notation"
+      }
+    ],
+    "document_id": 5
+  },
+  {
+    "id": "56e1c0f6cd28a01900c67b2e",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "Difficulty in establishing a framework for complexity classes can be caused by what variable?",
+    "answers": [
+      {
+        "answer_start": 40,
+        "text": "complicated definitions"
+      },
+      {
+        "answer_start": 40,
+        "text": "complicated definitions"
+      },
+      {
+        "answer_start": 52,
+        "text": "definitions"
+      }
+    ],
+    "document_id": 23
+  },
+  {
+    "id": "56e181d9e3433e1400422fa4",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "What is one way in which graphs can be encoded? ",
+    "answers": [
+      {
+        "answer_start": 411,
+        "text": "adjacency matrices"
+      },
+      {
+        "answer_start": 392,
+        "text": "directly via their adjacency matrices"
+      }
+    ],
+    "document_id": 5
+  },
+  {
+    "id": "56e1bd4acd28a01900c67afc",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "What expression is generally used to convey upper or lower bounds?",
+    "answers": [
+      {
+        "answer_start": 52,
+        "text": "big O notation"
+      },
+      {
+        "answer_start": 52,
+        "text": "big O notation"
+      },
+      {
+        "answer_start": 52,
+        "text": "big O notation"
+      }
+    ],
+    "document_id": 22
+  },
+  {
+    "id": "56e1bc3ae3433e1400423106",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "Which bound of time is more difficult to establish?",
+    "answers": [
+      {
+        "answer_start": 123,
+        "text": "lower bounds"
+      },
+      {
+        "answer_start": 597,
+        "text": "lower"
+      },
+      {
+        "answer_start": 597,
+        "text": "lower bounds"
+      }
+    ],
+    "document_id": 21
+  },
+  {
+    "id": "56e1ec83cd28a01900c67c0b",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "The integer factorization problem essentially seeks to determine if the value of of an input is less than what variable? ",
+    "answers": [
+      {
+        "answer_start": 224,
+        "text": "k"
+      },
+      {
+        "answer_start": 224,
+        "text": "k"
+      },
+      {
+        "answer_start": 224,
+        "text": "k"
+      }
+    ],
+    "document_id": 37
+  },
+  {
+    "id": "56e1b355e3433e14004230b1",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "What often affects or facilitates ease of analysis in computational problems?",
+    "answers": [
+      {
+        "answer_start": 76,
+        "text": "unusual resources"
+      },
+      {
+        "answer_start": 71,
+        "text": "more unusual resources"
+      },
+      {
+        "answer_start": 71,
+        "text": "more unusual resources"
+      }
+    ],
+    "document_id": 16
+  },
+  {
+    "id": "56e17644e3433e1400422f43",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "What field of computer science is primarily concerned with determining the likelihood of whether or not a problem can ultimately be solved using algorithms?",
+    "answers": [
+      {
+        "answer_start": 86,
+        "text": "computability theory"
+      },
+      {
+        "answer_start": 663,
+        "text": "computability theory"
+      },
+      {
+        "answer_start": 663,
+        "text": "computability theory"
+      }
+    ],
+    "document_id": 2
+  },
+  {
+    "id": "56e202e9e3433e1400423243",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "What complex measurements were defined by \"On the Computational Complexity of Algorithms\"?",
+    "answers": [
+      {
+        "answer_start": 265,
+        "text": "time and space"
+      },
+      {
+        "answer_start": 250,
+        "text": "definitions of time and space complexity"
+      },
+      {
+        "answer_start": 265,
+        "text": "time and space complexity"
+      }
+    ],
+    "document_id": 44
+  },
+  {
+    "id": "56e1c7e2cd28a01900c67b75",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "What is responsible for constraining P according to the time hierarchy theorem?",
+    "answers": [
+      {
+        "answer_start": 186,
+        "text": "EXPTIME"
+      },
+      {
+        "answer_start": 186,
+        "text": "EXPTIME"
+      },
+      {
+        "answer_start": 186,
+        "text": "EXPTIME"
+      }
+    ],
+    "document_id": 28
+  },
+  {
+    "id": "56e1dc62cd28a01900c67bca",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "What complexity class is characterized by a computational tasks and efficient algorithms?",
+    "answers": [
+      {
+        "answer_start": 21,
+        "text": "P"
+      },
+      {
+        "answer_start": 21,
+        "text": "P"
+      },
+      {
+        "answer_start": 21,
+        "text": "P"
+      }
+    ],
+    "document_id": 33
+  },
+  {
+    "id": "56e19557e3433e1400422ff0",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "What is the term for the set of all connected graphs related to this decision problem?",
+    "answers": [
+      {
+        "answer_start": 167,
+        "text": "formal language"
+      },
+      {
+        "answer_start": 163,
+        "text": "The formal language"
+      },
+      {
+        "answer_start": 163,
+        "text": "The formal language associated with this decision problem"
+      }
+    ],
+    "document_id": 7
+  },
+  {
+    "id": "56e1c0f6cd28a01900c67b2d",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "Complexity classes are generally classified into what?",
+    "answers": [
+      {
+        "answer_start": 90,
+        "text": "framework"
+      },
+      {
+        "answer_start": 90,
+        "text": "framework"
+      },
+      {
+        "answer_start": 90,
+        "text": "framework"
+      }
+    ],
+    "document_id": 23
+  },
+  {
+    "id": "56e181d9e3433e1400422fa0",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "In a computational problem, what can be described as a string over an alphabet?",
+    "answers": [
+      {
+        "answer_start": 43,
+        "text": "problem instance"
+      },
+      {
+        "answer_start": 41,
+        "text": "a problem instance"
+      },
+      {
+        "answer_start": 43,
+        "text": "problem instance"
+      }
+    ],
+    "document_id": 5
+  },
+  {
+    "id": "56e1dc62cd28a01900c67bce",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "In what theoretical machine is it confirmed that a problem in P belies membership in the NP class?",
+    "answers": [
+      {
+        "answer_start": 472,
+        "text": "Turing machines"
+      },
+      {
+        "answer_start": 458,
+        "text": "deterministic Turing machines"
+      },
+      {
+        "answer_start": 458,
+        "text": "deterministic Turing machines"
+      }
+    ],
+    "document_id": 33
+  },
+  {
+    "id": "56e1b754cd28a01900c67abd",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "A complexity resource can also be described as what other type of resource?",
+    "answers": [
+      {
+        "answer_start": 170,
+        "text": "computational resource"
+      },
+      {
+        "answer_start": 170,
+        "text": "computational"
+      },
+      {
+        "answer_start": 170,
+        "text": "computational"
+      }
+    ],
+    "document_id": 18
+  },
+  {
+    "id": "56e1ee4de3433e1400423214",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "What evidence between and among complexity classes would signify a theoretical watershed for complexity theory?",
+    "answers": [
+      {
+        "answer_start": 403,
+        "text": "Proving that any of these classes are unequal"
+      },
+      {
+        "answer_start": 403,
+        "text": "Proving that any of these classes are unequal"
+      },
+      {
+        "answer_start": 403,
+        "text": "Proving that any of these classes are unequal"
+      }
+    ],
+    "document_id": 38
+  },
+  {
+    "id": "56e1ee4de3433e1400423211",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "What is an expression that can be used to illustrate the suspected inequality of complexity classes?",
+    "answers": [
+      {
+        "answer_start": 102,
+        "text": "P \u2286 NP \u2286 PP \u2286 PSPACE"
+      },
+      {
+        "answer_start": 102,
+        "text": "P \u2286 NP \u2286 PP \u2286 PSPACE"
+      },
+      {
+        "answer_start": 102,
+        "text": "P \u2286 NP \u2286 PP \u2286 PSPACE"
+      }
+    ],
+    "document_id": 38
+  },
+  {
+    "id": "56e1bd4acd28a01900c67afd",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "What does a big O notation hide?",
+    "answers": [
+      {
+        "answer_start": 80,
+        "text": "constant factors and smaller terms"
+      },
+      {
+        "answer_start": 80,
+        "text": "constant factors and smaller terms"
+      },
+      {
+        "answer_start": 80,
+        "text": "constant factors and smaller terms"
+      }
+    ],
+    "document_id": 22
+  },
+  {
+    "id": "56e1ded7cd28a01900c67bd6",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "What is an example of an NP-intermediate problem not known to exist in P or NP-complete? ",
+    "answers": [
+      {
+        "answer_start": 164,
+        "text": "graph isomorphism problem"
+      },
+      {
+        "answer_start": 191,
+        "text": "the discrete logarithm problem"
+      },
+      {
+        "answer_start": 164,
+        "text": "graph isomorphism problem, the discrete logarithm problem and the integer factorization problem"
+      }
+    ],
+    "document_id": 35
+  },
+  {
+    "id": "56e1a564cd28a01900c67a4c",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "Assuming that T represents a polynomial in T(n), what is the term given to the corresponding algorithm?",
+    "answers": [
+      {
+        "answer_start": 320,
+        "text": "polynomial time algorithm"
+      },
+      {
+        "answer_start": 320,
+        "text": "polynomial time"
+      },
+      {
+        "answer_start": 320,
+        "text": "polynomial time algorithm"
+      }
+    ],
+    "document_id": 11
+  },
+  {
+    "id": "56e17e6ee3433e1400422f7f",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "By how many kilometers does the traveling salesman problem seek to classify a route between the 15 largest cities in Germany?",
+    "answers": [
+      {
+        "answer_start": 190,
+        "text": "2000"
+      },
+      {
+        "answer_start": 190,
+        "text": "2000"
+      },
+      {
+        "answer_start": 190,
+        "text": "2000"
+      }
+    ],
+    "document_id": 4
+  },
+  {
+    "id": "56e2042ecd28a01900c67c1e",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "Who provided a definition of linear bounded automata in 1960?",
+    "answers": [
+      {
+        "answer_start": 102,
+        "text": "John Myhill"
+      },
+      {
+        "answer_start": 102,
+        "text": "John Myhill"
+      },
+      {
+        "answer_start": 102,
+        "text": "John Myhill"
+      }
+    ],
+    "document_id": 45
+  },
+  {
+    "id": "56e1f10ee3433e1400423226",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "What is unknown about the complexity classes between L and P that further prevents determining the value relationship between L and P?",
+    "answers": [
+      {
+        "answer_start": 237,
+        "text": "if they are distinct or equal classes"
+      },
+      {
+        "answer_start": 237,
+        "text": "if they are distinct or equal classes"
+      },
+      {
+        "answer_start": 237,
+        "text": "if they are distinct or equal classes"
+      }
+    ],
+    "document_id": 40
+  },
+  {
+    "id": "56e1aff7cd28a01900c67a6c",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "What is the term given to algorithms that utilize random bits?",
+    "answers": [
+      {
+        "answer_start": 375,
+        "text": "randomized algorithms"
+      },
+      {
+        "answer_start": 375,
+        "text": "randomized algorithms"
+      },
+      {
+        "answer_start": 375,
+        "text": "randomized algorithms"
+      }
+    ],
+    "document_id": 13
+  },
+  {
+    "id": "56e1b754cd28a01900c67abc",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "Time and space are both examples of what type of resource?",
+    "answers": [
+      {
+        "answer_start": 106,
+        "text": "complexity resources"
+      },
+      {
+        "answer_start": 106,
+        "text": "complexity resources"
+      },
+      {
+        "answer_start": 106,
+        "text": "complexity"
+      }
+    ],
+    "document_id": 18
+  },
+  {
+    "id": "56e200e4cd28a01900c67c18",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "In the most basic sense what did a Turing machine emulate?",
+    "answers": [
+      {
+        "answer_start": 319,
+        "text": "a computer"
+      },
+      {
+        "answer_start": 319,
+        "text": "a computer"
+      },
+      {
+        "answer_start": 319,
+        "text": "a computer"
+      }
+    ],
+    "document_id": 43
+  },
+  {
+    "id": "56e1b00ce3433e140042309e",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "Turing machines are commonly employed to define what? ",
+    "answers": [
+      {
+        "answer_start": 49,
+        "text": "complexity classes"
+      },
+      {
+        "answer_start": 49,
+        "text": "complexity classes"
+      },
+      {
+        "answer_start": 49,
+        "text": "complexity classes"
+      }
+    ],
+    "document_id": 14
+  },
+  {
+    "id": "56e190bce3433e1400422fc8",
+    "title": "Computational_complexity_theory",
+    "split": "dev",
+    "question": "What kind of problems are one of the main topics studied in computational complexity theory?",
+    "answers": [
+      {
+        "answer_start": 0,
+        "text": "Decision problems"
+      },
+      {
+        "answer_start": 0,
+        "text": "Decision problems"
+      },
+      {
+        "answer_start": 0,
+        "text": "Decision"
+      }
+    ],
+    "document_id": 6
+  },
+  {
+    "id": "5729ea263f37b319004785c1",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "How many tons of Saharan dust falls on the Amazon Basin each year?",
+    "answers": [
+      {
+        "answer_start": 381,
+        "text": "27.7 million tons"
+      },
+      {
+        "answer_start": 381,
+        "text": "27.7 million"
+      },
+      {
+        "answer_start": 381,
+        "text": "27.7 million tons"
+      }
+    ],
+    "document_id": 4
+  },
+  {
+    "id": "5728455bff5b5019007da07a",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "How much Saharan dust falls over the Amazon basin each year?",
+    "answers": [
+      {
+        "answer_start": 381,
+        "text": "27.7 million tons"
+      },
+      {
+        "answer_start": 381,
+        "text": "27.7 million tons"
+      },
+      {
+        "answer_start": 381,
+        "text": "27.7 million tons"
+      }
+    ],
+    "document_id": 4
+  },
+  {
+    "id": "5729f0db6aef051400155129",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "How many reptiles have been discovered in the Amazon region?",
+    "answers": [
+      {
+        "answer_start": 219,
+        "text": "378"
+      },
+      {
+        "answer_start": 219,
+        "text": "378"
+      },
+      {
+        "answer_start": 219,
+        "text": "378"
+      }
+    ],
+    "document_id": 8
+  },
+  {
+    "id": "572a07c11d046914007796d9",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "Why do some tribes use remote sensing technology?",
+    "answers": [
+      {
+        "answer_start": 118,
+        "text": "to protect their tribal lands from commercial interests"
+      },
+      {
+        "answer_start": 118,
+        "text": "to protect their tribal lands from commercial interests"
+      },
+      {
+        "answer_start": 121,
+        "text": "protect their tribal lands from commercial interests"
+      }
+    ],
+    "document_id": 17
+  },
+  {
+    "id": "5729ea263f37b319004785bd",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "A satellite that measured the amount of dust going to the Amazon was named what?",
+    "answers": [
+      {
+        "answer_start": 7,
+        "text": "CALIPSO"
+      },
+      {
+        "answer_start": 7,
+        "text": "CALIPSO"
+      },
+      {
+        "answer_start": 7,
+        "text": "CALIPSO"
+      }
+    ],
+    "document_id": 4
+  },
+  {
+    "id": "5725d16aec44d21400f3d61c",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "What portion of bird species make up the world's total live in the rainforest?",
+    "answers": [
+      {
+        "answer_start": 283,
+        "text": "One in five"
+      },
+      {
+        "answer_start": 283,
+        "text": "One in five"
+      },
+      {
+        "answer_start": 283,
+        "text": "One in five"
+      }
+    ],
+    "document_id": 8
+  },
+  {
+    "id": "5729ea263f37b319004785be",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "What organization runs the satellite that measured dust that landed on the Amazon?",
+    "answers": [
+      {
+        "answer_start": 0,
+        "text": "NASA"
+      },
+      {
+        "answer_start": 0,
+        "text": "NASA"
+      },
+      {
+        "answer_start": 0,
+        "text": "NASA's"
+      }
+    ],
+    "document_id": 4
+  },
+  {
+    "id": "5729e6313f37b319004785ab",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "Where did water on the eastern side of the amazon basin travel after the split?",
+    "answers": [
+      {
+        "answer_start": 179,
+        "text": "the Atlantic"
+      },
+      {
+        "answer_start": 179,
+        "text": "the Atlantic"
+      },
+      {
+        "answer_start": 183,
+        "text": "Atlantic"
+      }
+    ],
+    "document_id": 2
+  },
+  {
+    "id": "5728349dff5b5019007d9f01",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "The Amazon rainforest makes up what amount of Earth's rainforests?",
+    "answers": [
+      {
+        "answer_start": 844,
+        "text": "over half"
+      },
+      {
+        "answer_start": 844,
+        "text": "over half"
+      },
+      {
+        "answer_start": 844,
+        "text": "over half"
+      }
+    ],
+    "document_id": 0
+  },
+  {
+    "id": "572a0b101d046914007796ec",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "Along with drought, what is one other factor that is pushing the Amazon rainforest towards a tipping point?",
+    "answers": [
+      {
+        "answer_start": 514,
+        "text": "deforestation"
+      },
+      {
+        "answer_start": 514,
+        "text": "deforestation on regional climate"
+      },
+      {
+        "answer_start": 514,
+        "text": "deforestation"
+      }
+    ],
+    "document_id": 19
+  },
+  {
+    "id": "572841772ca10214002da1a9",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "What has the lower rainfall in the Amazon during the LGM been attributed to?",
+    "answers": [
+      {
+        "answer_start": 398,
+        "text": "reduced moist tropical vegetation cover in the basin"
+      },
+      {
+        "answer_start": 398,
+        "text": "reduced moist tropical vegetation cover in the basin"
+      },
+      {
+        "answer_start": 398,
+        "text": "reduced moist tropical vegetation cover"
+      }
+    ],
+    "document_id": 3
+  },
+  {
+    "id": "572a09abaf94a219006aa75d",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "Who organized the trees of the Amazon into four categories?",
+    "answers": [
+      {
+        "answer_start": 178,
+        "text": "Tatiana Kuplich"
+      },
+      {
+        "answer_start": 178,
+        "text": "Tatiana Kuplich"
+      },
+      {
+        "answer_start": 178,
+        "text": "Tatiana Kuplich"
+      }
+    ],
+    "document_id": 18
+  },
+  {
+    "id": "5725c41eec44d21400f3d50e",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "How has this debate been proven?",
+    "answers": [
+      {
+        "answer_start": 777,
+        "text": "This debate has proved difficult"
+      },
+      {
+        "answer_start": 800,
+        "text": "difficult to resolve"
+      }
+    ],
+    "document_id": 3
+  },
+  {
+    "id": "572a064a3f37b3190047865f",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "Indigenous territories are largely being destroyed in what two ways?",
+    "answers": [
+      {
+        "answer_start": 54,
+        "text": "deforestation and ecocide"
+      },
+      {
+        "answer_start": 54,
+        "text": "deforestation and ecocide"
+      },
+      {
+        "answer_start": 54,
+        "text": "deforestation and ecocide"
+      }
+    ],
+    "document_id": 16
+  },
+  {
+    "id": "572a0bfaaf94a219006aa77a",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "Analysis of what kind of deposits from the Amazon Fan indicates a change in rainfall in the Amazon basin?",
+    "answers": [
+      {
+        "answer_start": 198,
+        "text": "sediment deposits"
+      },
+      {
+        "answer_start": 198,
+        "text": "sediment"
+      },
+      {
+        "answer_start": 198,
+        "text": "sediment"
+      }
+    ],
+    "document_id": 3
+  },
+  {
+    "id": "5725d16aec44d21400f3d61e",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "What is the total make up of fish species living in the Amazon?",
+    "answers": [
+      {
+        "answer_start": 375,
+        "text": "one in five"
+      },
+      {
+        "answer_start": 159,
+        "text": "2,200"
+      },
+      {
+        "answer_start": 159,
+        "text": "2,200"
+      }
+    ],
+    "document_id": 8
+  },
+  {
+    "id": "5729feaf6aef05140015518b",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "Where is Brazil ranked globally in soybean production?",
+    "answers": [
+      {
+        "answer_start": 352,
+        "text": "second-largest global producer"
+      },
+      {
+        "answer_start": 352,
+        "text": "second"
+      },
+      {
+        "answer_start": 352,
+        "text": "second-largest"
+      }
+    ],
+    "document_id": 12
+  },
+  {
+    "id": "57283d173acd2414000df791",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "Where did water to the west of the Amazon drainage basin flow towards?",
+    "answers": [
+      {
+        "answer_start": 231,
+        "text": "the Pacific"
+      },
+      {
+        "answer_start": 231,
+        "text": "the Pacific"
+      },
+      {
+        "answer_start": 235,
+        "text": "Pacific"
+      }
+    ],
+    "document_id": 2
+  },
+  {
+    "id": "572a0bebaf94a219006aa773",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "How many tons of carbon are absorbed the Amazon in a typical year?",
+    "answers": [
+      {
+        "answer_start": 483,
+        "text": "1.5 gigatons"
+      },
+      {
+        "answer_start": 483,
+        "text": "1.5 gigatons"
+      },
+      {
+        "answer_start": 483,
+        "text": "1.5 gigatons"
+      }
+    ],
+    "document_id": 20
+  },
+  {
+    "id": "5729f2646aef051400155130",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "Where does the Amazon region rate among the entire earth for its amount of biodiversity?",
+    "answers": [
+      {
+        "answer_start": 41,
+        "text": "highest on Earth"
+      },
+      {
+        "answer_start": 37,
+        "text": "the highest"
+      },
+      {
+        "answer_start": 37,
+        "text": "the highest"
+      },
+      {
+        "answer_start": 41,
+        "text": "highest"
+      }
+    ],
+    "document_id": 9
+  },
+  {
+    "id": "572a0bfaaf94a219006aa77d",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "Why is it difficult to resolve disagreements about the changes in the Amazon rainforest?",
+    "answers": [
+      {
+        "answer_start": 894,
+        "text": "data sampling is biased away from the center of the Amazon basin"
+      },
+      {
+        "answer_start": 833,
+        "text": "practical limitations of working in the rainforest mean that data sampling is biased away from the center of the Amazon basin"
+      },
+      {
+        "answer_start": 833,
+        "text": "practical limitations of working in the rainforest"
+      }
+    ],
+    "document_id": 3
+  },
+  {
+    "id": "5728455bff5b5019007da078",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "What tool has measured the amount of dust that travels from the Sahara to the Amazon?",
+    "answers": [
+      {
+        "answer_start": 0,
+        "text": "NASA's CALIPSO satellite"
+      },
+      {
+        "answer_start": 0,
+        "text": "NASA's CALIPSO satellite"
+      },
+      {
+        "answer_start": 15,
+        "text": "satellite"
+      }
+    ],
+    "document_id": 4
+  },
+  {
+    "id": "572a005f1d046914007796bb",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "What happened to the rate of deforestation in the Amazon region of Brazil between 2004 and 2014?",
+    "answers": [
+      {
+        "answer_start": 442,
+        "text": "deforestation has declined"
+      },
+      {
+        "answer_start": 460,
+        "text": "declined significantly"
+      },
+      {
+        "answer_start": 460,
+        "text": "declined significantly"
+      }
+    ],
+    "document_id": 13
+  },
+  {
+    "id": "57283adcff5b5019007d9f95",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "How many degrees south did the Amazon rainforest reach from 66-34 Mya?",
+    "answers": [
+      {
+        "answer_start": 241,
+        "text": "45"
+      },
+      {
+        "answer_start": 241,
+        "text": "45\u00b0"
+      },
+      {
+        "answer_start": 241,
+        "text": "45\u00b0"
+      }
+    ],
+    "document_id": 1
+  },
+  {
+    "id": "5729e500af94a219006aa6b5",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "What extinction event might have created some conditions allowing the expansion of the amazon rainforest?",
+    "answers": [
+      {
+        "answer_start": 14,
+        "text": "Cretaceous\u2013Paleogene extinction event"
+      },
+      {
+        "answer_start": 75,
+        "text": "dinosaurs"
+      },
+      {
+        "answer_start": 75,
+        "text": "dinosaurs"
+      }
+    ],
+    "document_id": 1
+  },
+  {
+    "id": "5725c071271a42140099d12b",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "Where did it join in the direction of its flow?",
+    "answers": [
+      {
+        "answer_start": 479,
+        "text": "joining the easterly flow toward the Atlantic."
+      },
+      {
+        "answer_start": 487,
+        "text": "the easterly flow"
+      },
+      {
+        "answer_start": 491,
+        "text": "easterly"
+      }
+    ],
+    "document_id": 2
+  },
+  {
+    "id": "57283adcff5b5019007d9f97",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "During which period in history was the Amazon rainforest a narrow band of forest?",
+    "answers": [
+      {
+        "answer_start": 368,
+        "text": "Oligocene"
+      },
+      {
+        "answer_start": 368,
+        "text": "Oligocene"
+      },
+      {
+        "answer_start": 368,
+        "text": "Oligocene"
+      }
+    ],
+    "document_id": 1
+  },
+  {
+    "id": "5725be0f271a42140099d11a",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "When did it retract to a inland formation?",
+    "answers": [
+      {
+        "answer_start": 441,
+        "text": "It expanded again during the Middle Miocene, then retracted to a mostly inland formation at the last glacial maximum."
+      },
+      {
+        "answer_start": 470,
+        "text": "Middle Miocene"
+      },
+      {
+        "answer_start": 530,
+        "text": "at the last glacial maximum"
+      }
+    ],
+    "document_id": 1
+  },
+  {
+    "id": "5729e2316aef0514001550c6",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "How many nations are within the Amazon Basin?",
+    "answers": [
+      {
+        "answer_start": 515,
+        "text": "nine nations"
+      },
+      {
+        "answer_start": 515,
+        "text": "nine"
+      },
+      {
+        "answer_start": 515,
+        "text": "nine"
+      }
+    ],
+    "document_id": 0
+  },
+  {
+    "id": "5729eb34af94a219006aa6cd",
+    "title": "Amazon_rainforest",
+    "split": "test",
+    "question": "In the 1980s what was the population of the amazon region?",
+    "answers": [
+      {
+        "answer_start": 895,
+        "text": "200,000."
+      },
+      {
+        "answer_start": 885,
+        "text": "less than 200,000"
+      },
+      {
+        "answer_start": 885,
+        "text": "less than 200,000"
+      }
+    ],
+    "document_id": 5
+  },
+  {
+    "id": "572669a9dd62a815002e8417",
+    "title": "Geology",
+    "split": "test",
+    "question": "Whose principles were the principle of faunal succession built upon?",
+    "answers": [
+      {
+        "answer_start": 311,
+        "text": "William Smith"
+      },
+      {
+        "answer_start": 311,
+        "text": "William Smith"
+      },
+      {
+        "answer_start": 311,
+        "text": "William Smith"
+      },
+      {
+        "answer_start": 311,
+        "text": "William Smith"
+      }
+    ],
+    "document_id": 7
+  },
+  {
+    "id": "57265d08708984140094c39a",
+    "title": "Geology",
+    "split": "test",
+    "question": "Plate tectonics can be seen as the intimate coupling between rigid plates on the surface of the Earth and what? ",
+    "answers": [
+      {
+        "answer_start": 724,
+        "text": "the convecting mantle"
+      },
+      {
+        "answer_start": 436,
+        "text": "convection of the mantle"
+      },
+      {
+        "answer_start": 436,
+        "text": "convection of the mantle"
+      },
+      {
+        "answer_start": 724,
+        "text": "the convecting mantle"
+      }
+    ],
+    "document_id": 1
+  },
+  {
+    "id": "572665ff708984140094c4c6",
+    "title": "Geology",
+    "split": "test",
+    "question": "Rocks on top of a fault that are cut are always older or younger than the fault itself?",
+    "answers": [
+      {
+        "answer_start": 309,
+        "text": "older than the fault"
+      },
+      {
+        "answer_start": 309,
+        "text": "older"
+      },
+      {
+        "answer_start": 145,
+        "text": "younger"
+      }
+    ],
+    "document_id": 5
+  },
+  {
+    "id": "57267947f1498d1400e8e0ed",
+    "title": "Geology",
+    "split": "test",
+    "question": "What properties are analyzed with a conoscopic lens by petrologists? ",
+    "answers": [
+      {
+        "answer_start": 483,
+        "text": "birefringence, pleochroism, twinning, and interference properties"
+      },
+      {
+        "answer_start": 483,
+        "text": "birefringence, pleochroism, twinning, and interference"
+      },
+      {
+        "answer_start": 483,
+        "text": "birefringence, pleochroism, twinning, and interference"
+      }
+    ],
+    "document_id": 15
+  },
+  {
+    "id": "57268066708984140094c824",
+    "title": "Geology",
+    "split": "test",
+    "question": "What tool do stratigraphers use to see their data in three dimensions?",
+    "answers": [
+      {
+        "answer_start": 389,
+        "text": "computer programs"
+      },
+      {
+        "answer_start": 389,
+        "text": "computer programs"
+      },
+      {
+        "answer_start": 389,
+        "text": "computer programs"
+      }
+    ],
+    "document_id": 19
+  },
+  {
+    "id": "57266c015951b619008f7239",
+    "title": "Geology",
+    "split": "test",
+    "question": "It is now possible to convert old relative ages into what type of ages using isotopic dating?",
+    "answers": [
+      {
+        "answer_start": 606,
+        "text": "absolute ages"
+      },
+      {
+        "answer_start": 453,
+        "text": "rock units"
+      },
+      {
+        "answer_start": 602,
+        "text": "new absolute"
+      }
+    ],
+    "document_id": 8
+  },
+  {
+    "id": "57268882f1498d1400e8e308",
+    "title": "Geology",
+    "split": "test",
+    "question": "Which theory states that slow geological processes are still occurring today, and have occurred throughout Earth's history?",
+    "answers": [
+      {
+        "answer_start": 180,
+        "text": "uniformitarianism"
+      },
+      {
+        "answer_start": 180,
+        "text": "uniformitarianism"
+      },
+      {
+        "answer_start": 180,
+        "text": "uniformitarianism"
+      }
+    ],
+    "document_id": 24
+  },
+  {
+    "id": "57267ebfdd62a815002e872c",
+    "title": "Geology",
+    "split": "test",
+    "question": "Zones in which mountains are built along convergent tectonic plate boundaries are called what?",
+    "answers": [
+      {
+        "answer_start": 80,
+        "text": "orogenic wedges"
+      },
+      {
+        "answer_start": 80,
+        "text": "orogenic wedges"
+      },
+      {
+        "answer_start": 80,
+        "text": "orogenic wedges"
+      }
+    ],
+    "document_id": 18
+  },
+  {
+    "id": "57267640f1498d1400e8e075",
+    "title": "Geology",
+    "split": "test",
+    "question": "What is the oldest known rock in the world?",
+    "answers": [
+      {
+        "answer_start": 645,
+        "text": "Acasta gneiss"
+      },
+      {
+        "answer_start": 645,
+        "text": "Acasta gneiss"
+      },
+      {
+        "answer_start": 645,
+        "text": "Acasta gneiss of the Slave craton in northwestern Canada"
+      }
+    ],
+    "document_id": 13
+  },
+  {
+    "id": "5726701add62a815002e84cb",
+    "title": "Geology",
+    "split": "test",
+    "question": "When rock folds deep in the Earth it can fold one of two ways, when it buckles downwards it creates what? ",
+    "answers": [
+      {
+        "answer_start": 930,
+        "text": "synforms"
+      },
+      {
+        "answer_start": 930,
+        "text": "synforms"
+      },
+      {
+        "answer_start": 930,
+        "text": "synforms"
+      }
+    ],
+    "document_id": 10
+  },
+  {
+    "id": "57267d52708984140094c7dc",
+    "title": "Geology",
+    "split": "test",
+    "question": "What kind of experiments of rock deformation do structural geologists perform?",
+    "answers": [
+      {
+        "answer_start": 443,
+        "text": "analog and numerical experiments"
+      },
+      {
+        "answer_start": 443,
+        "text": "analog and numerical"
+      },
+      {
+        "answer_start": 443,
+        "text": "analog and numerical"
+      }
+    ],
+    "document_id": 17
+  },
+  {
+    "id": "572673f5708984140094c69c",
+    "title": "Geology",
+    "split": "test",
+    "question": "Where do dikes form?",
+    "answers": [
+      {
+        "answer_start": 826,
+        "text": "in areas that are being actively deformed"
+      },
+      {
+        "answer_start": 829,
+        "text": "areas that are being actively deformed"
+      },
+      {
+        "answer_start": 826,
+        "text": "in areas that are being actively deformed"
+      }
+    ],
+    "document_id": 12
+  },
+  {
+    "id": "57266193dd62a815002e832d",
+    "title": "Geology",
+    "split": "test",
+    "question": "In the layered model of the Earth there are seismic discontinuities in which layer? ",
+    "answers": [
+      {
+        "answer_start": 362,
+        "text": "the mantle"
+      },
+      {
+        "answer_start": 366,
+        "text": "mantle"
+      },
+      {
+        "answer_start": 366,
+        "text": "mantle"
+      },
+      {
+        "answer_start": 366,
+        "text": "mantle"
+      }
+    ],
+    "document_id": 3
+  },
+  {
+    "id": "572669a9dd62a815002e8416",
+    "title": "Geology",
+    "split": "test",
+    "question": "Which principle is based on the appearance of fossils in sedimentary rocks?",
+    "answers": [
+      {
+        "answer_start": 0,
+        "text": "The principle of faunal succession"
+      },
+      {
+        "answer_start": 4,
+        "text": "principle of faunal succession"
+      },
+      {
+        "answer_start": 0,
+        "text": "The principle of faunal succession"
+      },
+      {
+        "answer_start": 17,
+        "text": "faunal succession"
+      }
+    ],
+    "document_id": 7
+  },
+  {
+    "id": "57266193dd62a815002e832c",
+    "title": "Geology",
+    "split": "test",
+    "question": "In the layered model of the Earth, the mantle has two layers below it. What are they? ",
+    "answers": [
+      {
+        "answer_start": 463,
+        "text": "the outer core and inner core"
+      },
+      {
+        "answer_start": 467,
+        "text": "outer core and inner core"
+      },
+      {
+        "answer_start": 467,
+        "text": "outer core and inner core"
+      },
+      {
+        "answer_start": 467,
+        "text": "outer core and inner core"
+      }
+    ],
+    "document_id": 3
+  },
+  {
+    "id": "572667e2f1498d1400e8de93",
+    "title": "Geology",
+    "split": "test",
+    "question": "What is the principle that states that with sedimentary rocks, inclusions must be older than the formation that contains them?",
+    "answers": [
+      {
+        "answer_start": 0,
+        "text": "The principle of inclusions and components"
+      },
+      {
+        "answer_start": 4,
+        "text": "principle of inclusions and components"
+      },
+      {
+        "answer_start": 0,
+        "text": "The principle of inclusions and components"
+      },
+      {
+        "answer_start": 17,
+        "text": "inclusions and components"
+      }
+    ],
+    "document_id": 6
+  },
+  {
+    "id": "57268220f1498d1400e8e218",
+    "title": "Geology",
+    "split": "test",
+    "question": "Why is it important to precisely date rocks within the stratigraphic section? ",
+    "answers": [
+      {
+        "answer_start": 327,
+        "text": "provide better absolute bounds on the timing and rates of deposition"
+      },
+      {
+        "answer_start": 568,
+        "text": "gain information about past climate"
+      },
+      {
+        "answer_start": 327,
+        "text": "provide better absolute bounds on the timing and rates of deposition"
+      }
+    ],
+    "document_id": 20
+  },
+  {
+    "id": "57267947f1498d1400e8e0ec",
+    "title": "Geology",
+    "split": "test",
+    "question": "What do petrologists use electron microprobes in the laboratory for?",
+    "answers": [
+      {
+        "answer_start": 15,
+        "text": "identifying rocks"
+      },
+      {
+        "answer_start": 132,
+        "text": "identifying rocks"
+      },
+      {
+        "answer_start": 132,
+        "text": "identifying rocks"
+      }
+    ],
+    "document_id": 15
+  },
+  {
+    "id": "572677e7708984140094c724",
+    "title": "Geology",
+    "split": "test",
+    "question": "What is stratigraphy?",
+    "answers": [
+      {
+        "answer_start": 298,
+        "text": "the study of sedimentary layers"
+      },
+      {
+        "answer_start": 302,
+        "text": "study of sedimentary layers"
+      },
+      {
+        "answer_start": 298,
+        "text": "the study of sedimentary layers"
+      }
+    ],
+    "document_id": 14
+  },
+  {
+    "id": "57268527708984140094c8bf",
+    "title": "Geology",
+    "split": "test",
+    "question": "Who is viewed as the first modern geologist?",
+    "answers": [
+      {
+        "answer_start": 0,
+        "text": "James Hutton"
+      },
+      {
+        "answer_start": 0,
+        "text": "James Hutton"
+      },
+      {
+        "answer_start": 0,
+        "text": "James Hutton"
+      }
+    ],
+    "document_id": 22
+  },
+  {
+    "id": "572683f95951b619008f7527",
+    "title": "Geology",
+    "split": "test",
+    "question": "In China, this person inferred that the land was formed by erosion of the mountains and by silt deposition, what was his name?",
+    "answers": [
+      {
+        "answer_start": 782,
+        "text": "Shen Kuo"
+      },
+      {
+        "answer_start": 782,
+        "text": "Shen Kuo"
+      },
+      {
+        "answer_start": 782,
+        "text": "Shen Kuo"
+      }
+    ],
+    "document_id": 21
+  },
+  {
+    "id": "57267947f1498d1400e8e0ef",
+    "title": "Geology",
+    "split": "test",
+    "question": "Petrologists identify rock samples in the field and where else? ",
+    "answers": [
+      {
+        "answer_start": 85,
+        "text": "the laboratory"
+      },
+      {
+        "answer_start": 89,
+        "text": "laboratory"
+      },
+      {
+        "answer_start": 89,
+        "text": "laboratory"
+      }
+    ],
+    "document_id": 15
+  },
+  {
+    "id": "572671a5f1498d1400e8dfe6",
+    "title": "Geology",
+    "split": "test",
+    "question": "Where can the entire sedimentary sequence of the Grand Canyon be seen in less than the length of a meter?",
+    "answers": [
+      {
+        "answer_start": 402,
+        "text": "within the Maria Fold and Thrust Belt"
+      },
+      {
+        "answer_start": 413,
+        "text": "Maria Fold and Thrust Belt"
+      },
+      {
+        "answer_start": 413,
+        "text": "Maria Fold and Thrust Belt"
+      }
+    ],
+    "document_id": 11
+  },
+  {
+    "id": "57268220f1498d1400e8e217",
+    "title": "Geology",
+    "split": "test",
+    "question": "Who dates rocks, precisely, within the stratigraphic section?",
+    "answers": [
+      {
+        "answer_start": 244,
+        "text": "Geochronologists"
+      },
+      {
+        "answer_start": 244,
+        "text": "Geochronologists"
+      },
+      {
+        "answer_start": 244,
+        "text": "Geochronologists"
+      }
+    ],
+    "document_id": 20
+  },
+  {
+    "id": "5726701add62a815002e84cc",
+    "title": "Geology",
+    "split": "test",
+    "question": "If the tops of the rock units within the folds remain pointing upwards, they are called what? ",
+    "answers": [
+      {
+        "answer_start": 1029,
+        "text": "anticlines and synclines"
+      },
+      {
+        "answer_start": 1150,
+        "text": "overturned anticline"
+      },
+      {
+        "answer_start": 1029,
+        "text": "anticlines and synclines"
+      }
+    ],
+    "document_id": 10
+  },
+  {
+    "id": "57266e72f1498d1400e8df8f",
+    "title": "Geology",
+    "split": "test",
+    "question": "How can you find the absolute age of sedimentary rock units which do not contain radioactive isotopes?",
+    "answers": [
+      {
+        "answer_start": 540,
+        "text": "Dating of lava and volcanic ash layers found within a stratigraphic sequence"
+      },
+      {
+        "answer_start": 540,
+        "text": "Dating of lava and volcanic ash layers"
+      },
+      {
+        "answer_start": 594,
+        "text": "stratigraphic sequence"
+      },
+      {
+        "answer_start": 540,
+        "text": "Dating of lava and volcanic ash layers found within a stratigraphic sequence"
+      }
+    ],
+    "document_id": 9
+  },
+  {
+    "id": "572667e2f1498d1400e8de90",
+    "title": "Geology",
+    "split": "test",
+    "question": "What foreign bodies, which are older than the rocks themselves, occur igneous rocks?",
+    "answers": [
+      {
+        "answer_start": 530,
+        "text": "xenoliths"
+      },
+      {
+        "answer_start": 386,
+        "text": "xenoliths"
+      },
+      {
+        "answer_start": 141,
+        "text": "inclusions"
+      },
+      {
+        "answer_start": 530,
+        "text": "xenoliths"
+      }
+    ],
+    "document_id": 6
+  },
+  {
+    "id": "572683f95951b619008f7529",
+    "title": "Geology",
+    "split": "test",
+    "question": "What prompted Shen Kuo to believe the land was formed by erosion of the mountains?",
+    "answers": [
+      {
+        "answer_start": 871,
+        "text": "his observation of fossil animal shells"
+      },
+      {
+        "answer_start": 890,
+        "text": "fossil animal shells"
+      },
+      {
+        "answer_start": 862,
+        "text": "based on his observation of fossil animal shells in a geological stratum in a mountain hundreds of miles from the ocean"
+      }
+    ],
+    "document_id": 21
+  },
+  {
+    "id": "57267640f1498d1400e8e077",
+    "title": "Geology",
+    "split": "test",
+    "question": "The rocks at the Grand Canyon have been in place since when?",
+    "answers": [
+      {
+        "answer_start": 418,
+        "text": "Cambrian time"
+      },
+      {
+        "answer_start": 418,
+        "text": "Cambrian time"
+      },
+      {
+        "answer_start": 418,
+        "text": "Cambrian time"
+      }
+    ],
+    "document_id": 13
+  },
+  {
+    "id": "572686ac5951b619008f75aa",
+    "title": "Geology",
+    "split": "test",
+    "question": "In what year was the first geological map of the U.S. produced?",
+    "answers": [
+      {
+        "answer_start": 53,
+        "text": "1809"
+      },
+      {
+        "answer_start": 53,
+        "text": "1809"
+      },
+      {
+        "answer_start": 53,
+        "text": "1809"
+      }
+    ],
+    "document_id": 23
+  },
+  {
+    "id": "5725d42a89a1e219009abf5b",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "On what show did Bill Aiken make is television debut?",
+    "answers": [
+      {
+        "answer_start": 510,
+        "text": "The Fresno Barn"
+      },
+      {
+        "answer_start": 510,
+        "text": "The Fresno Barn"
+      },
+      {
+        "answer_start": 478,
+        "text": "the old country-western show at The Fresno Barn"
+      }
+    ],
+    "document_id": 4
+  },
+  {
+    "id": "5725d183271a42140099d23f",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "In 1942, what was North Fresno previously called?",
+    "answers": [
+      {
+        "answer_start": 357,
+        "text": "Pinedale"
+      },
+      {
+        "answer_start": 357,
+        "text": "Pinedale"
+      },
+      {
+        "answer_start": 357,
+        "text": "Pinedale"
+      }
+    ],
+    "document_id": 2
+  },
+  {
+    "id": "5725d662ec44d21400f3d68a",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "Which is one of the park features located in North Fresno?",
+    "answers": [
+      {
+        "answer_start": 135,
+        "text": "Shinzen Japanese Gardens"
+      },
+      {
+        "answer_start": 135,
+        "text": "Shinzen Japanese Gardens"
+      }
+    ],
+    "document_id": 5
+  },
+  {
+    "id": "5725db98ec44d21400f3d6c5",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "Where is the neighborhood of Sunnyside located in Fresno?",
+    "answers": [
+      {
+        "answer_start": 36,
+        "text": "Fresno's far southeast side"
+      },
+      {
+        "answer_start": 45,
+        "text": "far southeast side"
+      },
+      {
+        "answer_start": 45,
+        "text": "far southeast side"
+      }
+    ],
+    "document_id": 8
+  },
+  {
+    "id": "5725db98ec44d21400f3d6c6",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "What are the two major thoroughfares of Sunnyside?",
+    "answers": [
+      {
+        "answer_start": 133,
+        "text": "Kings Canyon Avenue and Clovis Avenue"
+      },
+      {
+        "answer_start": 133,
+        "text": "Kings Canyon Avenue and Clovis Avenue"
+      },
+      {
+        "answer_start": 133,
+        "text": "Kings Canyon Avenue and Clovis Avenue"
+      }
+    ],
+    "document_id": 8
+  },
+  {
+    "id": "5725f8f5ec44d21400f3d7b1",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "How many households has kids under the age of 18 living in them?",
+    "answers": [
+      {
+        "answer_start": 40,
+        "text": "68,511"
+      },
+      {
+        "answer_start": 40,
+        "text": "68,511"
+      },
+      {
+        "answer_start": 40,
+        "text": "68,511"
+      }
+    ],
+    "document_id": 22
+  },
+  {
+    "id": "5725d34aec44d21400f3d63a",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "What was the name of the first successful credit card?",
+    "answers": [
+      {
+        "answer_start": 65,
+        "text": "BankAmericard"
+      },
+      {
+        "answer_start": 152,
+        "text": "BankAmericard"
+      },
+      {
+        "answer_start": 152,
+        "text": "BankAmericard"
+      }
+    ],
+    "document_id": 3
+  },
+  {
+    "id": "5725f6e138643c19005acf19",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "What is the hottest temperature record for Fresno?",
+    "answers": [
+      {
+        "answer_start": 51,
+        "text": "115 \u00b0F"
+      },
+      {
+        "answer_start": 51,
+        "text": "115 \u00b0F (46.1 \u00b0C)"
+      },
+      {
+        "answer_start": 51,
+        "text": "115 \u00b0F"
+      }
+    ],
+    "document_id": 20
+  },
+  {
+    "id": "5725f5b1271a42140099d375",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "In which months does Fresno experience increased wind coming from the southeastern direction?",
+    "answers": [
+      {
+        "answer_start": 1206,
+        "text": "December, January and February"
+      },
+      {
+        "answer_start": 1206,
+        "text": "December, January and February"
+      },
+      {
+        "answer_start": 1206,
+        "text": "December, January and February"
+      }
+    ],
+    "document_id": 19
+  },
+  {
+    "id": "5725f00938643c19005aceda",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "What was the name given to a section of Kearney Boulevard in efforts to change the areas image?",
+    "answers": [
+      {
+        "answer_start": 519,
+        "text": "Brookhaven"
+      },
+      {
+        "answer_start": 519,
+        "text": "Brookhaven"
+      },
+      {
+        "answer_start": 519,
+        "text": "Brookhaven"
+      }
+    ],
+    "document_id": 15
+  },
+  {
+    "id": "5725e748ec44d21400f3d733",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "What type of homes is Fresno known for?",
+    "answers": [
+      {
+        "answer_start": 31,
+        "text": "early twentieth century homes"
+      },
+      {
+        "answer_start": 31,
+        "text": "early twentieth century homes"
+      },
+      {
+        "answer_start": 31,
+        "text": "early twentieth century"
+      }
+    ],
+    "document_id": 12
+  },
+  {
+    "id": "5725ec8289a1e219009ac0b2",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "Which company provided streetcar connections between downtown and the hospital?",
+    "answers": [
+      {
+        "answer_start": 1331,
+        "text": "Fresno Traction Company"
+      },
+      {
+        "answer_start": 1331,
+        "text": "Fresno Traction Company"
+      },
+      {
+        "answer_start": 1331,
+        "text": "Fresno Traction Company"
+      }
+    ],
+    "document_id": 13
+  },
+  {
+    "id": "5725d7e438643c19005acdfb",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "What former building is currently known as Grand 1401?",
+    "answers": [
+      {
+        "answer_start": 386,
+        "text": "San Joaquin Light & Power Building"
+      },
+      {
+        "answer_start": 386,
+        "text": "San Joaquin Light & Power Building"
+      },
+      {
+        "answer_start": 386,
+        "text": "San Joaquin Light & Power Building"
+      }
+    ],
+    "document_id": 6
+  },
+  {
+    "id": "5725edfe38643c19005acea1",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "The west side of Fresno is the center of which ethnic community?",
+    "answers": [
+      {
+        "answer_start": 420,
+        "text": "African-American"
+      },
+      {
+        "answer_start": 420,
+        "text": "African-American"
+      },
+      {
+        "answer_start": 420,
+        "text": "African-American"
+      }
+    ],
+    "document_id": 14
+  },
+  {
+    "id": "5725f8f5ec44d21400f3d7b3",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "How many same-sex married couples or partnerships were there?",
+    "answers": [
+      {
+        "answer_start": 360,
+        "text": "1,388"
+      },
+      {
+        "answer_start": 360,
+        "text": "1,388"
+      },
+      {
+        "answer_start": 360,
+        "text": "1,388"
+      }
+    ],
+    "document_id": 22
+  },
+  {
+    "id": "5725fb8138643c19005acf41",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "When did the KMJ-TV first broadcast?",
+    "answers": [
+      {
+        "answer_start": 345,
+        "text": "June 1, 1953"
+      },
+      {
+        "answer_start": 345,
+        "text": "June 1, 1953"
+      },
+      {
+        "answer_start": 345,
+        "text": "June 1, 1953"
+      }
+    ],
+    "document_id": 24
+  },
+  {
+    "id": "5725ce4d38643c19005acd4e",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "How far is Fresno from Los Angeles?",
+    "answers": [
+      {
+        "answer_start": 432,
+        "text": "220 miles (350 km)"
+      },
+      {
+        "answer_start": 432,
+        "text": "220 miles (350 km)"
+      },
+      {
+        "answer_start": 432,
+        "text": "220 miles (350 km)"
+      }
+    ],
+    "document_id": 0
+  },
+  {
+    "id": "5725f2c838643c19005acef1",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "What months out of the year is Woodward Park open?",
+    "answers": [
+      {
+        "answer_start": 1447,
+        "text": "April through October"
+      },
+      {
+        "answer_start": 1447,
+        "text": "April through October"
+      },
+      {
+        "answer_start": 1447,
+        "text": "April through October, 6am to 10pm and November through March, 6am to 7pm"
+      }
+    ],
+    "document_id": 17
+  },
+  {
+    "id": "5725f46289a1e219009ac0fe",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "Are there any other aviation communities such as Sierra Sky Park in the United States?",
+    "answers": [
+      {
+        "answer_start": 273,
+        "text": "there are now numerous such communities across the United States"
+      },
+      {
+        "answer_start": 287,
+        "text": "numerous"
+      }
+    ],
+    "document_id": 18
+  },
+  {
+    "id": "5725d183271a42140099d241",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "What was the Fresno Fairgrounds used as?",
+    "answers": [
+      {
+        "answer_start": 580,
+        "text": "an assembly center"
+      },
+      {
+        "answer_start": 580,
+        "text": "an assembly center"
+      },
+      {
+        "answer_start": 580,
+        "text": "an assembly center"
+      }
+    ],
+    "document_id": 2
+  },
+  {
+    "id": "5725fb8138643c19005acf3f",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "Why does Fresno only have UHF television stations?",
+    "answers": [
+      {
+        "answer_start": 0,
+        "text": "To avoid interference with existing VHF television stations"
+      },
+      {
+        "answer_start": 0,
+        "text": "To avoid interference with existing VHF television stations"
+      },
+      {
+        "answer_start": 0,
+        "text": "To avoid interference with existing VHF television stations"
+      }
+    ],
+    "document_id": 24
+  },
+  {
+    "id": "5725fabc89a1e219009ac128",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "How many people lived in Fresno in 2000, according to the Census Bureau? ",
+    "answers": [
+      {
+        "answer_start": 37,
+        "text": "427,652"
+      },
+      {
+        "answer_start": 37,
+        "text": "427,652"
+      },
+      {
+        "answer_start": 37,
+        "text": "427,652"
+      }
+    ],
+    "document_id": 23
+  },
+  {
+    "id": "5725edfe38643c19005ace9f",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "What is another name for the west side of Fresno?",
+    "answers": [
+      {
+        "answer_start": 45,
+        "text": "\"Southwest Fresno\""
+      },
+      {
+        "answer_start": 46,
+        "text": "Southwest Fresno"
+      },
+      {
+        "answer_start": 46,
+        "text": "Southwest Fresno"
+      }
+    ],
+    "document_id": 14
+  },
+  {
+    "id": "5725f5b1271a42140099d374",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "In which direction does most of the wind in Fresno originate from?",
+    "answers": [
+      {
+        "answer_start": 1114,
+        "text": "northwest"
+      },
+      {
+        "answer_start": 1114,
+        "text": "northwest"
+      },
+      {
+        "answer_start": 1114,
+        "text": "northwest"
+      }
+    ],
+    "document_id": 19
+  },
+  {
+    "id": "5725daa8ec44d21400f3d6b3",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "In what year did Fresno get its first pedestrian mall?",
+    "answers": [
+      {
+        "answer_start": 159,
+        "text": "1964"
+      },
+      {
+        "answer_start": 159,
+        "text": "1964"
+      },
+      {
+        "answer_start": 159,
+        "text": "1964"
+      }
+    ],
+    "document_id": 7
+  },
+  {
+    "id": "5725fe63ec44d21400f3d7de",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "In what year was the Interstate Highway System created?",
+    "answers": [
+      {
+        "answer_start": 132,
+        "text": "1950s"
+      },
+      {
+        "answer_start": 125,
+        "text": "in the 1950s"
+      }
+    ],
+    "document_id": 26
+  },
+  {
+    "id": "5725f190ec44d21400f3d773",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "How much retail activity does the neighborhood have?",
+    "answers": [
+      {
+        "answer_start": 1212,
+        "text": "very little"
+      },
+      {
+        "answer_start": 1212,
+        "text": "very little"
+      },
+      {
+        "answer_start": 1212,
+        "text": "very little"
+      }
+    ],
+    "document_id": 16
+  },
+  {
+    "id": "5725db98ec44d21400f3d6c9",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "Who designed the golf course located at the Sunnyside Country Club?",
+    "answers": [
+      {
+        "answer_start": 504,
+        "text": "William P. Bell"
+      },
+      {
+        "answer_start": 504,
+        "text": "William P. Bell"
+      },
+      {
+        "answer_start": 504,
+        "text": "William P. Bell"
+      }
+    ],
+    "document_id": 8
+  },
+  {
+    "id": "5725fabc89a1e219009ac12b",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "About how many of the Asian population was Hmong?",
+    "answers": [
+      {
+        "answer_start": 400,
+        "text": "a third"
+      },
+      {
+        "answer_start": 394,
+        "text": "about a third"
+      },
+      {
+        "answer_start": 400,
+        "text": "a third"
+      }
+    ],
+    "document_id": 23
+  },
+  {
+    "id": "5725daa8ec44d21400f3d6b6",
+    "title": "Fresno,_California",
+    "split": "test",
+    "question": "After reopening, where will the art pieces be located after restoration?",
+    "answers": [
+      {
+        "answer_start": 636,
+        "text": "near their current locations"
+      },
+      {
+        "answer_start": 636,
+        "text": "near their current locations"
+      },
+      {
+        "answer_start": 636,
+        "text": "near their current locations"
+      }
+    ],
+    "document_id": 7
+  },
+  {
+    "id": "5733f9fa4776f41900661620",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "How were British able to cut supplies to Louisbourg?",
+    "answers": [
+      {
+        "answer_start": 263,
+        "text": "deportation of the French-speaking Acadian population from the area."
+      },
+      {
+        "answer_start": 263,
+        "text": "deportation of the French-speaking Acadian population from the area"
+      },
+      {
+        "answer_start": 57,
+        "text": "captured Fort Beaus\u00e9jour"
+      },
+      {
+        "answer_start": 57,
+        "text": "captured Fort Beaus\u00e9jour"
+      },
+      {
+        "answer_start": 259,
+        "text": "the deportation of the French-speaking Acadian population"
+      }
+    ],
+    "document_id": 29
+  },
+  {
+    "id": "5733dab4d058e614000b6409",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "What was Frensh military presence at start of war?",
+    "answers": [
+      {
+        "answer_start": 25,
+        "text": "no French regular army troops were stationed in North America"
+      },
+      {
+        "answer_start": 25,
+        "text": "no French regular army troops were stationed in North America"
+      },
+      {
+        "answer_start": 25,
+        "text": "no French regular army troops were stationed in North America,"
+      },
+      {
+        "answer_start": 25,
+        "text": "no French regular army"
+      },
+      {
+        "answer_start": 25,
+        "text": "no French regular army troops were stationed in North America"
+      }
+    ],
+    "document_id": 11
+  },
+  {
+    "id": "5733faaf4776f41900661632",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "Where was Shirley planning an expedition?",
+    "answers": [
+      {
+        "answer_start": 347,
+        "text": "through the wilderness of the Maine district and down the Chaudi\u00e8re River to attack the city of Quebec"
+      },
+      {
+        "answer_start": 359,
+        "text": "wilderness of the Maine district and down the Chaudi\u00e8re River"
+      },
+      {
+        "answer_start": 355,
+        "text": "the wilderness of the Maine district"
+      },
+      {
+        "answer_start": 377,
+        "text": "Maine"
+      },
+      {
+        "answer_start": 355,
+        "text": "the wilderness of the Maine district and down the Chaudi\u00e8re River"
+      }
+    ],
+    "document_id": 30
+  },
+  {
+    "id": "5733cf61d058e614000b62e9",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "When was the French and Indian War?",
+    "answers": [
+      {
+        "answer_start": 27,
+        "text": "1754\u20131763"
+      },
+      {
+        "answer_start": 27,
+        "text": "1754\u20131763"
+      },
+      {
+        "answer_start": 27,
+        "text": "1754\u20131763"
+      },
+      {
+        "answer_start": 27,
+        "text": "1754\u20131763"
+      },
+      {
+        "answer_start": 27,
+        "text": "1754\u20131763"
+      }
+    ],
+    "document_id": 0
+  },
+  {
+    "id": "5733ea04d058e614000b6595",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "Where did Marin build first fort?",
+    "answers": [
+      {
+        "answer_start": 425,
+        "text": "Fort Presque Isle (near present-day Erie, Pennsylvania"
+      },
+      {
+        "answer_start": 425,
+        "text": "Fort Presque Isle"
+      },
+      {
+        "answer_start": 444,
+        "text": "near present-day Erie, Pennsylvania"
+      },
+      {
+        "answer_start": 425,
+        "text": "Fort Presque Isle"
+      },
+      {
+        "answer_start": 444,
+        "text": "near present-day Erie, Pennsylvania"
+      }
+    ],
+    "document_id": 18
+  },
+  {
+    "id": "5733fe73d058e614000b673d",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "What was Loudoun's plans for 1757?",
+    "answers": [
+      {
+        "answer_start": 106,
+        "text": "attack on New France's capital, Quebec"
+      },
+      {
+        "answer_start": 103,
+        "text": "an attack on New France's capital, Quebec"
+      },
+      {
+        "answer_start": 103,
+        "text": "an attack on New France's capital, Quebec"
+      },
+      {
+        "answer_start": 73,
+        "text": "one major operation"
+      },
+      {
+        "answer_start": 103,
+        "text": "an attack on New France's capital, Quebec"
+      }
+    ],
+    "document_id": 34
+  },
+  {
+    "id": "5733db8dd058e614000b642a",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "How did Celeron handle business on trip?",
+    "answers": [
+      {
+        "answer_start": 614,
+        "text": "British merchants or fur-traders, C\u00e9loron informed them of the French claims on the territory and told them to leave."
+      },
+      {
+        "answer_start": 712,
+        "text": "told them to leave"
+      },
+      {
+        "answer_start": 590,
+        "text": "Whenever he encountered British merchants or fur-traders, C\u00e9loron informed them of the French claims on the territory and told them to leave."
+      },
+      {
+        "answer_start": 519,
+        "text": "buried lead plates"
+      },
+      {
+        "answer_start": 590,
+        "text": "Whenever he encountered British merchants or fur-traders, C\u00e9loron informed them of the French claims on the territory and told them to leave"
+      }
+    ],
+    "document_id": 12
+  },
+  {
+    "id": "5733fe73d058e614000b673e",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "What was the purpose of Loudoun's troops at Fort Henry?",
+    "answers": [
+      {
+        "answer_start": 192,
+        "text": "to distract Montcalm"
+      },
+      {
+        "answer_start": 195,
+        "text": "distract Montcalm"
+      },
+      {
+        "answer_start": 195,
+        "text": "distract Montcalm"
+      },
+      {
+        "answer_start": 195,
+        "text": "distract Montcalm"
+      },
+      {
+        "answer_start": 192,
+        "text": "to distract Montcalm"
+      }
+    ],
+    "document_id": 34
+  },
+  {
+    "id": "5733d5704776f4190066130e",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "What was French population in North America?",
+    "answers": [
+      {
+        "answer_start": 31,
+        "text": "about 75,000"
+      },
+      {
+        "answer_start": 37,
+        "text": "75,000"
+      },
+      {
+        "answer_start": 37,
+        "text": "75,000"
+      },
+      {
+        "answer_start": 37,
+        "text": "75,000"
+      },
+      {
+        "answer_start": 37,
+        "text": "75,000"
+      }
+    ],
+    "document_id": 7
+  },
+  {
+    "id": "57340a094776f4190066177d",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "How many French colonists were gained by British?",
+    "answers": [
+      {
+        "answer_start": 86,
+        "text": "80,000"
+      },
+      {
+        "answer_start": 86,
+        "text": "80,000"
+      },
+      {
+        "answer_start": 86,
+        "text": "80,000"
+      },
+      {
+        "answer_start": 86,
+        "text": "80,000"
+      },
+      {
+        "answer_start": 86,
+        "text": "80,000"
+      }
+    ],
+    "document_id": 43
+  },
+  {
+    "id": "5733ef47d058e614000b662c",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "Who did Dinwiddie order to address French in Virginia territory?",
+    "answers": [
+      {
+        "answer_start": 232,
+        "text": "Major George Washington"
+      },
+      {
+        "answer_start": 238,
+        "text": "George Washington"
+      },
+      {
+        "answer_start": 232,
+        "text": "Major George Washington"
+      },
+      {
+        "answer_start": 238,
+        "text": "George Washington"
+      },
+      {
+        "answer_start": 232,
+        "text": "Major George Washington"
+      }
+    ],
+    "document_id": 20
+  },
+  {
+    "id": "57340b1bd058e614000b6869",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "Who issued the Royal Proclamation of 1763?",
+    "answers": [
+      {
+        "answer_start": 22,
+        "text": "King George III"
+      },
+      {
+        "answer_start": 22,
+        "text": "King George III"
+      },
+      {
+        "answer_start": 22,
+        "text": "King George III"
+      },
+      {
+        "answer_start": 22,
+        "text": "King George III"
+      },
+      {
+        "answer_start": 22,
+        "text": "King George III"
+      }
+    ],
+    "document_id": 44
+  },
+  {
+    "id": "573407d7d058e614000b6815",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "What British General negotiated at Montreal?",
+    "answers": [
+      {
+        "answer_start": 119,
+        "text": "General Amherst."
+      },
+      {
+        "answer_start": 119,
+        "text": "General Amherst"
+      },
+      {
+        "answer_start": 119,
+        "text": "General Amherst"
+      },
+      {
+        "answer_start": 127,
+        "text": "Amherst"
+      },
+      {
+        "answer_start": 127,
+        "text": "Amherst"
+      }
+    ],
+    "document_id": 41
+  },
+  {
+    "id": "5733dd4f4776f419006613aa",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "How did Celeron feel about Native relations?",
+    "answers": [
+      {
+        "answer_start": 110,
+        "text": "very badly disposed towards the French, and are entirely devoted to the English"
+      },
+      {
+        "answer_start": 110,
+        "text": "very badly disposed towards the French"
+      },
+      {
+        "answer_start": 106,
+        "text": "are very badly disposed towards the French, and are entirely devoted to the English"
+      },
+      {
+        "answer_start": 207,
+        "text": "what way they could be brought back"
+      },
+      {
+        "answer_start": 110,
+        "text": "very badly disposed towards the French"
+      }
+    ],
+    "document_id": 14
+  },
+  {
+    "id": "5733da01d058e614000b63fb",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "What tribes supported British?",
+    "answers": [
+      {
+        "answer_start": 493,
+        "text": "Iroquois Six Nations, and also by the Cherokee"
+      },
+      {
+        "answer_start": 493,
+        "text": "Iroquois Six Nations, and also by the Cherokee"
+      },
+      {
+        "answer_start": 493,
+        "text": "Iroquois Six Nations, and also by the Cherokee"
+      },
+      {
+        "answer_start": 493,
+        "text": "Iroquois"
+      },
+      {
+        "answer_start": 489,
+        "text": "the Iroquois Six Nations"
+      }
+    ],
+    "document_id": 10
+  },
+  {
+    "id": "5733f5264776f419006615a5",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "Was the plan formalized?",
+    "answers": [
+      {
+        "answer_start": 359,
+        "text": "The plan that the delegates agreed to was never ratified by the colonial legislatures nor approved of by the crown"
+      },
+      {
+        "answer_start": 397,
+        "text": "was never ratified"
+      },
+      {
+        "answer_start": 401,
+        "text": "never ratified"
+      },
+      {
+        "answer_start": 401,
+        "text": "never ratified"
+      },
+      {
+        "answer_start": 359,
+        "text": "The plan that the delegates agreed to was never ratified"
+      }
+    ],
+    "document_id": 25
+  },
+  {
+    "id": "5733dab4d058e614000b640a",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "How much British military was in North America at start of War?",
+    "answers": [
+      {
+        "answer_start": 92,
+        "text": "few British troops"
+      },
+      {
+        "answer_start": 92,
+        "text": "few"
+      },
+      {
+        "answer_start": 92,
+        "text": "few"
+      },
+      {
+        "answer_start": 479,
+        "text": "not have any standing forces"
+      },
+      {
+        "answer_start": 92,
+        "text": "few British troops"
+      }
+    ],
+    "document_id": 11
+  },
+  {
+    "id": "5734025d4776f419006616c3",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "What led to Newcastle's fall from power as military advisor?",
+    "answers": [
+      {
+        "answer_start": 4,
+        "text": "British failures in North America, combined with other failures in the European theater"
+      },
+      {
+        "answer_start": 4,
+        "text": "British failures in North America, combined with other failures in the European theater"
+      },
+      {
+        "answer_start": 4,
+        "text": "British failures in North America, combined with other failures in the Europe"
+      },
+      {
+        "answer_start": 12,
+        "text": "failures in North America"
+      },
+      {
+        "answer_start": 4,
+        "text": "British failures in North America"
+      }
+    ],
+    "document_id": 37
+  },
+  {
+    "id": "57340111d058e614000b677d",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "What was causing New France to have issues with resupplying?",
+    "answers": [
+      {
+        "answer_start": 65,
+        "text": "British blockade of the French coastline limited French shipping."
+      },
+      {
+        "answer_start": 65,
+        "text": "British blockade of the French coastline"
+      },
+      {
+        "answer_start": 65,
+        "text": "British blockade of the French coastline"
+      },
+      {
+        "answer_start": 65,
+        "text": "British blockade of the French coastline"
+      },
+      {
+        "answer_start": 65,
+        "text": "British blockade"
+      }
+    ],
+    "document_id": 36
+  },
+  {
+    "id": "57340d124776f419006617c0",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "What made Ohio Country vulnerable?",
+    "answers": [
+      {
+        "answer_start": 304,
+        "text": "military roads to the area by Braddock and Forbes"
+      },
+      {
+        "answer_start": 288,
+        "text": "construction of military roads to the area by Braddock and Forbes"
+      },
+      {
+        "answer_start": 284,
+        "text": "the construction of military roads to the area"
+      },
+      {
+        "answer_start": 304,
+        "text": "military roads to the area"
+      },
+      {
+        "answer_start": 284,
+        "text": "the construction of military roads"
+      }
+    ],
+    "document_id": 45
+  },
+  {
+    "id": "5733f062d058e614000b6636",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "Why did French feel they had right to Ohio claim?",
+    "answers": [
+      {
+        "answer_start": 433,
+        "text": "France's claim to the region was superior to that of the British"
+      },
+      {
+        "answer_start": 527,
+        "text": "Sieur de La Salle had explored the Ohio Country nearly a century earlier"
+      },
+      {
+        "answer_start": 505,
+        "text": "Ren\u00e9-Robert Cavelier, Sieur de La Salle had explored the Ohio Country nearly a century earlier."
+      },
+      {
+        "answer_start": 505,
+        "text": "Ren\u00e9-Robert Cavelier, Sieur de La Salle had explored the Ohio Country"
+      },
+      {
+        "answer_start": 505,
+        "text": "Ren\u00e9-Robert Cavelier, Sieur de La Salle had explored the Ohio Country nearly a century earlier"
+      }
+    ],
+    "document_id": 21
+  },
+  {
+    "id": "5733fd66d058e614000b6736",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "Where did Montcalm move his heaquarter to show strategic advancement?",
+    "answers": [
+      {
+        "answer_start": 334,
+        "text": "Ticonderoga"
+      },
+      {
+        "answer_start": 334,
+        "text": "Ticonderoga"
+      },
+      {
+        "answer_start": 334,
+        "text": "Ticonderoga"
+      },
+      {
+        "answer_start": 334,
+        "text": "Ticonderoga"
+      },
+      {
+        "answer_start": 334,
+        "text": "Ticonderoga"
+      }
+    ],
+    "document_id": 33
+  },
+  {
+    "id": "5733cff84776f419006612b4",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "Where was war fought?",
+    "answers": [
+      {
+        "answer_start": 19,
+        "text": "primarily along the frontiers between New France and the British colonies"
+      },
+      {
+        "answer_start": 49,
+        "text": "between New France and the British colonies"
+      },
+      {
+        "answer_start": 39,
+        "text": "frontiers between New France and the British colonies"
+      },
+      {
+        "answer_start": 29,
+        "text": "along the frontiers"
+      },
+      {
+        "answer_start": 99,
+        "text": "Virginia in the South to Nova Scotia in the North"
+      }
+    ],
+    "document_id": 1
+  },
+  {
+    "id": "5733d5704776f4190066130f",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "Where were French North Americans settled?",
+    "answers": [
+      {
+        "answer_start": 52,
+        "text": "heavily concentrated along the St. Lawrence River valley, with some also in Acadia"
+      },
+      {
+        "answer_start": 73,
+        "text": "along the St. Lawrence River valley"
+      },
+      {
+        "answer_start": 83,
+        "text": "St. Lawrence River valley"
+      },
+      {
+        "answer_start": 73,
+        "text": "along the St. Lawrence River valley"
+      }
+    ],
+    "document_id": 7
+  },
+  {
+    "id": "5733f410d058e614000b6666",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "What were British plans against French?",
+    "answers": [
+      {
+        "answer_start": 512,
+        "text": "blockade French ports, sent out their fleet in February 1755"
+      },
+      {
+        "answer_start": 512,
+        "text": "blockade French ports"
+      },
+      {
+        "answer_start": 512,
+        "text": "blockade French ports"
+      },
+      {
+        "answer_start": 512,
+        "text": "blockade French ports"
+      },
+      {
+        "answer_start": 512,
+        "text": "blockade French ports"
+      }
+    ],
+    "document_id": 24
+  },
+  {
+    "id": "5733ef47d058e614000b662e",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "When did Washington reach Fort Le Boeuf?",
+    "answers": [
+      {
+        "answer_start": 573,
+        "text": "December 12"
+      },
+      {
+        "answer_start": 573,
+        "text": "December 12"
+      },
+      {
+        "answer_start": 573,
+        "text": "December 12"
+      },
+      {
+        "answer_start": 573,
+        "text": "December 12"
+      },
+      {
+        "answer_start": 573,
+        "text": "December 12"
+      }
+    ],
+    "document_id": 20
+  },
+  {
+    "id": "5733e771d058e614000b6548",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "When a commission reached no decision, what happened?",
+    "answers": [
+      {
+        "answer_start": 405,
+        "text": "Frontiers from between Nova Scotia and Acadia in the north, to the Ohio Country in the south, were claimed by both sides"
+      },
+      {
+        "answer_start": 405,
+        "text": "Frontiers from between Nova Scotia and Acadia in the north, to the Ohio Country in the south, were claimed by both sides"
+      },
+      {
+        "answer_start": 405,
+        "text": "Frontiers from between Nova Scotia and Acadia in the north, to the Ohio Country in the south, were claimed by both sides."
+      },
+      {
+        "answer_start": 504,
+        "text": "claimed by both sides"
+      },
+      {
+        "answer_start": 405,
+        "text": "Frontiers from between Nova Scotia and Acadia in the north, to the Ohio Country in the south, were claimed by both sides"
+      }
+    ],
+    "document_id": 16
+  },
+  {
+    "id": "5733d249d058e614000b6333",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "Where was France concentraing efforts?",
+    "answers": [
+      {
+        "answer_start": 470,
+        "text": "against Prussia and its allies in the European theatre of the war."
+      },
+      {
+        "answer_start": 478,
+        "text": "Prussia"
+      },
+      {
+        "answer_start": 470,
+        "text": "against Prussia and its allies"
+      },
+      {
+        "answer_start": 508,
+        "text": "European theatre"
+      },
+      {
+        "answer_start": 478,
+        "text": "Prussia"
+      }
+    ],
+    "document_id": 3
+  },
+  {
+    "id": "573403394776f419006616e0",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "What impact did this loss have on Abercrombie?",
+    "answers": [
+      {
+        "answer_start": 557,
+        "text": "recalled and replaced by Jeffery Amherst, victor at Louisbourg."
+      },
+      {
+        "answer_start": 541,
+        "text": "Abercrombie was recalled and replaced"
+      },
+      {
+        "answer_start": 553,
+        "text": "was recalled and replaced by Jeffery Amherst"
+      },
+      {
+        "answer_start": 557,
+        "text": "recalled and replaced"
+      },
+      {
+        "answer_start": 541,
+        "text": "Abercrombie was recalled and replaced by Jeffery Amherst,"
+      }
+    ],
+    "document_id": 38
+  },
+  {
+    "id": "5733d3cb4776f419006612eb",
+    "title": "French_and_Indian_War",
+    "split": "test",
+    "question": "What is the confusion of the French and Indian war?",
+    "answers": [
+      {
+        "answer_start": 461,
+        "text": "Indians fought on both sides of the conflict, and that this was part of the Seven Years' War"
+      },
+      {
+        "answer_start": 461,
+        "text": "Indians fought on both sides of the conflict"
+      },
+      {
+        "answer_start": 438,
+        "text": "obscures the fact that Indians fought on both sides of the conflict, and that this was part of the Seven Years' War"
+      },
+      {
+        "answer_start": 537,
+        "text": "Seven Years' War"
+      },
+      {
+        "answer_start": 435,
+        "text": "it obscures the fact that Indians fought on both sides of the conflict"
+      }
+    ],
+    "document_id": 5
+  },
+  {
+    "id": "57273d8bf1498d1400e8f4fe",
+    "title": "Construction",
+    "split": "test",
+    "question": "What are the three sectors of construction?",
+    "answers": [
+      {
+        "answer_start": 53,
+        "text": "buildings, infrastructure and industrial"
+      },
+      {
+        "answer_start": 53,
+        "text": "buildings, infrastructure and industrial"
+      },
+      {
+        "answer_start": 53,
+        "text": "buildings, infrastructure and industrial"
+      }
+    ],
+    "document_id": 2
+  },
+  {
+    "id": "5727565ef1498d1400e8f676",
+    "title": "Construction",
+    "split": "test",
+    "question": "Where have some workers made more than $100,000?",
+    "answers": [
+      {
+        "answer_start": 792,
+        "text": "US/Canada"
+      },
+      {
+        "answer_start": 792,
+        "text": "US/Canada"
+      },
+      {
+        "answer_start": 792,
+        "text": "US/Canada"
+      }
+    ],
+    "document_id": 20
+  },
+  {
+    "id": "572751b4708984140094dc1b",
+    "title": "Construction",
+    "split": "test",
+    "question": "What is a complex net of contracts and other legal obligations?",
+    "answers": [
+      {
+        "answer_start": 0,
+        "text": "A construction project"
+      },
+      {
+        "answer_start": 0,
+        "text": "A construction project"
+      },
+      {
+        "answer_start": 0,
+        "text": "A construction project"
+      }
+    ],
+    "document_id": 14
+  },
+  {
+    "id": "57273cca708984140094db36",
+    "title": "Construction",
+    "split": "test",
+    "question": "The largest construction projects are known as what?",
+    "answers": [
+      {
+        "answer_start": 703,
+        "text": "megaprojects"
+      },
+      {
+        "answer_start": 703,
+        "text": "megaprojects"
+      },
+      {
+        "answer_start": 703,
+        "text": "megaprojects"
+      }
+    ],
+    "document_id": 1
+  },
+  {
+    "id": "5727526cdd62a815002e9b0f",
+    "title": "Construction",
+    "split": "test",
+    "question": "What is PPP?",
+    "answers": [
+      {
+        "answer_start": 278,
+        "text": "Public-Private Partnering"
+      },
+      {
+        "answer_start": 278,
+        "text": "Public-Private Partnering"
+      },
+      {
+        "answer_start": 278,
+        "text": "Public-Private Partnering"
+      }
+    ],
+    "document_id": 15
+  },
+  {
+    "id": "57273e50dd62a815002e9a03",
+    "title": "Construction",
+    "split": "test",
+    "question": "What compiles and reports on data about the size of design and construction companies?",
+    "answers": [
+      {
+        "answer_start": 92,
+        "text": "ENR"
+      },
+      {
+        "answer_start": 0,
+        "text": "Engineering News-Record (ENR)"
+      },
+      {
+        "answer_start": 0,
+        "text": "Engineering News-Record (ENR)"
+      }
+    ],
+    "document_id": 3
+  },
+  {
+    "id": "5727565ef1498d1400e8f675",
+    "title": "Construction",
+    "split": "test",
+    "question": "What is the average construction salary in the UK?",
+    "answers": [
+      {
+        "answer_start": 505,
+        "text": "\u00a326,719"
+      },
+      {
+        "answer_start": 505,
+        "text": "\u00a326,719"
+      },
+      {
+        "answer_start": 505,
+        "text": "\u00a326,719"
+      }
+    ],
+    "document_id": 20
+  },
+  {
+    "id": "572754fff1498d1400e8f663",
+    "title": "Construction",
+    "split": "test",
+    "question": "Who inspects the building periodically to ensure that the construction adheres to the approved plans and the local building code?",
+    "answers": [
+      {
+        "answer_start": 419,
+        "text": "the municipal building inspector"
+      },
+      {
+        "answer_start": 423,
+        "text": "municipal building inspector"
+      },
+      {
+        "answer_start": 419,
+        "text": "the municipal building inspector"
+      }
+    ],
+    "document_id": 18
+  },
+  {
+    "id": "572750e8dd62a815002e9af3",
+    "title": "Construction",
+    "split": "test",
+    "question": "What are malum prohibitum considerations?",
+    "answers": [
+      {
+        "answer_start": 372,
+        "text": "things that are a matter of custom or expectation"
+      },
+      {
+        "answer_start": 372,
+        "text": "things that are a matter of custom or expectation"
+      },
+      {
+        "answer_start": 372,
+        "text": "things that are a matter of custom or expectation"
+      }
+    ],
+    "document_id": 13
+  },
+  {
+    "id": "5727526cdd62a815002e9b11",
+    "title": "Construction",
+    "split": "test",
+    "question": "Focus on what is to ameliorate the many problems that arise from the often highly competitive and adversarial practices within the construction industry.",
+    "answers": [
+      {
+        "answer_start": 454,
+        "text": "co-operation"
+      },
+      {
+        "answer_start": 454,
+        "text": "co-operation"
+      },
+      {
+        "answer_start": 454,
+        "text": "co-operation"
+      }
+    ],
+    "document_id": 15
+  },
+  {
+    "id": "57273f27dd62a815002e9a0c",
+    "title": "Construction",
+    "split": "test",
+    "question": "What has a classification system for construction companies?",
+    "answers": [
+      {
+        "answer_start": 0,
+        "text": "The Standard Industrial Classification and the newer North American Industry Classification System"
+      },
+      {
+        "answer_start": 4,
+        "text": "Standard Industrial Classification"
+      },
+      {
+        "answer_start": 0,
+        "text": "The Standard Industrial Classification and the newer North American Industry Classification System"
+      }
+    ],
+    "document_id": 4
+  },
+  {
+    "id": "572744aff1498d1400e8f589",
+    "title": "Construction",
+    "split": "test",
+    "question": "Building printing is making it possible to flexibly construct small commercial buildings and private habitations in what amount of time?",
+    "answers": [
+      {
+        "answer_start": 349,
+        "text": "around 20 hours"
+      },
+      {
+        "answer_start": 349,
+        "text": "around 20 hours"
+      },
+      {
+        "answer_start": 356,
+        "text": "20 hours"
+      }
+    ],
+    "document_id": 7
+  },
+  {
+    "id": "5727526cdd62a815002e9b0e",
+    "title": "Construction",
+    "split": "test",
+    "question": "A growing number of new forms of procurement involves what?",
+    "answers": [
+      {
+        "answer_start": 72,
+        "text": "relationship contracting where the emphasis is on a co-operative relationship"
+      },
+      {
+        "answer_start": 72,
+        "text": "relationship contracting"
+      },
+      {
+        "answer_start": 72,
+        "text": "relationship contracting"
+      }
+    ],
+    "document_id": 15
+  },
+  {
+    "id": "57275411dd62a815002e9b31",
+    "title": "Construction",
+    "split": "test",
+    "question": "Who presents different ideas about how to accomplish goals?",
+    "answers": [
+      {
+        "answer_start": 112,
+        "text": "D&B contractors"
+      },
+      {
+        "answer_start": 112,
+        "text": "D&B contractors"
+      },
+      {
+        "answer_start": 104,
+        "text": "Several D&B contractors"
+      }
+    ],
+    "document_id": 17
+  },
+  {
+    "id": "5727502f708984140094dc09",
+    "title": "Construction",
+    "split": "test",
+    "question": "Who studies the expected monetary flow over the life of the project and to monitor the payouts throughout the process?",
+    "answers": [
+      {
+        "answer_start": 360,
+        "text": "Accountants"
+      },
+      {
+        "answer_start": 360,
+        "text": "Accountants"
+      },
+      {
+        "answer_start": 360,
+        "text": "Accountants"
+      }
+    ],
+    "document_id": 12
+  },
+  {
+    "id": "57274046dd62a815002e9a16",
+    "title": "Construction",
+    "split": "test",
+    "question": "What do those in the field do to ensure a positive outcome?",
+    "answers": [
+      {
+        "answer_start": 652,
+        "text": "make detailed plans and maintain careful oversight"
+      },
+      {
+        "answer_start": 652,
+        "text": "make detailed plans and maintain careful oversight"
+      },
+      {
+        "answer_start": 652,
+        "text": "make detailed plans and maintain careful oversight during the project"
+      }
+    ],
+    "document_id": 5
+  },
+  {
+    "id": "5727526cdd62a815002e9b10",
+    "title": "Construction",
+    "split": "test",
+    "question": "What is a PPP also known as?",
+    "answers": [
+      {
+        "answer_start": 315,
+        "text": "private finance initiatives (PFIs)"
+      },
+      {
+        "answer_start": 315,
+        "text": "private finance initiatives (PFIs)"
+      },
+      {
+        "answer_start": 315,
+        "text": "private finance initiatives (PFIs)"
+      }
+    ],
+    "document_id": 15
+  },
+  {
+    "id": "57274046dd62a815002e9a14",
+    "title": "Construction",
+    "split": "test",
+    "question": "Who acts as laborer, paymaster, and design team for a renovation project?",
+    "answers": [
+      {
+        "answer_start": 234,
+        "text": "the owner of the property"
+      },
+      {
+        "answer_start": 234,
+        "text": "the owner"
+      },
+      {
+        "answer_start": 238,
+        "text": "owner of the property"
+      }
+    ],
+    "document_id": 5
+  },
+  {
+    "id": "572745c6708984140094db9c",
+    "title": "Construction",
+    "split": "test",
+    "question": "Who provides the bill of quantities?",
+    "answers": [
+      {
+        "answer_start": 919,
+        "text": "a quantity surveyor"
+      },
+      {
+        "answer_start": 921,
+        "text": "quantity surveyor"
+      },
+      {
+        "answer_start": 921,
+        "text": "quantity surveyor"
+      }
+    ],
+    "document_id": 8
+  },
+  {
+    "id": "57274f67708984140094dbf8",
+    "title": "Construction",
+    "split": "test",
+    "question": "What financial issue is notoriously prevalent in the construction field?",
+    "answers": [
+      {
+        "answer_start": 394,
+        "text": "Fraud"
+      },
+      {
+        "answer_start": 394,
+        "text": "Fraud"
+      },
+      {
+        "answer_start": 394,
+        "text": "Fraud"
+      }
+    ],
+    "document_id": 11
+  },
+  {
+    "id": "57274e975951b619008f87fb",
+    "title": "Construction",
+    "split": "test",
+    "question": "Many construction companies are now placing more emphasis on what?",
+    "answers": [
+      {
+        "answer_start": 462,
+        "text": "establishing relationships with other necessary participants through the design-build process"
+      },
+      {
+        "answer_start": 462,
+        "text": "establishing relationships with other necessary participants"
+      },
+      {
+        "answer_start": 462,
+        "text": "establishing relationships with other necessary participants"
+      }
+    ],
+    "document_id": 10
+  },
+  {
+    "id": "5727502f708984140094dc0b",
+    "title": "Construction",
+    "split": "test",
+    "question": "Cost overruns with government projects have occurred when the contractor did what?",
+    "answers": [
+      {
+        "answer_start": 676,
+        "text": "identified change orders or project changes that increased costs"
+      },
+      {
+        "answer_start": 676,
+        "text": "identified change orders or project changes that increased costs"
+      },
+      {
+        "answer_start": 665,
+        "text": "contractor identified change orders or project changes that increased costs"
+      }
+    ],
+    "document_id": 12
+  },
+  {
+    "id": "572751b4708984140094dc1f",
+    "title": "Construction",
+    "split": "test",
+    "question": "What leads to confusion and collapse?",
+    "answers": [
+      {
+        "answer_start": 758,
+        "text": "poorly drafted contracts"
+      },
+      {
+        "answer_start": 758,
+        "text": "poorly drafted contracts"
+      },
+      {
+        "answer_start": 758,
+        "text": "poorly drafted contracts"
+      }
+    ],
+    "document_id": 14
+  },
+  {
+    "id": "572750e8dd62a815002e9af0",
+    "title": "Construction",
+    "split": "test",
+    "question": "What must a project adhere to?",
+    "answers": [
+      {
+        "answer_start": 27,
+        "text": "zoning and building code requirements"
+      },
+      {
+        "answer_start": 27,
+        "text": "zoning and building code requirements"
+      },
+      {
+        "answer_start": 27,
+        "text": "zoning and building code requirements"
+      }
+    ],
+    "document_id": 13
+  },
+  {
+    "id": "57273e50dd62a815002e9a02",
+    "title": "Construction",
+    "split": "test",
+    "question": "What is Engineering News-Record?",
+    "answers": [
+      {
+        "answer_start": 33,
+        "text": "a trade magazine for the construction industry"
+      },
+      {
+        "answer_start": 33,
+        "text": "a trade magazine for the construction industry"
+      },
+      {
+        "answer_start": 35,
+        "text": "trade magazine for the construction industry"
+      }
+    ],
+    "document_id": 3
+  },
+  {
+    "id": "572742bd5951b619008f8788",
+    "title": "Construction",
+    "split": "test",
+    "question": "Site conditions, local regulations, economies of scale and the availability of skilled tradespeople all affect what?",
+    "answers": [
+      {
+        "answer_start": 272,
+        "text": "Cost of construction"
+      },
+      {
+        "answer_start": 272,
+        "text": "Cost of construction"
+      },
+      {
+        "answer_start": 272,
+        "text": "Cost of construction"
+      }
+    ],
+    "document_id": 6
+  },
+  {
+    "id": "572742bd5951b619008f8785",
+    "title": "Construction",
+    "split": "test",
+    "question": "Residential construction practices, technologies, and resources must conform to what?",
+    "answers": [
+      {
+        "answer_start": 80,
+        "text": "local building authority regulations and codes of practice"
+      },
+      {
+        "answer_start": 80,
+        "text": "local building authority regulations and codes of practice"
+      },
+      {
+        "answer_start": 80,
+        "text": "local building authority regulations and codes of practice"
+      }
+    ],
+    "document_id": 6
+  },
+  {
+    "id": "572756fe708984140094dc71",
+    "title": "Construction",
+    "split": "test",
+    "question": "What is one of the most dangerous occupations in the world?",
+    "answers": [
+      {
+        "answer_start": 0,
+        "text": "Construction"
+      },
+      {
+        "answer_start": 0,
+        "text": "Construction"
+      },
+      {
+        "answer_start": 0,
+        "text": "Construction"
+      }
+    ],
+    "document_id": 21
+  },
+  {
+    "id": "57274e0d708984140094dbe7",
+    "title": "Construction",
+    "split": "test",
+    "question": "In modern times, firms may offer themselves as what for a construction project?",
+    "answers": [
+      {
+        "answer_start": 562,
+        "text": "\"one-stop shopping\""
+      },
+      {
+        "answer_start": 563,
+        "text": "one-stop shopping"
+      },
+      {
+        "answer_start": 562,
+        "text": "\"one-stop shopping\""
+      }
+    ],
+    "document_id": 9
+  },
+  {
+    "id": "57273a465951b619008f8701",
+    "title": "Construction",
+    "split": "test",
+    "question": "What percentile of gross domestic product is construction comprised of?",
+    "answers": [
+      {
+        "answer_start": 331,
+        "text": "six to nine percent"
+      },
+      {
+        "answer_start": 331,
+        "text": "six to nine percent"
+      },
+      {
+        "answer_start": 331,
+        "text": "six to nine percent"
+      }
+    ],
+    "document_id": 0
+  },
+  {
+    "id": "5728eb1a3acd2414000e01c6",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "Why is the need for acceptance of punishment needed?",
+    "answers": [
+      {
+        "answer_start": 107,
+        "text": "validity of the social contract"
+      },
+      {
+        "answer_start": 87,
+        "text": "their belief in the validity of the social contract"
+      },
+      {
+        "answer_start": 76,
+        "text": "because of their belief in the validity of the social contract"
+      },
+      {
+        "answer_start": 93,
+        "text": "belief in the validity of the social contract"
+      },
+      {
+        "answer_start": 87,
+        "text": "their belief in the validity of the social contract"
+      }
+    ],
+    "document_id": 16
+  },
+  {
+    "id": "5728e715ff5b5019007da916",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "What side effect of these type of protests is unfortunate?",
+    "answers": [
+      {
+        "answer_start": 328,
+        "text": "coercion"
+      },
+      {
+        "answer_start": 150,
+        "text": "make it more difficult for a system to function"
+      },
+      {
+        "answer_start": 150,
+        "text": "make it more difficult for a system to function"
+      },
+      {
+        "answer_start": 150,
+        "text": "make it more difficult for a system to function"
+      }
+    ],
+    "document_id": 14
+  },
+  {
+    "id": "572825a92ca10214002d9efe",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "Civil disobedients have chosen many different kinds of what type of behaviors?",
+    "answers": [
+      {
+        "answer_start": 54,
+        "text": "illegal"
+      },
+      {
+        "answer_start": 54,
+        "text": "illegal acts"
+      },
+      {
+        "answer_start": 54,
+        "text": "illegal acts"
+      },
+      {
+        "answer_start": 54,
+        "text": "illegal acts"
+      },
+      {
+        "answer_start": 54,
+        "text": "illegal acts"
+      }
+    ],
+    "document_id": 12
+  },
+  {
+    "id": "5728fd3c3f37b31900477f2f",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "What should the punishment rely on instead in a just society?",
+    "answers": [
+      {
+        "answer_start": 383,
+        "text": "moral reasons to follow this law"
+      },
+      {
+        "answer_start": 542,
+        "text": "whether it would do more harm than good"
+      },
+      {
+        "answer_start": 542,
+        "text": "whether it would do more harm than good"
+      },
+      {
+        "answer_start": 542,
+        "text": "whether it would do more harm than good"
+      },
+      {
+        "answer_start": 542,
+        "text": "whether it would do more harm than good"
+      }
+    ],
+    "document_id": 25
+  },
+  {
+    "id": "572822233acd2414000df558",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "What position did the tax collector that arrested Thoreau get?",
+    "answers": [
+      {
+        "answer_start": 860,
+        "text": "rose to higher political office"
+      },
+      {
+        "answer_start": 868,
+        "text": "higher political office"
+      },
+      {
+        "answer_start": 868,
+        "text": "higher political office"
+      },
+      {
+        "answer_start": 860,
+        "text": "rose to higher political office"
+      },
+      {
+        "answer_start": 868,
+        "text": "higher political office"
+      }
+    ],
+    "document_id": 11
+  },
+  {
+    "id": "57271c235951b619008f860c",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "What is an example of major civil disobedience in South Africa?",
+    "answers": [
+      {
+        "answer_start": 497,
+        "text": "apartheid"
+      },
+      {
+        "answer_start": 483,
+        "text": "fight against apartheid"
+      },
+      {
+        "answer_start": 479,
+        "text": "the fight against apartheid"
+      },
+      {
+        "answer_start": 479,
+        "text": "the fight against apartheid"
+      },
+      {
+        "answer_start": 554,
+        "text": "Singing Revolution to bring independence to the Baltic countries"
+      }
+    ],
+    "document_id": 0
+  },
+  {
+    "id": "572726c9708984140094da7e",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "What person argues that civil disobedience is used to describe everything?",
+    "answers": [
+      {
+        "answer_start": 134,
+        "text": "Marshall Cohen"
+      },
+      {
+        "answer_start": 134,
+        "text": "Marshall Cohen"
+      },
+      {
+        "answer_start": 134,
+        "text": "Marshall Cohen"
+      },
+      {
+        "answer_start": 134,
+        "text": "Marshall Cohen"
+      },
+      {
+        "answer_start": 134,
+        "text": "Marshall Cohen"
+      }
+    ],
+    "document_id": 3
+  },
+  {
+    "id": "5728facd4b864d1900165173",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "What US war has a large amount of Civil Disobedients?",
+    "answers": [
+      {
+        "answer_start": 486,
+        "text": "Vietnam War"
+      },
+      {
+        "answer_start": 486,
+        "text": "Vietnam War"
+      },
+      {
+        "answer_start": 486,
+        "text": "Vietnam War"
+      },
+      {
+        "answer_start": 486,
+        "text": "Vietnam War"
+      },
+      {
+        "answer_start": 486,
+        "text": "Vietnam War"
+      }
+    ],
+    "document_id": 22
+  },
+  {
+    "id": "5728ec6a4b864d19001650ac",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "What was the result of the disobedience protesting the nuclear site?",
+    "answers": [
+      {
+        "answer_start": 326,
+        "text": "arrested"
+      },
+      {
+        "answer_start": 218,
+        "text": "arrest"
+      },
+      {
+        "answer_start": 309,
+        "text": "were immediately arrested"
+      },
+      {
+        "answer_start": 260,
+        "text": "one at a time they stepped across the \"line\" and were immediately arrested"
+      },
+      {
+        "answer_start": 346,
+        "text": "put on a bus and taken to the Nye County seat of Tonopah, Nevada, and arraigned for trial before the local Justice of the Peace"
+      }
+    ],
+    "document_id": 18
+  },
+  {
+    "id": "572726c9708984140094da7b",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "Vice President Agnew describes Civil disobedience in what activities?",
+    "answers": [
+      {
+        "answer_start": 370,
+        "text": "muggers, arsonists, draft evaders, campaign hecklers, campus militants, anti-war demonstrators, juvenile delinquents and political assassins"
+      },
+      {
+        "answer_start": 34,
+        "text": "civil disobedience"
+      },
+      {
+        "answer_start": 370,
+        "text": "muggers, arsonists, draft evaders, campaign hecklers, campus militants, anti-war demonstrators, juvenile delinquents and political assassins"
+      },
+      {
+        "answer_start": 370,
+        "text": "muggers, arsonists, draft evaders, campaign hecklers, campus militants, anti-war demonstrators, juvenile delinquents and political assassins"
+      },
+      {
+        "answer_start": 356,
+        "text": "activities of muggers, arsonists, draft evaders, campaign hecklers, campus militants, anti-war demonstrators, juvenile delinquents and political assassins"
+      }
+    ],
+    "document_id": 3
+  },
+  {
+    "id": "5728fd3c3f37b31900477f2d",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "What should be the main goal of not using punishment in a just system?",
+    "answers": [
+      {
+        "answer_start": 553,
+        "text": "would do more harm than good"
+      },
+      {
+        "answer_start": 542,
+        "text": "whether it would do more harm than good"
+      },
+      {
+        "answer_start": 322,
+        "text": "it focuses attention on the threat of punishment and not the moral reasons to follow this law"
+      },
+      {
+        "answer_start": 542,
+        "text": "whether it would do more harm than good"
+      },
+      {
+        "answer_start": 542,
+        "text": "whether it would do more harm than good."
+      }
+    ],
+    "document_id": 25
+  },
+  {
+    "id": "572726c9708984140094da7d",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "More in the present prevalence of civil disobedience has turned and said to be?",
+    "answers": [
+      {
+        "answer_start": 117,
+        "text": "utterly debased"
+      },
+      {
+        "answer_start": 125,
+        "text": "debased"
+      },
+      {
+        "answer_start": 186,
+        "text": "everything from bringing a test-case in the federal courts to taking aim at a federal official"
+      },
+      {
+        "answer_start": 117,
+        "text": "utterly debased"
+      }
+    ],
+    "document_id": 3
+  },
+  {
+    "id": "57271f125951b619008f8638",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "What character in the play portrays civil disobedience?",
+    "answers": [
+      {
+        "answer_start": 149,
+        "text": "Oedipus"
+      },
+      {
+        "answer_start": 92,
+        "text": "Antigone"
+      },
+      {
+        "answer_start": 73,
+        "text": "Antigone"
+      },
+      {
+        "answer_start": 73,
+        "text": "Antigone"
+      },
+      {
+        "answer_start": 92,
+        "text": "Antigone"
+      }
+    ],
+    "document_id": 1
+  },
+  {
+    "id": "5728d63c4b864d1900164f19",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "The Mark of Anarchy was written to protest against what?",
+    "answers": [
+      {
+        "answer_start": 179,
+        "text": "unjust forms of authority"
+      },
+      {
+        "answer_start": 14,
+        "text": "Peterloo massacre"
+      },
+      {
+        "answer_start": 179,
+        "text": "unjust forms of authority"
+      },
+      {
+        "answer_start": 175,
+        "text": "the unjust forms of authority"
+      },
+      {
+        "answer_start": 14,
+        "text": "Peterloo massacre"
+      }
+    ],
+    "document_id": 2
+  },
+  {
+    "id": "5728fc9e1d04691400778f13",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "What US war caused a high amount of civil disobedience?",
+    "answers": [
+      {
+        "answer_start": 443,
+        "text": "Vietnam War"
+      },
+      {
+        "answer_start": 288,
+        "text": "Vietnam War"
+      },
+      {
+        "answer_start": 443,
+        "text": "Vietnam War"
+      },
+      {
+        "answer_start": 443,
+        "text": "Vietnam War"
+      },
+      {
+        "answer_start": 288,
+        "text": "Vietnam"
+      }
+    ],
+    "document_id": 24
+  },
+  {
+    "id": "5728e5224b864d1900165032",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "What type of actions are taken sometimes in civil disobedience?",
+    "answers": [
+      {
+        "answer_start": 54,
+        "text": "illegal acts"
+      },
+      {
+        "answer_start": 631,
+        "text": "symbolic illegal protests"
+      },
+      {
+        "answer_start": 631,
+        "text": "symbolic illegal protests"
+      },
+      {
+        "answer_start": 31,
+        "text": "a variety of different illegal acts"
+      },
+      {
+        "answer_start": 54,
+        "text": "illegal"
+      }
+    ],
+    "document_id": 12
+  },
+  {
+    "id": "572825a92ca10214002d9f00",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "What group of civil disobedients brought medicine to Iraq without the permission of the government?",
+    "answers": [
+      {
+        "answer_start": 810,
+        "text": "Voice in the Wilderness"
+      },
+      {
+        "answer_start": 810,
+        "text": "Voice in the Wilderness"
+      },
+      {
+        "answer_start": 810,
+        "text": "Voice in the Wilderness"
+      },
+      {
+        "answer_start": 810,
+        "text": "Voice in the Wilderness"
+      },
+      {
+        "answer_start": 810,
+        "text": "Voice in the Wilderness"
+      }
+    ],
+    "document_id": 12
+  },
+  {
+    "id": "57282dfb4b864d190016466b",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "Brownlee argues that sometimes people behave in what way to have their issue heard?",
+    "answers": [
+      {
+        "answer_start": 443,
+        "text": "limited coercion"
+      },
+      {
+        "answer_start": 14,
+        "text": "civil disobedience"
+      },
+      {
+        "answer_start": 436,
+        "text": "employ limited coercion"
+      },
+      {
+        "answer_start": 443,
+        "text": "limited coercion"
+      },
+      {
+        "answer_start": 436,
+        "text": "employ limited coercion"
+      }
+    ],
+    "document_id": 14
+  },
+  {
+    "id": "5728eef92ca10214002daab3",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "What type of plea is sometimes taken as an act of disobedience?",
+    "answers": [
+      {
+        "answer_start": 391,
+        "text": "blind plea"
+      },
+      {
+        "answer_start": 391,
+        "text": "blind plea"
+      },
+      {
+        "answer_start": 391,
+        "text": "blind plea"
+      },
+      {
+        "answer_start": 391,
+        "text": "blind plea"
+      },
+      {
+        "answer_start": 391,
+        "text": "blind plea"
+      }
+    ],
+    "document_id": 20
+  },
+  {
+    "id": "5728e07e3acd2414000e00ec",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "What type of civil disobedience is larger scale?",
+    "answers": [
+      {
+        "answer_start": 298,
+        "text": "Revolutionary civil disobedience"
+      },
+      {
+        "answer_start": 298,
+        "text": "Revolutionary civil disobedience"
+      },
+      {
+        "answer_start": 298,
+        "text": "Revolutionary civil disobedience"
+      },
+      {
+        "answer_start": 298,
+        "text": "Revolutionary"
+      },
+      {
+        "answer_start": 298,
+        "text": "Revolutionary"
+      }
+    ],
+    "document_id": 10
+  },
+  {
+    "id": "572822233acd2414000df556",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "What did the Jewish people do so pagan items wouldn't be in the temple of Jerusalem?",
+    "answers": [
+      {
+        "answer_start": 131,
+        "text": "gathered in the streets"
+      },
+      {
+        "answer_start": 131,
+        "text": "gathered in the streets"
+      },
+      {
+        "answer_start": 131,
+        "text": "gathered in the streets"
+      },
+      {
+        "answer_start": 131,
+        "text": "gathered in the streets"
+      },
+      {
+        "answer_start": 131,
+        "text": "gathered in the streets"
+      }
+    ],
+    "document_id": 11
+  },
+  {
+    "id": "5728e5f43acd2414000e0173",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "How can you protest against the government in an individual way?",
+    "answers": [
+      {
+        "answer_start": 315,
+        "text": "Threatening government officials"
+      },
+      {
+        "answer_start": 114,
+        "text": "forbidden speech"
+      },
+      {
+        "answer_start": 98,
+        "text": "engaging in the forbidden speech"
+      },
+      {
+        "answer_start": 49,
+        "text": "speech"
+      },
+      {
+        "answer_start": 315,
+        "text": "Threatening government officials"
+      }
+    ],
+    "document_id": 13
+  },
+  {
+    "id": "572812e74b864d19001643d2",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "Thoreau mentions what type of person could corrupt a government system?",
+    "answers": [
+      {
+        "answer_start": 873,
+        "text": "elite politicians"
+      },
+      {
+        "answer_start": 873,
+        "text": "elite politicians"
+      },
+      {
+        "answer_start": 218,
+        "text": "individuals"
+      },
+      {
+        "answer_start": 873,
+        "text": "elite politicians"
+      },
+      {
+        "answer_start": 218,
+        "text": "individuals"
+      }
+    ],
+    "document_id": 6
+  },
+  {
+    "id": "5728e8212ca10214002daa6e",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "What should be avoided when talking to authorities?",
+    "answers": [
+      {
+        "answer_start": 398,
+        "text": "suspect's talking to criminal investigators"
+      },
+      {
+        "answer_start": 565,
+        "text": "responding to investigators' questions"
+      },
+      {
+        "answer_start": 565,
+        "text": "responding to investigators' questions"
+      },
+      {
+        "answer_start": 200,
+        "text": "grant a consent search of his property,"
+      },
+      {
+        "answer_start": 408,
+        "text": "talking to criminal investigators"
+      },
+      {
+        "answer_start": 565,
+        "text": "responding to investigators' questions"
+      }
+    ],
+    "document_id": 15
+  },
+  {
+    "id": "5728e8212ca10214002daa6f",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "What reasons cause failure of the disobedience with authorities?",
+    "answers": [
+      {
+        "answer_start": 624,
+        "text": "lack of understanding of the legal ramifications,"
+      },
+      {
+        "answer_start": 396,
+        "text": "a suspect's talking to criminal investigators"
+      },
+      {
+        "answer_start": 624,
+        "text": "lack of understanding"
+      },
+      {
+        "answer_start": 624,
+        "text": "lack of understanding of the legal ramifications, or due to a fear of seeming rude."
+      }
+    ],
+    "document_id": 15
+  },
+  {
+    "id": "5728e07e3acd2414000e00e9",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "What is a simple form of civil disobedience?",
+    "answers": [
+      {
+        "answer_start": 49,
+        "text": "disobedience of laws"
+      },
+      {
+        "answer_start": 0,
+        "text": "Non-revolutionary civil disobedience"
+      },
+      {
+        "answer_start": 0,
+        "text": "Non-revolutionary civil disobedience"
+      },
+      {
+        "answer_start": 0,
+        "text": "Non-revolutionary"
+      },
+      {
+        "answer_start": 509,
+        "text": "cultural revolution"
+      }
+    ],
+    "document_id": 10
+  },
+  {
+    "id": "572825a92ca10214002d9f02",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "What was the outcome of living in the California Redwood tree?",
+    "answers": [
+      {
+        "answer_start": 1144,
+        "text": "successfully preventing it from being cut down"
+      },
+      {
+        "answer_start": 1144,
+        "text": "successfully preventing it from being cut down"
+      },
+      {
+        "answer_start": 1144,
+        "text": "successfully preventing it from being cut down"
+      },
+      {
+        "answer_start": 1144,
+        "text": "successfully preventing it from being cut down"
+      },
+      {
+        "answer_start": 1157,
+        "text": "preventing it from being cut down"
+      }
+    ],
+    "document_id": 12
+  },
+  {
+    "id": "5728facd4b864d1900165170",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "What is the primary goal of pleading not guilty when arrested for Civil Disobedience?",
+    "answers": [
+      {
+        "answer_start": 121,
+        "text": "acquittal and avoid imprisonment"
+      },
+      {
+        "answer_start": 114,
+        "text": "win an acquittal and avoid imprisonment or a fine"
+      },
+      {
+        "answer_start": 168,
+        "text": "to use the proceedings as a forum"
+      },
+      {
+        "answer_start": 114,
+        "text": "win an acquittal"
+      },
+      {
+        "answer_start": 111,
+        "text": "to win an acquittal and avoid imprisonment or a fine"
+      }
+    ],
+    "document_id": 22
+  },
+  {
+    "id": "5728dafe3acd2414000e005e",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "Who is to blame for acting unjustly?",
+    "answers": [
+      {
+        "answer_start": 218,
+        "text": "individuals"
+      },
+      {
+        "answer_start": 1112,
+        "text": "individuals"
+      },
+      {
+        "answer_start": 294,
+        "text": "an individual"
+      },
+      {
+        "answer_start": 218,
+        "text": "individuals"
+      },
+      {
+        "answer_start": 218,
+        "text": "individuals"
+      }
+    ],
+    "document_id": 6
+  },
+  {
+    "id": "5728202c4b864d19001644ec",
+    "title": "Civil_disobedience",
+    "split": "test",
+    "question": "What is it called when there is an active attempt to overthrow a government or belief system?",
+    "answers": [
+      {
+        "answer_start": 298,
+        "text": "Revolutionary civil disobedience"
+      },
+      {
+        "answer_start": 298,
+        "text": "Revolutionary civil disobedience"
+      },
+      {
+        "answer_start": 298,
+        "text": "Revolutionary civil disobedience"
+      },
+      {
+        "answer_start": 298,
+        "text": "Revolutionary civil disobedience"
+      },
+      {
+        "answer_start": 298,
+        "text": "Revolutionary civil disobedience"
+      }
+    ],
+    "document_id": 10
+  },
+  {
+    "id": "5727478cf1498d1400e8f59e",
+    "title": "Private_school",
+    "split": "test",
+    "question": "Who receives higher salaries at private schools that charge higher tuition?",
+    "answers": [
+      {
+        "answer_start": 530,
+        "text": "teachers"
+      },
+      {
+        "answer_start": 530,
+        "text": "teachers"
+      },
+      {
+        "answer_start": 525,
+        "text": "best teachers"
+      }
+    ],
+    "document_id": 2
+  },
+  {
+    "id": "572759dbdd62a815002e9b97",
+    "title": "Private_school",
+    "split": "test",
+    "question": "In addition to endowments and tuition, how do boarding schools cover their operating costs?",
+    "answers": [
+      {
+        "answer_start": 404,
+        "text": "fundraising"
+      },
+      {
+        "answer_start": 404,
+        "text": "fundraising drives"
+      },
+      {
+        "answer_start": 404,
+        "text": "fundraising drives"
+      }
+    ],
+    "document_id": 25
+  },
+  {
+    "id": "57275409708984140094dc37",
+    "title": "Private_school",
+    "split": "test",
+    "question": "How do the fees at former Model C schools compare to those at other schools?",
+    "answers": [
+      {
+        "answer_start": 813,
+        "text": "higher"
+      },
+      {
+        "answer_start": 808,
+        "text": "much higher"
+      },
+      {
+        "answer_start": 808,
+        "text": "much higher"
+      }
+    ],
+    "document_id": 19
+  },
+  {
+    "id": "57274e145951b619008f87e8",
+    "title": "Private_school",
+    "split": "test",
+    "question": "How are 'un-aided' schools different from 'aided' schools?",
+    "answers": [
+      {
+        "answer_start": 240,
+        "text": "fully funded by private parties"
+      },
+      {
+        "answer_start": 240,
+        "text": "fully funded by private parties"
+      },
+      {
+        "answer_start": 240,
+        "text": "fully funded by private parties"
+      }
+    ],
+    "document_id": 13
+  },
+  {
+    "id": "57274d1cdd62a815002e9aaf",
+    "title": "Private_school",
+    "split": "test",
+    "question": "How do private schools in Ireland differ from most?",
+    "answers": [
+      {
+        "answer_start": 98,
+        "text": "teacher's salaries are paid by the State"
+      },
+      {
+        "answer_start": 78,
+        "text": "a certain number of teacher's salaries are paid by the State"
+      },
+      {
+        "answer_start": 80,
+        "text": "certain number of teacher's salaries are paid by the State"
+      }
+    ],
+    "document_id": 11
+  },
+  {
+    "id": "57274e145951b619008f87e7",
+    "title": "Private_school",
+    "split": "test",
+    "question": "What is a term for schools that receive government assistance?",
+    "answers": [
+      {
+        "answer_start": 189,
+        "text": "aided"
+      },
+      {
+        "answer_start": 189,
+        "text": "aided"
+      },
+      {
+        "answer_start": 189,
+        "text": "aided"
+      }
+    ],
+    "document_id": 13
+  },
+  {
+    "id": "57274d9bf1498d1400e8f5f9",
+    "title": "Private_school",
+    "split": "test",
+    "question": "What is the name of the post-independence government school system in Malaysia?",
+    "answers": [
+      {
+        "answer_start": 135,
+        "text": "National School"
+      },
+      {
+        "answer_start": 271,
+        "text": "National Type"
+      },
+      {
+        "answer_start": 135,
+        "text": "National School"
+      }
+    ],
+    "document_id": 12
+  },
+  {
+    "id": "57274eca5951b619008f87ff",
+    "title": "Private_school",
+    "split": "test",
+    "question": "How many private schools existed in New Zealand in April 2014?",
+    "answers": [
+      {
+        "answer_start": 28,
+        "text": "88"
+      },
+      {
+        "answer_start": 28,
+        "text": "88"
+      },
+      {
+        "answer_start": 28,
+        "text": "88"
+      }
+    ],
+    "document_id": 14
+  },
+  {
+    "id": "572756265951b619008f8870",
+    "title": "Private_school",
+    "split": "test",
+    "question": "At A-level, what percentage of British students attend fee-paying schools?",
+    "answers": [
+      {
+        "answer_start": 630,
+        "text": "13"
+      },
+      {
+        "answer_start": 630,
+        "text": "13"
+      },
+      {
+        "answer_start": 630,
+        "text": "13"
+      }
+    ],
+    "document_id": 21
+  },
+  {
+    "id": "57274712708984140094dbaf",
+    "title": "Private_school",
+    "split": "test",
+    "question": "Along with Canada and the United Kingdom, what country generally doesn't refer to universities as private schools?",
+    "answers": [
+      {
+        "answer_start": 73,
+        "text": "Australia"
+      },
+      {
+        "answer_start": 73,
+        "text": "Australia"
+      },
+      {
+        "answer_start": 73,
+        "text": "Australia"
+      }
+    ],
+    "document_id": 1
+  },
+  {
+    "id": "572754dd708984140094dc3c",
+    "title": "Private_school",
+    "split": "test",
+    "question": "About many students attend Kunskapsskolan schools?",
+    "answers": [
+      {
+        "answer_start": 516,
+        "text": "10,000"
+      },
+      {
+        "answer_start": 516,
+        "text": "10,000"
+      },
+      {
+        "answer_start": 509,
+        "text": "nearly 10,000"
+      }
+    ],
+    "document_id": 20
+  },
+  {
+    "id": "57275409708984140094dc36",
+    "title": "Private_school",
+    "split": "test",
+    "question": "How do academic results in former Model C schools compare to other schools?",
+    "answers": [
+      {
+        "answer_start": 467,
+        "text": "better"
+      },
+      {
+        "answer_start": 467,
+        "text": "better"
+      },
+      {
+        "answer_start": 459,
+        "text": "produce better academic results"
+      }
+    ],
+    "document_id": 19
+  },
+  {
+    "id": "57275409708984140094dc35",
+    "title": "Private_school",
+    "split": "test",
+    "question": "After apartheid, what types of schools are referred to as \"Model C\" schools?",
+    "answers": [
+      {
+        "answer_start": 379,
+        "text": "government schools formerly reserved for white children"
+      },
+      {
+        "answer_start": 379,
+        "text": "government schools formerly reserved for white children"
+      },
+      {
+        "answer_start": 116,
+        "text": "semi-private"
+      }
+    ],
+    "document_id": 19
+  },
+  {
+    "id": "572759dbdd62a815002e9b96",
+    "title": "Private_school",
+    "split": "test",
+    "question": "What notable private school has an endowment of several hundred million dollars?",
+    "answers": [
+      {
+        "answer_start": 304,
+        "text": "Groton School"
+      },
+      {
+        "answer_start": 304,
+        "text": "Groton School"
+      },
+      {
+        "answer_start": 304,
+        "text": "Groton School"
+      }
+    ],
+    "document_id": 25
+  },
+  {
+    "id": "57274712708984140094dbb0",
+    "title": "Private_school",
+    "split": "test",
+    "question": "What region does use the term 'private schools' to refer to universities?",
+    "answers": [
+      {
+        "answer_start": 278,
+        "text": "North America"
+      },
+      {
+        "answer_start": 278,
+        "text": "North America"
+      },
+      {
+        "answer_start": 278,
+        "text": "North America"
+      }
+    ],
+    "document_id": 1
+  },
+  {
+    "id": "57274d9bf1498d1400e8f5f8",
+    "title": "Private_school",
+    "split": "test",
+    "question": "What language is used in Chinese secondary schools in Malaysia?",
+    "answers": [
+      {
+        "answer_start": 589,
+        "text": "English"
+      },
+      {
+        "answer_start": 589,
+        "text": "English"
+      },
+      {
+        "answer_start": 589,
+        "text": "English"
+      }
+    ],
+    "document_id": 12
+  },
+  {
+    "id": "572759665951b619008f8883",
+    "title": "Private_school",
+    "split": "test",
+    "question": "What was the first US state to have compulsory education?",
+    "answers": [
+      {
+        "answer_start": 141,
+        "text": "Massachusetts"
+      },
+      {
+        "answer_start": 141,
+        "text": "Massachusetts"
+      },
+      {
+        "answer_start": 141,
+        "text": "Massachusetts"
+      }
+    ],
+    "document_id": 24
+  },
+  {
+    "id": "57274ca8dd62a815002e9aa8",
+    "title": "Private_school",
+    "split": "test",
+    "question": "In private schools, what language are classes taught in?",
+    "answers": [
+      {
+        "answer_start": 925,
+        "text": "English"
+      },
+      {
+        "answer_start": 925,
+        "text": "English"
+      },
+      {
+        "answer_start": 925,
+        "text": "English"
+      }
+    ],
+    "document_id": 10
+  },
+  {
+    "id": "5727482bf1498d1400e8f5a4",
+    "title": "Private_school",
+    "split": "test",
+    "question": "What religion's schools does the term 'parochial schools' generally refer to?",
+    "answers": [
+      {
+        "answer_start": 515,
+        "text": "Roman Catholic"
+      },
+      {
+        "answer_start": 515,
+        "text": "Roman Catholic"
+      }
+    ],
+    "document_id": 3
+  },
+  {
+    "id": "57274b35f1498d1400e8f5d4",
+    "title": "Private_school",
+    "split": "test",
+    "question": "What are private secondary schools in Germany called?",
+    "answers": [
+      {
+        "answer_start": 0,
+        "text": "Erg\u00e4nzungsschulen"
+      },
+      {
+        "answer_start": 0,
+        "text": "Erg\u00e4nzungsschulen"
+      },
+      {
+        "answer_start": 0,
+        "text": "Erg\u00e4nzungsschulen"
+      }
+    ],
+    "document_id": 8
+  },
+  {
+    "id": "57274a1edd62a815002e9a9b",
+    "title": "Private_school",
+    "split": "test",
+    "question": "The prospect of what event compelled the protection of German private schools?",
+    "answers": [
+      {
+        "answer_start": 289,
+        "text": "second Gleichschaltung"
+      },
+      {
+        "answer_start": 287,
+        "text": "a second Gleichschaltung"
+      },
+      {
+        "answer_start": 287,
+        "text": "a second Gleichschaltung"
+      }
+    ],
+    "document_id": 6
+  },
+  {
+    "id": "572756265951b619008f886f",
+    "title": "Private_school",
+    "split": "test",
+    "question": "What percentage of British children are educated at GSCE level in fee-paying schools?",
+    "answers": [
+      {
+        "answer_start": 529,
+        "text": "9"
+      },
+      {
+        "answer_start": 529,
+        "text": "9"
+      },
+      {
+        "answer_start": 529,
+        "text": "9"
+      }
+    ],
+    "document_id": 21
+  },
+  {
+    "id": "57274f49f1498d1400e8f622",
+    "title": "Private_school",
+    "split": "test",
+    "question": "What group operates St Dominic's College in Wanganui?",
+    "answers": [
+      {
+        "answer_start": 893,
+        "text": "Society of St Pius X"
+      },
+      {
+        "answer_start": 889,
+        "text": "the Society of St Pius X"
+      },
+      {
+        "answer_start": 862,
+        "text": "Catholic schismatic"
+      }
+    ],
+    "document_id": 15
+  },
+  {
+    "id": "57274e145951b619008f87ea",
+    "title": "Private_school",
+    "split": "test",
+    "question": "In Nepalese private schools, what is the primary language of instruction?",
+    "answers": [
+      {
+        "answer_start": 666,
+        "text": "English"
+      },
+      {
+        "answer_start": 666,
+        "text": "English"
+      },
+      {
+        "answer_start": 666,
+        "text": "English"
+      }
+    ],
+    "document_id": 13
+  },
+  {
+    "id": "5727490bdd62a815002e9a83",
+    "title": "Private_school",
+    "split": "test",
+    "question": "What is an example of an article of uniform clothing typically present in Australian private schools?",
+    "answers": [
+      {
+        "answer_start": 688,
+        "text": "blazer"
+      },
+      {
+        "answer_start": 688,
+        "text": "blazer"
+      },
+      {
+        "answer_start": 688,
+        "text": "blazer"
+      }
+    ],
+    "document_id": 4
+  },
+  {
+    "id": "572759665951b619008f8886",
+    "title": "Private_school",
+    "split": "test",
+    "question": "What is the citation for the Pierce v. Society of Sisters case?",
+    "answers": [
+      {
+        "answer_start": 480,
+        "text": "268 U.S. 510"
+      },
+      {
+        "answer_start": 480,
+        "text": "268 U.S. 510"
+      },
+      {
+        "answer_start": 480,
+        "text": "268 U.S. 510 (1925)"
+      }
+    ],
+    "document_id": 24
+  },
+  {
+    "id": "57274a1edd62a815002e9a9a",
+    "title": "Private_school",
+    "split": "test",
+    "question": "What article of the Grundgesetz grants the right to make private schools?",
+    "answers": [
+      {
+        "answer_start": 61,
+        "text": "7"
+      },
+      {
+        "answer_start": 61,
+        "text": "7"
+      },
+      {
+        "answer_start": 61,
+        "text": "7"
+      }
+    ],
+    "document_id": 6
+  },
+  {
+    "id": "57274beff1498d1400e8f5e4",
+    "title": "Private_school",
+    "split": "test",
+    "question": "What is the term for an Indian private school?",
+    "answers": [
+      {
+        "answer_start": 37,
+        "text": "independent"
+      },
+      {
+        "answer_start": 37,
+        "text": "independent schools"
+      },
+      {
+        "answer_start": 37,
+        "text": "independent schools"
+      }
+    ],
+    "document_id": 9
+  },
+  {
+    "id": "572759665951b619008f8884",
+    "title": "Private_school",
+    "split": "test",
+    "question": "In what year did Massachusetts first require children to be educated in schools?",
+    "answers": [
+      {
+        "answer_start": 158,
+        "text": "1852"
+      },
+      {
+        "answer_start": 158,
+        "text": "1852"
+      },
+      {
+        "answer_start": 158,
+        "text": "1852"
+      }
+    ],
+    "document_id": 24
+  },
+  {
+    "id": "572757bef1498d1400e8f691",
+    "title": "Private_school",
+    "split": "test",
+    "question": "What is a derogatory term for the Christian academies that arose in the wake of school desegregation?",
+    "answers": [
+      {
+        "answer_start": 584,
+        "text": "segregation academies"
+      },
+      {
+        "answer_start": 584,
+        "text": "segregation academies"
+      }
+    ],
+    "document_id": 22
+  },
+  {
+    "id": "57295a116aef051400154d47",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "What is the benefit of red algae being red?",
+    "answers": [
+      {
+        "answer_start": 585,
+        "text": "catch more sunlight in deep water"
+      },
+      {
+        "answer_start": 585,
+        "text": "catch more sunlight in deep water"
+      },
+      {
+        "answer_start": 585,
+        "text": "catch more sunlight in deep water"
+      }
+    ],
+    "document_id": 7
+  },
+  {
+    "id": "572973ccaf94a219006aa44d",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "What does damaging photosynthesis systems create?",
+    "answers": [
+      {
+        "answer_start": 372,
+        "text": "reactive oxygen species"
+      },
+      {
+        "answer_start": 372,
+        "text": "reactive oxygen species"
+      },
+      {
+        "answer_start": 372,
+        "text": "reactive oxygen species"
+      }
+    ],
+    "document_id": 47
+  },
+  {
+    "id": "5729784b1d046914007794cd",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "What gets the Z-ring in the right place?",
+    "answers": [
+      {
+        "answer_start": 190,
+        "text": "The Min system"
+      },
+      {
+        "answer_start": 190,
+        "text": "The Min system"
+      },
+      {
+        "answer_start": 194,
+        "text": "Min system"
+      }
+    ],
+    "document_id": 59
+  },
+  {
+    "id": "572962953f37b319004782f5",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "What kind of chloroplasts do Euglenophytes have?",
+    "answers": [
+      {
+        "answer_start": 70,
+        "text": "chloroplasts derived from a green alga"
+      },
+      {
+        "answer_start": 98,
+        "text": "green alga"
+      },
+      {
+        "answer_start": 98,
+        "text": "green alga"
+      }
+    ],
+    "document_id": 10
+  },
+  {
+    "id": "5729582b1d046914007792e3",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "What does 'plastid' mean?",
+    "answers": [
+      {
+        "answer_start": 147,
+        "text": "almost the same thing as chloroplast"
+      },
+      {
+        "answer_start": 172,
+        "text": "chloroplast"
+      },
+      {
+        "answer_start": 172,
+        "text": "chloroplast"
+      }
+    ],
+    "document_id": 5
+  },
+  {
+    "id": "572977fbaf94a219006aa4b1",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "When a plant is injured, what can become proplastids?",
+    "answers": [
+      {
+        "answer_start": 588,
+        "text": "chloroplasts and other plastids"
+      },
+      {
+        "answer_start": 588,
+        "text": "chloroplasts and other plastids can turn back into proplastids"
+      },
+      {
+        "answer_start": 588,
+        "text": "chloroplasts and other plastids"
+      }
+    ],
+    "document_id": 58
+  },
+  {
+    "id": "5729544c3f37b31900478259",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "How are chloroplasts similar to mitochondria?",
+    "answers": [
+      {
+        "answer_start": 260,
+        "text": "contain their own DNA"
+      },
+      {
+        "answer_start": 260,
+        "text": "contain their own DNA"
+      },
+      {
+        "answer_start": 260,
+        "text": "contain their own DNA,"
+      }
+    ],
+    "document_id": 1
+  },
+  {
+    "id": "572961f61d0469140077935b",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "What was the secondary endosymbiotic event?",
+    "answers": [
+      {
+        "answer_start": 219,
+        "text": "a nonphotosynthetic eukaryote engulfed a chloroplast-containing alga but failed to digest it"
+      },
+      {
+        "answer_start": 219,
+        "text": "a nonphotosynthetic eukaryote engulfed a chloroplast-containing alga but failed to digest it"
+      },
+      {
+        "answer_start": 221,
+        "text": "nonphotosynthetic eukaryote engulfed a chloroplast-containing alga but failed to digest it"
+      }
+    ],
+    "document_id": 9
+  },
+  {
+    "id": "57296b151d046914007793f3",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "What kind of chloroplasts do diatoms have?",
+    "answers": [
+      {
+        "answer_start": 319,
+        "text": "a red algal derived chloroplast"
+      },
+      {
+        "answer_start": 321,
+        "text": "red algal"
+      },
+      {
+        "answer_start": 321,
+        "text": "red algal derived"
+      }
+    ],
+    "document_id": 25
+  },
+  {
+    "id": "572966ebaf94a219006aa394",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "What is sometimes but not always counted regarding Durinskia's chloroplast membranes?",
+    "answers": [
+      {
+        "answer_start": 195,
+        "text": "the entire diatom endosymbiont as the chloroplast"
+      },
+      {
+        "answer_start": 195,
+        "text": "the entire diatom endosymbiont"
+      },
+      {
+        "answer_start": 206,
+        "text": "diatom endosymbiont"
+      }
+    ],
+    "document_id": 17
+  },
+  {
+    "id": "5729729a1d0469140077948c",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "What makes plants green?",
+    "answers": [
+      {
+        "answer_start": 149,
+        "text": "the chlorophyll in them"
+      },
+      {
+        "answer_start": 153,
+        "text": "chlorophyll"
+      },
+      {
+        "answer_start": 153,
+        "text": "chlorophyll"
+      }
+    ],
+    "document_id": 44
+  },
+  {
+    "id": "572975a3af94a219006aa468",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "How many G3P molecules leave the cycle?",
+    "answers": [
+      {
+        "answer_start": 479,
+        "text": "one out of every six"
+      },
+      {
+        "answer_start": 483,
+        "text": "out of every six"
+      },
+      {
+        "answer_start": 479,
+        "text": "one out of every six"
+      }
+    ],
+    "document_id": 52
+  },
+  {
+    "id": "572975a3af94a219006aa466",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "What is the result of the Calvin cycle?",
+    "answers": [
+      {
+        "answer_start": 134,
+        "text": "unstable six-carbon molecules that immediately break down"
+      },
+      {
+        "answer_start": 134,
+        "text": "unstable six-carbon molecules"
+      },
+      {
+        "answer_start": 134,
+        "text": "unstable six-carbon molecules"
+      }
+    ],
+    "document_id": 52
+  },
+  {
+    "id": "572969f51d046914007793e1",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "How does the D-loop finish replicating?",
+    "answers": [
+      {
+        "answer_start": 525,
+        "text": "with a rolling circle mechanism"
+      },
+      {
+        "answer_start": 530,
+        "text": "a rolling circle mechanism"
+      },
+      {
+        "answer_start": 525,
+        "text": "with a rolling circle mechanism"
+      }
+    ],
+    "document_id": 22
+  },
+  {
+    "id": "5729723c6aef051400154eeb",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "What do chloroplasts in mesophyll cells store carbon dioxide in?",
+    "answers": [
+      {
+        "answer_start": 331,
+        "text": "a four-carbon compound"
+      },
+      {
+        "answer_start": 331,
+        "text": "a four-carbon compound"
+      },
+      {
+        "answer_start": 331,
+        "text": "a four-carbon compound"
+      }
+    ],
+    "document_id": 43
+  },
+  {
+    "id": "572958cc6aef051400154d2a",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "What chloroplast lineage is Cyanophora in?",
+    "answers": [
+      {
+        "answer_start": 23,
+        "text": "glaucophyte"
+      },
+      {
+        "answer_start": 23,
+        "text": "glaucophyte"
+      },
+      {
+        "answer_start": 110,
+        "text": "glaucophyte chloroplast group"
+      }
+    ],
+    "document_id": 6
+  },
+  {
+    "id": "572966ebaf94a219006aa393",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "How many membranes does Durinskia's chloroplast have?",
+    "answers": [
+      {
+        "answer_start": 141,
+        "text": "up to five"
+      },
+      {
+        "answer_start": 141,
+        "text": "up to five"
+      },
+      {
+        "answer_start": 147,
+        "text": "five"
+      }
+    ],
+    "document_id": 17
+  },
+  {
+    "id": "5729714daf94a219006aa42f",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "What does phycoerytherin appear in?",
+    "answers": [
+      {
+        "answer_start": 217,
+        "text": "red algae"
+      },
+      {
+        "answer_start": 217,
+        "text": "red algae"
+      },
+      {
+        "answer_start": 221,
+        "text": "algae"
+      }
+    ],
+    "document_id": 41
+  },
+  {
+    "id": "572953013f37b3190047824e",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "What does ATP store?",
+    "answers": [
+      {
+        "answer_start": 170,
+        "text": "energy"
+      },
+      {
+        "answer_start": 170,
+        "text": "energy"
+      },
+      {
+        "answer_start": 112,
+        "text": "energy"
+      }
+    ],
+    "document_id": 0
+  },
+  {
+    "id": "572971af6aef051400154ee0",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "What effect does rubisco's flaw have?",
+    "answers": [
+      {
+        "answer_start": 210,
+        "text": "at high oxygen concentrations, rubisco starts accidentally adding oxygen to sugar precursors"
+      },
+      {
+        "answer_start": 210,
+        "text": "at high oxygen concentrations, rubisco starts accidentally adding oxygen to sugar precursors"
+      },
+      {
+        "answer_start": 210,
+        "text": "at high oxygen concentrations, rubisco starts accidentally adding oxygen to sugar precursors"
+      }
+    ],
+    "document_id": 42
+  },
+  {
+    "id": "57296cb21d04691400779407",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "What shape is Chlamydomonas's chloroplasts?",
+    "answers": [
+      {
+        "answer_start": 248,
+        "text": "a cup"
+      },
+      {
+        "answer_start": 248,
+        "text": "a cup"
+      },
+      {
+        "answer_start": 250,
+        "text": "cup"
+      }
+    ],
+    "document_id": 28
+  },
+  {
+    "id": "572974923f37b3190047840c",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "What is the process of changing light into chemical energy?",
+    "answers": [
+      {
+        "answer_start": 60,
+        "text": "photosynthesis"
+      },
+      {
+        "answer_start": 60,
+        "text": "photosynthesis"
+      },
+      {
+        "answer_start": 60,
+        "text": "photosynthesis"
+      }
+    ],
+    "document_id": 49
+  },
+  {
+    "id": "57296de03f37b3190047839d",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "Why do stromules exist?",
+    "answers": [
+      {
+        "answer_start": 286,
+        "text": "to increase the chloroplast's surface area for cross-membrane transport"
+      },
+      {
+        "answer_start": 286,
+        "text": "to increase the chloroplast's surface area"
+      },
+      {
+        "answer_start": 286,
+        "text": "to increase the chloroplast's surface area for cross-membrane transport"
+      }
+    ],
+    "document_id": 31
+  },
+  {
+    "id": "572972f46aef051400154ef6",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "How many chloroplasts are in stomatal guard cells?",
+    "answers": [
+      {
+        "answer_start": 438,
+        "text": "8\u201315 per cell"
+      },
+      {
+        "answer_start": 431,
+        "text": "around 8\u201315"
+      },
+      {
+        "answer_start": 438,
+        "text": "8\u201315"
+      }
+    ],
+    "document_id": 45
+  },
+  {
+    "id": "5729789b6aef051400154f6e",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "How large are the outer PD ring's filaments?",
+    "answers": [
+      {
+        "answer_start": 288,
+        "text": "about 5 nanometers across"
+      },
+      {
+        "answer_start": 288,
+        "text": "about 5 nanometers across"
+      },
+      {
+        "answer_start": 294,
+        "text": "5 nanometers across"
+      }
+    ],
+    "document_id": 60
+  },
+  {
+    "id": "572976183f37b31900478431",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "What is an alternate way to make starch?",
+    "answers": [
+      {
+        "answer_start": 15,
+        "text": "glucose monomers in the chloroplast can be linked together"
+      },
+      {
+        "answer_start": 15,
+        "text": "glucose monomers"
+      },
+      {
+        "answer_start": 15,
+        "text": "glucose monomers in the chloroplast"
+      }
+    ],
+    "document_id": 53
+  },
+  {
+    "id": "572966626aef051400154e13",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "Where did Dinophysis get its chloroplasts from?",
+    "answers": [
+      {
+        "answer_start": 84,
+        "text": "a cryptophyte"
+      },
+      {
+        "answer_start": 86,
+        "text": "cryptophyte"
+      },
+      {
+        "answer_start": 86,
+        "text": "cryptophyte"
+      }
+    ],
+    "document_id": 16
+  },
+  {
+    "id": "572968cf1d046914007793cb",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "What is chloroplast DNA abbreviated as?",
+    "answers": [
+      {
+        "answer_start": 54,
+        "text": "ctDNA, or cpDNA"
+      },
+      {
+        "answer_start": 54,
+        "text": "ctDNA"
+      },
+      {
+        "answer_start": 54,
+        "text": "ctDNA, or cpDNA"
+      }
+    ],
+    "document_id": 20
+  },
+  {
+    "id": "57296e43af94a219006aa3e8",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "What does the chloroplast peripheral reticulum do?",
+    "answers": [
+      {
+        "answer_start": 449,
+        "text": "increase the chloroplast's surface area for cross-membrane transport"
+      },
+      {
+        "answer_start": 446,
+        "text": "to increase the chloroplast's surface area"
+      },
+      {
+        "answer_start": 449,
+        "text": "increase the chloroplast's surface area for cross-membrane transport between its stroma and the cell cytoplasm"
+      }
+    ],
+    "document_id": 32
+  },
+  {
+    "id": "57296a65af94a219006aa3c4",
+    "title": "Chloroplast",
+    "split": "test",
+    "question": "What makes DNA vulnerable to deamination?",
+    "answers": [
+      {
+        "answer_start": 103,
+        "text": "when it is single stranded"
+      },
+      {
+        "answer_start": 103,
+        "text": "when it is single stranded"
+      },
+      {
+        "answer_start": 136,
+        "text": "replication forks form"
+      }
+    ],
+    "document_id": 23
+  }
+]

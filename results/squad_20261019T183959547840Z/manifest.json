@@ -1,0 +1,2153 @@
+{
+  "dataset": "/home/gadmin/repo/AdvanceAlgo-RAG/data/dev-v1.1.json",
+  "dataset_sha256": "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9",
+  "source_url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v1.1.json",
+  "seed": 42,
+  "model": "hf.co/unsloth/Qwen3.5-9B-GGUF:Q6_K",
+  "split": "all",
+  "limit": null,
+  "generation_options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 64,
+    "num_ctx": 4096
+  },
+  "configurations": [
+    [
+      128,
+      512
+    ],
+    [
+      128,
+      1024
+    ],
+    [
+      256,
+      512
+    ],
+    [
+      256,
+      1024
+    ],
+    [
+      512,
+      512
+    ],
+    [
+      512,
+      1024
+    ]
+  ],
+  "methods": [
+    "Query-Anchored",
+    "Fixed-Size",
+    "Sentence-Adaptive"
+  ],
+  "evidence_kind": "answer_sentence_proxy",
+  "candidate_scope": "all paragraphs of the question article; oracle article selection",
+  "selection": [
+    {
+      "id": "56d7270c0d65d214001983f5",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 52
+    },
+    {
+      "id": "56d2045de7d4791d009025f3",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 1
+    },
+    {
+      "id": "56be572b3aeaaa14008c9052",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 8
+    },
+    {
+      "id": "56be5523acb8001400a5032f",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 7
+    },
+    {
+      "id": "56beb4343aeaaa14008c925b",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 11
+    },
+    {
+      "id": "56bec4a33aeaaa14008c93b5",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 39
+    },
+    {
+      "id": "56bec6ac3aeaaa14008c93fe",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 43
+    },
+    {
+      "id": "56d704430d65d214001982e1",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 18
+    },
+    {
+      "id": "56d728a10d65d21400198413",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 45
+    },
+    {
+      "id": "56be5523acb8001400a5032c",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 7
+    },
+    {
+      "id": "56d723560d65d214001983ad",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 38
+    },
+    {
+      "id": "56bec2013aeaaa14008c9374",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 34
+    },
+    {
+      "id": "56d9b7dcdc89441400fdb740",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 32
+    },
+    {
+      "id": "56d9943fdc89441400fdb577",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 9
+    },
+    {
+      "id": "56d9b389dc89441400fdb6ed",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 26
+    },
+    {
+      "id": "56d71ed50d65d2140019837c",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 32
+    },
+    {
+      "id": "56d20362e7d4791d009025e9",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 0
+    },
+    {
+      "id": "56bec5233aeaaa14008c93d0",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 40
+    },
+    {
+      "id": "56d602631c85041400946edb",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 3
+    },
+    {
+      "id": "56d7270c0d65d214001983f4",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 52
+    },
+    {
+      "id": "56becaf93aeaaa14008c9484",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 52
+    },
+    {
+      "id": "56be4e1facb8001400a502f9",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 1
+    },
+    {
+      "id": "56d9c660dc89441400fdb7e8",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 46
+    },
+    {
+      "id": "56bebc383aeaaa14008c9320",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 25
+    },
+    {
+      "id": "56d9a7addc89441400fdb6a8",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 24
+    },
+    {
+      "id": "56bf3c633aeaaa14008c9580",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 5
+    },
+    {
+      "id": "56bebbbf3aeaaa14008c9317",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 24
+    },
+    {
+      "id": "56bec4a33aeaaa14008c93b2",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 39
+    },
+    {
+      "id": "56d9c6e0dc89441400fdb7f4",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 47
+    },
+    {
+      "id": "56bf3a223aeaaa14008c9575",
+      "title": "Super_Bowl_50",
+      "split": "dev",
+      "document_id": 17
+    },
+    {
+      "id": "56e190bce3433e1400422fc9",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 6
+    },
+    {
+      "id": "56e181d9e3433e1400422fa3",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 5
+    },
+    {
+      "id": "56e1c0f6cd28a01900c67b2e",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 23
+    },
+    {
+      "id": "56e181d9e3433e1400422fa4",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 5
+    },
+    {
+      "id": "56e1bd4acd28a01900c67afc",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 22
+    },
+    {
+      "id": "56e1bc3ae3433e1400423106",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 21
+    },
+    {
+      "id": "56e1ec83cd28a01900c67c0b",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 37
+    },
+    {
+      "id": "56e1b355e3433e14004230b1",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 16
+    },
+    {
+      "id": "56e17644e3433e1400422f43",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 2
+    },
+    {
+      "id": "56e202e9e3433e1400423243",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 44
+    },
+    {
+      "id": "56e1c7e2cd28a01900c67b75",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 28
+    },
+    {
+      "id": "56e1dc62cd28a01900c67bca",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 33
+    },
+    {
+      "id": "56e19557e3433e1400422ff0",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 7
+    },
+    {
+      "id": "56e1c0f6cd28a01900c67b2d",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 23
+    },
+    {
+      "id": "56e181d9e3433e1400422fa0",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 5
+    },
+    {
+      "id": "56e1dc62cd28a01900c67bce",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 33
+    },
+    {
+      "id": "56e1b754cd28a01900c67abd",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 18
+    },
+    {
+      "id": "56e1ee4de3433e1400423214",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 38
+    },
+    {
+      "id": "56e1ee4de3433e1400423211",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 38
+    },
+    {
+      "id": "56e1bd4acd28a01900c67afd",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 22
+    },
+    {
+      "id": "56e1ded7cd28a01900c67bd6",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 35
+    },
+    {
+      "id": "56e1a564cd28a01900c67a4c",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 11
+    },
+    {
+      "id": "56e17e6ee3433e1400422f7f",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 4
+    },
+    {
+      "id": "56e2042ecd28a01900c67c1e",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 45
+    },
+    {
+      "id": "56e1f10ee3433e1400423226",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 40
+    },
+    {
+      "id": "56e1aff7cd28a01900c67a6c",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 13
+    },
+    {
+      "id": "56e1b754cd28a01900c67abc",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 18
+    },
+    {
+      "id": "56e200e4cd28a01900c67c18",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 43
+    },
+    {
+      "id": "56e1b00ce3433e140042309e",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 14
+    },
+    {
+      "id": "56e190bce3433e1400422fc8",
+      "title": "Computational_complexity_theory",
+      "split": "dev",
+      "document_id": 6
+    },
+    {
+      "id": "5729ea263f37b319004785c1",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 4
+    },
+    {
+      "id": "5728455bff5b5019007da07a",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 4
+    },
+    {
+      "id": "5729f0db6aef051400155129",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 8
+    },
+    {
+      "id": "572a07c11d046914007796d9",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 17
+    },
+    {
+      "id": "5729ea263f37b319004785bd",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 4
+    },
+    {
+      "id": "5725d16aec44d21400f3d61c",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 8
+    },
+    {
+      "id": "5729ea263f37b319004785be",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 4
+    },
+    {
+      "id": "5729e6313f37b319004785ab",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 2
+    },
+    {
+      "id": "5728349dff5b5019007d9f01",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 0
+    },
+    {
+      "id": "572a0b101d046914007796ec",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 19
+    },
+    {
+      "id": "572841772ca10214002da1a9",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 3
+    },
+    {
+      "id": "572a09abaf94a219006aa75d",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 18
+    },
+    {
+      "id": "5725c41eec44d21400f3d50e",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 3
+    },
+    {
+      "id": "572a064a3f37b3190047865f",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 16
+    },
+    {
+      "id": "572a0bfaaf94a219006aa77a",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 3
+    },
+    {
+      "id": "5725d16aec44d21400f3d61e",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 8
+    },
+    {
+      "id": "5729feaf6aef05140015518b",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 12
+    },
+    {
+      "id": "57283d173acd2414000df791",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 2
+    },
+    {
+      "id": "572a0bebaf94a219006aa773",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 20
+    },
+    {
+      "id": "5729f2646aef051400155130",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 9
+    },
+    {
+      "id": "572a0bfaaf94a219006aa77d",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 3
+    },
+    {
+      "id": "5728455bff5b5019007da078",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 4
+    },
+    {
+      "id": "572a005f1d046914007796bb",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 13
+    },
+    {
+      "id": "57283adcff5b5019007d9f95",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 1
+    },
+    {
+      "id": "5729e500af94a219006aa6b5",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 1
+    },
+    {
+      "id": "5725c071271a42140099d12b",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 2
+    },
+    {
+      "id": "57283adcff5b5019007d9f97",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 1
+    },
+    {
+      "id": "5725be0f271a42140099d11a",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 1
+    },
+    {
+      "id": "5729e2316aef0514001550c6",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 0
+    },
+    {
+      "id": "5729eb34af94a219006aa6cd",
+      "title": "Amazon_rainforest",
+      "split": "test",
+      "document_id": 5
+    },
+    {
+      "id": "572669a9dd62a815002e8417",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 7
+    },
+    {
+      "id": "57265d08708984140094c39a",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 1
+    },
+    {
+      "id": "572665ff708984140094c4c6",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 5
+    },
+    {
+      "id": "57267947f1498d1400e8e0ed",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 15
+    },
+    {
+      "id": "57268066708984140094c824",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 19
+    },
+    {
+      "id": "57266c015951b619008f7239",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 8
+    },
+    {
+      "id": "57268882f1498d1400e8e308",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 24
+    },
+    {
+      "id": "57267ebfdd62a815002e872c",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 18
+    },
+    {
+      "id": "57267640f1498d1400e8e075",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 13
+    },
+    {
+      "id": "5726701add62a815002e84cb",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 10
+    },
+    {
+      "id": "57267d52708984140094c7dc",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 17
+    },
+    {
+      "id": "572673f5708984140094c69c",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 12
+    },
+    {
+      "id": "57266193dd62a815002e832d",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 3
+    },
+    {
+      "id": "572669a9dd62a815002e8416",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 7
+    },
+    {
+      "id": "57266193dd62a815002e832c",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 3
+    },
+    {
+      "id": "572667e2f1498d1400e8de93",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 6
+    },
+    {
+      "id": "57268220f1498d1400e8e218",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 20
+    },
+    {
+      "id": "57267947f1498d1400e8e0ec",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 15
+    },
+    {
+      "id": "572677e7708984140094c724",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 14
+    },
+    {
+      "id": "57268527708984140094c8bf",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 22
+    },
+    {
+      "id": "572683f95951b619008f7527",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 21
+    },
+    {
+      "id": "57267947f1498d1400e8e0ef",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 15
+    },
+    {
+      "id": "572671a5f1498d1400e8dfe6",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 11
+    },
+    {
+      "id": "57268220f1498d1400e8e217",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 20
+    },
+    {
+      "id": "5726701add62a815002e84cc",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 10
+    },
+    {
+      "id": "57266e72f1498d1400e8df8f",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 9
+    },
+    {
+      "id": "572667e2f1498d1400e8de90",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 6
+    },
+    {
+      "id": "572683f95951b619008f7529",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 21
+    },
+    {
+      "id": "57267640f1498d1400e8e077",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 13
+    },
+    {
+      "id": "572686ac5951b619008f75aa",
+      "title": "Geology",
+      "split": "test",
+      "document_id": 23
+    },
+    {
+      "id": "5725d42a89a1e219009abf5b",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 4
+    },
+    {
+      "id": "5725d183271a42140099d23f",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 2
+    },
+    {
+      "id": "5725d662ec44d21400f3d68a",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 5
+    },
+    {
+      "id": "5725db98ec44d21400f3d6c5",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 8
+    },
+    {
+      "id": "5725db98ec44d21400f3d6c6",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 8
+    },
+    {
+      "id": "5725f8f5ec44d21400f3d7b1",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 22
+    },
+    {
+      "id": "5725d34aec44d21400f3d63a",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 3
+    },
+    {
+      "id": "5725f6e138643c19005acf19",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 20
+    },
+    {
+      "id": "5725f5b1271a42140099d375",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 19
+    },
+    {
+      "id": "5725f00938643c19005aceda",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 15
+    },
+    {
+      "id": "5725e748ec44d21400f3d733",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 12
+    },
+    {
+      "id": "5725ec8289a1e219009ac0b2",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 13
+    },
+    {
+      "id": "5725d7e438643c19005acdfb",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 6
+    },
+    {
+      "id": "5725edfe38643c19005acea1",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 14
+    },
+    {
+      "id": "5725f8f5ec44d21400f3d7b3",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 22
+    },
+    {
+      "id": "5725fb8138643c19005acf41",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 24
+    },
+    {
+      "id": "5725ce4d38643c19005acd4e",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 0
+    },
+    {
+      "id": "5725f2c838643c19005acef1",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 17
+    },
+    {
+      "id": "5725f46289a1e219009ac0fe",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 18
+    },
+    {
+      "id": "5725d183271a42140099d241",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 2
+    },
+    {
+      "id": "5725fb8138643c19005acf3f",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 24
+    },
+    {
+      "id": "5725fabc89a1e219009ac128",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 23
+    },
+    {
+      "id": "5725edfe38643c19005ace9f",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 14
+    },
+    {
+      "id": "5725f5b1271a42140099d374",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 19
+    },
+    {
+      "id": "5725daa8ec44d21400f3d6b3",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 7
+    },
+    {
+      "id": "5725fe63ec44d21400f3d7de",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 26
+    },
+    {
+      "id": "5725f190ec44d21400f3d773",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 16
+    },
+    {
+      "id": "5725db98ec44d21400f3d6c9",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 8
+    },
+    {
+      "id": "5725fabc89a1e219009ac12b",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 23
+    },
+    {
+      "id": "5725daa8ec44d21400f3d6b6",
+      "title": "Fresno,_California",
+      "split": "test",
+      "document_id": 7
+    },
+    {
+      "id": "5733f9fa4776f41900661620",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 29
+    },
+    {
+      "id": "5733dab4d058e614000b6409",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 11
+    },
+    {
+      "id": "5733faaf4776f41900661632",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 30
+    },
+    {
+      "id": "5733cf61d058e614000b62e9",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 0
+    },
+    {
+      "id": "5733ea04d058e614000b6595",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 18
+    },
+    {
+      "id": "5733fe73d058e614000b673d",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 34
+    },
+    {
+      "id": "5733db8dd058e614000b642a",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 12
+    },
+    {
+      "id": "5733fe73d058e614000b673e",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 34
+    },
+    {
+      "id": "5733d5704776f4190066130e",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 7
+    },
+    {
+      "id": "57340a094776f4190066177d",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 43
+    },
+    {
+      "id": "5733ef47d058e614000b662c",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 20
+    },
+    {
+      "id": "57340b1bd058e614000b6869",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 44
+    },
+    {
+      "id": "573407d7d058e614000b6815",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 41
+    },
+    {
+      "id": "5733dd4f4776f419006613aa",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 14
+    },
+    {
+      "id": "5733da01d058e614000b63fb",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 10
+    },
+    {
+      "id": "5733f5264776f419006615a5",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 25
+    },
+    {
+      "id": "5733dab4d058e614000b640a",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 11
+    },
+    {
+      "id": "5734025d4776f419006616c3",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 37
+    },
+    {
+      "id": "57340111d058e614000b677d",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 36
+    },
+    {
+      "id": "57340d124776f419006617c0",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 45
+    },
+    {
+      "id": "5733f062d058e614000b6636",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 21
+    },
+    {
+      "id": "5733fd66d058e614000b6736",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 33
+    },
+    {
+      "id": "5733cff84776f419006612b4",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 1
+    },
+    {
+      "id": "5733d5704776f4190066130f",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 7
+    },
+    {
+      "id": "5733f410d058e614000b6666",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 24
+    },
+    {
+      "id": "5733ef47d058e614000b662e",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 20
+    },
+    {
+      "id": "5733e771d058e614000b6548",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 16
+    },
+    {
+      "id": "5733d249d058e614000b6333",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 3
+    },
+    {
+      "id": "573403394776f419006616e0",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 38
+    },
+    {
+      "id": "5733d3cb4776f419006612eb",
+      "title": "French_and_Indian_War",
+      "split": "test",
+      "document_id": 5
+    },
+    {
+      "id": "57273d8bf1498d1400e8f4fe",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 2
+    },
+    {
+      "id": "5727565ef1498d1400e8f676",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 20
+    },
+    {
+      "id": "572751b4708984140094dc1b",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 14
+    },
+    {
+      "id": "57273cca708984140094db36",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 1
+    },
+    {
+      "id": "5727526cdd62a815002e9b0f",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 15
+    },
+    {
+      "id": "57273e50dd62a815002e9a03",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 3
+    },
+    {
+      "id": "5727565ef1498d1400e8f675",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 20
+    },
+    {
+      "id": "572754fff1498d1400e8f663",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 18
+    },
+    {
+      "id": "572750e8dd62a815002e9af3",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 13
+    },
+    {
+      "id": "5727526cdd62a815002e9b11",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 15
+    },
+    {
+      "id": "57273f27dd62a815002e9a0c",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 4
+    },
+    {
+      "id": "572744aff1498d1400e8f589",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 7
+    },
+    {
+      "id": "5727526cdd62a815002e9b0e",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 15
+    },
+    {
+      "id": "57275411dd62a815002e9b31",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 17
+    },
+    {
+      "id": "5727502f708984140094dc09",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 12
+    },
+    {
+      "id": "57274046dd62a815002e9a16",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 5
+    },
+    {
+      "id": "5727526cdd62a815002e9b10",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 15
+    },
+    {
+      "id": "57274046dd62a815002e9a14",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 5
+    },
+    {
+      "id": "572745c6708984140094db9c",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 8
+    },
+    {
+      "id": "57274f67708984140094dbf8",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 11
+    },
+    {
+      "id": "57274e975951b619008f87fb",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 10
+    },
+    {
+      "id": "5727502f708984140094dc0b",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 12
+    },
+    {
+      "id": "572751b4708984140094dc1f",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 14
+    },
+    {
+      "id": "572750e8dd62a815002e9af0",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 13
+    },
+    {
+      "id": "57273e50dd62a815002e9a02",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 3
+    },
+    {
+      "id": "572742bd5951b619008f8788",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 6
+    },
+    {
+      "id": "572742bd5951b619008f8785",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 6
+    },
+    {
+      "id": "572756fe708984140094dc71",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 21
+    },
+    {
+      "id": "57274e0d708984140094dbe7",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 9
+    },
+    {
+      "id": "57273a465951b619008f8701",
+      "title": "Construction",
+      "split": "test",
+      "document_id": 0
+    },
+    {
+      "id": "5728eb1a3acd2414000e01c6",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 16
+    },
+    {
+      "id": "5728e715ff5b5019007da916",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 14
+    },
+    {
+      "id": "572825a92ca10214002d9efe",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 12
+    },
+    {
+      "id": "5728fd3c3f37b31900477f2f",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 25
+    },
+    {
+      "id": "572822233acd2414000df558",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 11
+    },
+    {
+      "id": "57271c235951b619008f860c",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 0
+    },
+    {
+      "id": "572726c9708984140094da7e",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 3
+    },
+    {
+      "id": "5728facd4b864d1900165173",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 22
+    },
+    {
+      "id": "5728ec6a4b864d19001650ac",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 18
+    },
+    {
+      "id": "572726c9708984140094da7b",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 3
+    },
+    {
+      "id": "5728fd3c3f37b31900477f2d",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 25
+    },
+    {
+      "id": "572726c9708984140094da7d",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 3
+    },
+    {
+      "id": "57271f125951b619008f8638",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 1
+    },
+    {
+      "id": "5728d63c4b864d1900164f19",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 2
+    },
+    {
+      "id": "5728fc9e1d04691400778f13",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 24
+    },
+    {
+      "id": "5728e5224b864d1900165032",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 12
+    },
+    {
+      "id": "572825a92ca10214002d9f00",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 12
+    },
+    {
+      "id": "57282dfb4b864d190016466b",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 14
+    },
+    {
+      "id": "5728eef92ca10214002daab3",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 20
+    },
+    {
+      "id": "5728e07e3acd2414000e00ec",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 10
+    },
+    {
+      "id": "572822233acd2414000df556",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 11
+    },
+    {
+      "id": "5728e5f43acd2414000e0173",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 13
+    },
+    {
+      "id": "572812e74b864d19001643d2",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 6
+    },
+    {
+      "id": "5728e8212ca10214002daa6e",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 15
+    },
+    {
+      "id": "5728e8212ca10214002daa6f",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 15
+    },
+    {
+      "id": "5728e07e3acd2414000e00e9",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 10
+    },
+    {
+      "id": "572825a92ca10214002d9f02",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 12
+    },
+    {
+      "id": "5728facd4b864d1900165170",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 22
+    },
+    {
+      "id": "5728dafe3acd2414000e005e",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 6
+    },
+    {
+      "id": "5728202c4b864d19001644ec",
+      "title": "Civil_disobedience",
+      "split": "test",
+      "document_id": 10
+    },
+    {
+      "id": "5727478cf1498d1400e8f59e",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 2
+    },
+    {
+      "id": "572759dbdd62a815002e9b97",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 25
+    },
+    {
+      "id": "57275409708984140094dc37",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 19
+    },
+    {
+      "id": "57274e145951b619008f87e8",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 13
+    },
+    {
+      "id": "57274d1cdd62a815002e9aaf",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 11
+    },
+    {
+      "id": "57274e145951b619008f87e7",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 13
+    },
+    {
+      "id": "57274d9bf1498d1400e8f5f9",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 12
+    },
+    {
+      "id": "57274eca5951b619008f87ff",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 14
+    },
+    {
+      "id": "572756265951b619008f8870",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 21
+    },
+    {
+      "id": "57274712708984140094dbaf",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 1
+    },
+    {
+      "id": "572754dd708984140094dc3c",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 20
+    },
+    {
+      "id": "57275409708984140094dc36",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 19
+    },
+    {
+      "id": "57275409708984140094dc35",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 19
+    },
+    {
+      "id": "572759dbdd62a815002e9b96",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 25
+    },
+    {
+      "id": "57274712708984140094dbb0",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 1
+    },
+    {
+      "id": "57274d9bf1498d1400e8f5f8",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 12
+    },
+    {
+      "id": "572759665951b619008f8883",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 24
+    },
+    {
+      "id": "57274ca8dd62a815002e9aa8",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 10
+    },
+    {
+      "id": "5727482bf1498d1400e8f5a4",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 3
+    },
+    {
+      "id": "57274b35f1498d1400e8f5d4",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 8
+    },
+    {
+      "id": "57274a1edd62a815002e9a9b",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 6
+    },
+    {
+      "id": "572756265951b619008f886f",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 21
+    },
+    {
+      "id": "57274f49f1498d1400e8f622",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 15
+    },
+    {
+      "id": "57274e145951b619008f87ea",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 13
+    },
+    {
+      "id": "5727490bdd62a815002e9a83",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 4
+    },
+    {
+      "id": "572759665951b619008f8886",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 24
+    },
+    {
+      "id": "57274a1edd62a815002e9a9a",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 6
+    },
+    {
+      "id": "57274beff1498d1400e8f5e4",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 9
+    },
+    {
+      "id": "572759665951b619008f8884",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 24
+    },
+    {
+      "id": "572757bef1498d1400e8f691",
+      "title": "Private_school",
+      "split": "test",
+      "document_id": 22
+    },
+    {
+      "id": "57295a116aef051400154d47",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 7
+    },
+    {
+      "id": "572973ccaf94a219006aa44d",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 47
+    },
+    {
+      "id": "5729784b1d046914007794cd",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 59
+    },
+    {
+      "id": "572962953f37b319004782f5",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 10
+    },
+    {
+      "id": "5729582b1d046914007792e3",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 5
+    },
+    {
+      "id": "572977fbaf94a219006aa4b1",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 58
+    },
+    {
+      "id": "5729544c3f37b31900478259",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 1
+    },
+    {
+      "id": "572961f61d0469140077935b",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 9
+    },
+    {
+      "id": "57296b151d046914007793f3",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 25
+    },
+    {
+      "id": "572966ebaf94a219006aa394",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 17
+    },
+    {
+      "id": "5729729a1d0469140077948c",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 44
+    },
+    {
+      "id": "572975a3af94a219006aa468",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 52
+    },
+    {
+      "id": "572975a3af94a219006aa466",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 52
+    },
+    {
+      "id": "572969f51d046914007793e1",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 22
+    },
+    {
+      "id": "5729723c6aef051400154eeb",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 43
+    },
+    {
+      "id": "572958cc6aef051400154d2a",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 6
+    },
+    {
+      "id": "572966ebaf94a219006aa393",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 17
+    },
+    {
+      "id": "5729714daf94a219006aa42f",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 41
+    },
+    {
+      "id": "572953013f37b3190047824e",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 0
+    },
+    {
+      "id": "572971af6aef051400154ee0",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 42
+    },
+    {
+      "id": "57296cb21d04691400779407",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 28
+    },
+    {
+      "id": "572974923f37b3190047840c",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 49
+    },
+    {
+      "id": "57296de03f37b3190047839d",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 31
+    },
+    {
+      "id": "572972f46aef051400154ef6",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 45
+    },
+    {
+      "id": "5729789b6aef051400154f6e",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 60
+    },
+    {
+      "id": "572976183f37b31900478431",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 53
+    },
+    {
+      "id": "572966626aef051400154e13",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 16
+    },
+    {
+      "id": "572968cf1d046914007793cb",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 20
+    },
+    {
+      "id": "57296e43af94a219006aa3e8",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 32
+    },
+    {
+      "id": "57296a65af94a219006aa3c4",
+      "title": "Chloroplast",
+      "split": "test",
+      "document_id": 23
+    }
+  ],
+  "run_question_ids": [
+    "56d7270c0d65d214001983f5",
+    "56d2045de7d4791d009025f3",
+    "56be572b3aeaaa14008c9052",
+    "56be5523acb8001400a5032f",
+    "56beb4343aeaaa14008c925b",
+    "56bec4a33aeaaa14008c93b5",
+    "56bec6ac3aeaaa14008c93fe",
+    "56d704430d65d214001982e1",
+    "56d728a10d65d21400198413",
+    "56be5523acb8001400a5032c",
+    "56d723560d65d214001983ad",
+    "56bec2013aeaaa14008c9374",
+    "56d9b7dcdc89441400fdb740",
+    "56d9943fdc89441400fdb577",
+    "56d9b389dc89441400fdb6ed",
+    "56d71ed50d65d2140019837c",
+    "56d20362e7d4791d009025e9",
+    "56bec5233aeaaa14008c93d0",
+    "56d602631c85041400946edb",
+    "56d7270c0d65d214001983f4",
+    "56becaf93aeaaa14008c9484",
+    "56be4e1facb8001400a502f9",
+    "56d9c660dc89441400fdb7e8",
+    "56bebc383aeaaa14008c9320",
+    "56d9a7addc89441400fdb6a8",
+    "56bf3c633aeaaa14008c9580",
+    "56bebbbf3aeaaa14008c9317",
+    "56bec4a33aeaaa14008c93b2",
+    "56d9c6e0dc89441400fdb7f4",
+    "56bf3a223aeaaa14008c9575",
+    "56e190bce3433e1400422fc9",
+    "56e181d9e3433e1400422fa3",
+    "56e1c0f6cd28a01900c67b2e",
+    "56e181d9e3433e1400422fa4",
+    "56e1bd4acd28a01900c67afc",
+    "56e1bc3ae3433e1400423106",
+    "56e1ec83cd28a01900c67c0b",
+    "56e1b355e3433e14004230b1",
+    "56e17644e3433e1400422f43",
+    "56e202e9e3433e1400423243",
+    "56e1c7e2cd28a01900c67b75",
+    "56e1dc62cd28a01900c67bca",
+    "56e19557e3433e1400422ff0",
+    "56e1c0f6cd28a01900c67b2d",
+    "56e181d9e3433e1400422fa0",
+    "56e1dc62cd28a01900c67bce",
+    "56e1b754cd28a01900c67abd",
+    "56e1ee4de3433e1400423214",
+    "56e1ee4de3433e1400423211",
+    "56e1bd4acd28a01900c67afd",
+    "56e1ded7cd28a01900c67bd6",
+    "56e1a564cd28a01900c67a4c",
+    "56e17e6ee3433e1400422f7f",
+    "56e2042ecd28a01900c67c1e",
+    "56e1f10ee3433e1400423226",
+    "56e1aff7cd28a01900c67a6c",
+    "56e1b754cd28a01900c67abc",
+    "56e200e4cd28a01900c67c18",
+    "56e1b00ce3433e140042309e",
+    "56e190bce3433e1400422fc8",
+    "5729ea263f37b319004785c1",
+    "5728455bff5b5019007da07a",
+    "5729f0db6aef051400155129",
+    "572a07c11d046914007796d9",
+    "5729ea263f37b319004785bd",
+    "5725d16aec44d21400f3d61c",
+    "5729ea263f37b319004785be",
+    "5729e6313f37b319004785ab",
+    "5728349dff5b5019007d9f01",
+    "572a0b101d046914007796ec",
+    "572841772ca10214002da1a9",
+    "572a09abaf94a219006aa75d",
+    "5725c41eec44d21400f3d50e",
+    "572a064a3f37b3190047865f",
+    "572a0bfaaf94a219006aa77a",
+    "5725d16aec44d21400f3d61e",
+    "5729feaf6aef05140015518b",
+    "57283d173acd2414000df791",
+    "572a0bebaf94a219006aa773",
+    "5729f2646aef051400155130",
+    "572a0bfaaf94a219006aa77d",
+    "5728455bff5b5019007da078",
+    "572a005f1d046914007796bb",
+    "57283adcff5b5019007d9f95",
+    "5729e500af94a219006aa6b5",
+    "5725c071271a42140099d12b",
+    "57283adcff5b5019007d9f97",
+    "5725be0f271a42140099d11a",
+    "5729e2316aef0514001550c6",
+    "5729eb34af94a219006aa6cd",
+    "572669a9dd62a815002e8417",
+    "57265d08708984140094c39a",
+    "572665ff708984140094c4c6",
+    "57267947f1498d1400e8e0ed",
+    "57268066708984140094c824",
+    "57266c015951b619008f7239",
+    "57268882f1498d1400e8e308",
+    "57267ebfdd62a815002e872c",
+    "57267640f1498d1400e8e075",
+    "5726701add62a815002e84cb",
+    "57267d52708984140094c7dc",
+    "572673f5708984140094c69c",
+    "57266193dd62a815002e832d",
+    "572669a9dd62a815002e8416",
+    "57266193dd62a815002e832c",
+    "572667e2f1498d1400e8de93",
+    "57268220f1498d1400e8e218",
+    "57267947f1498d1400e8e0ec",
+    "572677e7708984140094c724",
+    "57268527708984140094c8bf",
+    "572683f95951b619008f7527",
+    "57267947f1498d1400e8e0ef",
+    "572671a5f1498d1400e8dfe6",
+    "57268220f1498d1400e8e217",
+    "5726701add62a815002e84cc",
+    "57266e72f1498d1400e8df8f",
+    "572667e2f1498d1400e8de90",
+    "572683f95951b619008f7529",
+    "57267640f1498d1400e8e077",
+    "572686ac5951b619008f75aa",
+    "5725d42a89a1e219009abf5b",
+    "5725d183271a42140099d23f",
+    "5725d662ec44d21400f3d68a",
+    "5725db98ec44d21400f3d6c5",
+    "5725db98ec44d21400f3d6c6",
+    "5725f8f5ec44d21400f3d7b1",
+    "5725d34aec44d21400f3d63a",
+    "5725f6e138643c19005acf19",
+    "5725f5b1271a42140099d375",
+    "5725f00938643c19005aceda",
+    "5725e748ec44d21400f3d733",
+    "5725ec8289a1e219009ac0b2",
+    "5725d7e438643c19005acdfb",
+    "5725edfe38643c19005acea1",
+    "5725f8f5ec44d21400f3d7b3",
+    "5725fb8138643c19005acf41",
+    "5725ce4d38643c19005acd4e",
+    "5725f2c838643c19005acef1",
+    "5725f46289a1e219009ac0fe",
+    "5725d183271a42140099d241",
+    "5725fb8138643c19005acf3f",
+    "5725fabc89a1e219009ac128",
+    "5725edfe38643c19005ace9f",
+    "5725f5b1271a42140099d374",
+    "5725daa8ec44d21400f3d6b3",
+    "5725fe63ec44d21400f3d7de",
+    "5725f190ec44d21400f3d773",
+    "5725db98ec44d21400f3d6c9",
+    "5725fabc89a1e219009ac12b",
+    "5725daa8ec44d21400f3d6b6",
+    "5733f9fa4776f41900661620",
+    "5733dab4d058e614000b6409",
+    "5733faaf4776f41900661632",
+    "5733cf61d058e614000b62e9",
+    "5733ea04d058e614000b6595",
+    "5733fe73d058e614000b673d",
+    "5733db8dd058e614000b642a",
+    "5733fe73d058e614000b673e",
+    "5733d5704776f4190066130e",
+    "57340a094776f4190066177d",
+    "5733ef47d058e614000b662c",
+    "57340b1bd058e614000b6869",
+    "573407d7d058e614000b6815",
+    "5733dd4f4776f419006613aa",
+    "5733da01d058e614000b63fb",
+    "5733f5264776f419006615a5",
+    "5733dab4d058e614000b640a",
+    "5734025d4776f419006616c3",
+    "57340111d058e614000b677d",
+    "57340d124776f419006617c0",
+    "5733f062d058e614000b6636",
+    "5733fd66d058e614000b6736",
+    "5733cff84776f419006612b4",
+    "5733d5704776f4190066130f",
+    "5733f410d058e614000b6666",
+    "5733ef47d058e614000b662e",
+    "5733e771d058e614000b6548",
+    "5733d249d058e614000b6333",
+    "573403394776f419006616e0",
+    "5733d3cb4776f419006612eb",
+    "57273d8bf1498d1400e8f4fe",
+    "5727565ef1498d1400e8f676",
+    "572751b4708984140094dc1b",
+    "57273cca708984140094db36",
+    "5727526cdd62a815002e9b0f",
+    "57273e50dd62a815002e9a03",
+    "5727565ef1498d1400e8f675",
+    "572754fff1498d1400e8f663",
+    "572750e8dd62a815002e9af3",
+    "5727526cdd62a815002e9b11",
+    "57273f27dd62a815002e9a0c",
+    "572744aff1498d1400e8f589",
+    "5727526cdd62a815002e9b0e",
+    "57275411dd62a815002e9b31",
+    "5727502f708984140094dc09",
+    "57274046dd62a815002e9a16",
+    "5727526cdd62a815002e9b10",
+    "57274046dd62a815002e9a14",
+    "572745c6708984140094db9c",
+    "57274f67708984140094dbf8",
+    "57274e975951b619008f87fb",
+    "5727502f708984140094dc0b",
+    "572751b4708984140094dc1f",
+    "572750e8dd62a815002e9af0",
+    "57273e50dd62a815002e9a02",
+    "572742bd5951b619008f8788",
+    "572742bd5951b619008f8785",
+    "572756fe708984140094dc71",
+    "57274e0d708984140094dbe7",
+    "57273a465951b619008f8701",
+    "5728eb1a3acd2414000e01c6",
+    "5728e715ff5b5019007da916",
+    "572825a92ca10214002d9efe",
+    "5728fd3c3f37b31900477f2f",
+    "572822233acd2414000df558",
+    "57271c235951b619008f860c",
+    "572726c9708984140094da7e",
+    "5728facd4b864d1900165173",
+    "5728ec6a4b864d19001650ac",
+    "572726c9708984140094da7b",
+    "5728fd3c3f37b31900477f2d",
+    "572726c9708984140094da7d",
+    "57271f125951b619008f8638",
+    "5728d63c4b864d1900164f19",
+    "5728fc9e1d04691400778f13",
+    "5728e5224b864d1900165032",
+    "572825a92ca10214002d9f00",
+    "57282dfb4b864d190016466b",
+    "5728eef92ca10214002daab3",
+    "5728e07e3acd2414000e00ec",
+    "572822233acd2414000df556",
+    "5728e5f43acd2414000e0173",
+    "572812e74b864d19001643d2",
+    "5728e8212ca10214002daa6e",
+    "5728e8212ca10214002daa6f",
+    "5728e07e3acd2414000e00e9",
+    "572825a92ca10214002d9f02",
+    "5728facd4b864d1900165170",
+    "5728dafe3acd2414000e005e",
+    "5728202c4b864d19001644ec",
+    "5727478cf1498d1400e8f59e",
+    "572759dbdd62a815002e9b97",
+    "57275409708984140094dc37",
+    "57274e145951b619008f87e8",
+    "57274d1cdd62a815002e9aaf",
+    "57274e145951b619008f87e7",
+    "57274d9bf1498d1400e8f5f9",
+    "57274eca5951b619008f87ff",
+    "572756265951b619008f8870",
+    "57274712708984140094dbaf",
+    "572754dd708984140094dc3c",
+    "57275409708984140094dc36",
+    "57275409708984140094dc35",
+    "572759dbdd62a815002e9b96",
+    "57274712708984140094dbb0",
+    "57274d9bf1498d1400e8f5f8",
+    "572759665951b619008f8883",
+    "57274ca8dd62a815002e9aa8",
+    "5727482bf1498d1400e8f5a4",
+    "57274b35f1498d1400e8f5d4",
+    "57274a1edd62a815002e9a9b",
+    "572756265951b619008f886f",
+    "57274f49f1498d1400e8f622",
+    "57274e145951b619008f87ea",
+    "5727490bdd62a815002e9a83",
+    "572759665951b619008f8886",
+    "57274a1edd62a815002e9a9a",
+    "57274beff1498d1400e8f5e4",
+    "572759665951b619008f8884",
+    "572757bef1498d1400e8f691",
+    "57295a116aef051400154d47",
+    "572973ccaf94a219006aa44d",
+    "5729784b1d046914007794cd",
+    "572962953f37b319004782f5",
+    "5729582b1d046914007792e3",
+    "572977fbaf94a219006aa4b1",
+    "5729544c3f37b31900478259",
+    "572961f61d0469140077935b",
+    "57296b151d046914007793f3",
+    "572966ebaf94a219006aa394",
+    "5729729a1d0469140077948c",
+    "572975a3af94a219006aa468",
+    "572975a3af94a219006aa466",
+    "572969f51d046914007793e1",
+    "5729723c6aef051400154eeb",
+    "572958cc6aef051400154d2a",
+    "572966ebaf94a219006aa393",
+    "5729714daf94a219006aa42f",
+    "572953013f37b3190047824e",
+    "572971af6aef051400154ee0",
+    "57296cb21d04691400779407",
+    "572974923f37b3190047840c",
+    "57296de03f37b3190047839d",
+    "572972f46aef051400154ef6",
+    "5729789b6aef051400154f6e",
+    "572976183f37b31900478431",
+    "572966626aef051400154e13",
+    "572968cf1d046914007793cb",
+    "57296e43af94a219006aa3e8",
+    "57296a65af94a219006aa3c4"
+  ],
+  "note": "Project dev/test splits of SQuAD public dev data, not official SQuAD test scores. Sentence-Adaptive is a simplified baseline."
+}

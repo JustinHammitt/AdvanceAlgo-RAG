@@ -1,0 +1,1403 @@
+{
+  "question": "Which scientist developed the theory of general relativity?",
+  "references": [
+    "Albert Einstein",
+    "Einstein"
+  ],
+  "adaptive_backend": {
+    "upstream_commit": "ea87ce8e1a97888f3f179e7f1359ff7f43fb179d",
+    "embedding_model": "jinaai/jina-embeddings-v3",
+    "coreference_model": "sapienzanlp/maverick-mes-ontonotes",
+    "device": "cpu",
+    "package_version": "0.1.0",
+    "sentence_model": "en_core_web_sm",
+    "token_unit": "regex_word",
+    "window_context_tokens": 3000,
+    "block_tolerance_chars": 5
+  },
+  "adaptive_startup_ms": 11200.284359001671,
+  "adaptive_selection": {
+    "128": [
+      {
+        "strategy": "recursive_full",
+        "mean_score": 0.6957896649837494,
+        "minimum_tokens": 100,
+        "maximum_tokens": 128,
+        "candidates": [
+          {
+            "strategy": "recursive_full",
+            "regions": [
+              [
+                0,
+                46
+              ]
+            ],
+            "metrics": {
+              "RC": 1.0,
+              "ICC": 0.7831586599349976,
+              "DCC": null,
+              "BI": 1.0,
+              "SC": 0.0
+            },
+            "applicable_metrics": [
+              "RC",
+              "ICC",
+              "BI",
+              "SC"
+            ],
+            "mean_score": 0.6957896649837494
+          },
+          {
+            "strategy": "recursive_half",
+            "regions": [
+              [
+                0,
+                46
+              ]
+            ],
+            "metrics": {
+              "RC": 1.0,
+              "ICC": 0.7831586599349976,
+              "DCC": null,
+              "BI": 1.0,
+              "SC": 0.0
+            },
+            "applicable_metrics": [
+              "RC",
+              "ICC",
+              "BI",
+              "SC"
+            ],
+            "mean_score": 0.6957896649837494
+          },
+          {
+            "strategy": "paragraph",
+            "regions": [
+              [
+                0,
+                46
+              ]
+            ],
+            "metrics": {
+              "RC": 1.0,
+              "ICC": 0.7831586599349976,
+              "DCC": null,
+              "BI": 1.0,
+              "SC": 0.0
+            },
+            "applicable_metrics": [
+              "RC",
+              "ICC",
+              "BI",
+              "SC"
+            ],
+            "mean_score": 0.6957896649837494
+          },
+          {
+            "strategy": "sentence",
+            "regions": [
+              [
+                0,
+                46
+              ]
+            ],
+            "metrics": {
+              "RC": 1.0,
+              "ICC": 0.7831586599349976,
+              "DCC": null,
+              "BI": 1.0,
+              "SC": 0.0
+            },
+            "applicable_metrics": [
+              "RC",
+              "ICC",
+              "BI",
+              "SC"
+            ],
+            "mean_score": 0.6957896649837494
+          }
+        ],
+        "backend": {
+          "upstream_commit": "ea87ce8e1a97888f3f179e7f1359ff7f43fb179d",
+          "embedding_model": "jinaai/jina-embeddings-v3",
+          "coreference_model": "sapienzanlp/maverick-mes-ontonotes",
+          "device": "cpu",
+          "package_version": "0.1.0",
+          "sentence_model": "en_core_web_sm",
+          "token_unit": "regex_word",
+          "window_context_tokens": 3000,
+          "block_tolerance_chars": 5
+        }
+      }
+    ],
+    "256": [
+      {
+        "strategy": "recursive_full",
+        "mean_score": 0.6957896649837494,
+        "minimum_tokens": 100,
+        "maximum_tokens": 256,
+        "candidates": [
+          {
+            "strategy": "recursive_full",
+            "regions": [
+              [
+                0,
+                46
+              ]
+            ],
+            "metrics": {
+              "RC": 1.0,
+              "ICC": 0.7831586599349976,
+              "DCC": null,
+              "BI": 1.0,
+              "SC": 0.0
+            },
+            "applicable_metrics": [
+              "RC",
+              "ICC",
+              "BI",
+              "SC"
+            ],
+            "mean_score": 0.6957896649837494
+          },
+          {
+            "strategy": "recursive_half",
+            "regions": [
+              [
+                0,
+                46
+              ]
+            ],
+            "metrics": {
+              "RC": 1.0,
+              "ICC": 0.7831586599349976,
+              "DCC": null,
+              "BI": 1.0,
+              "SC": 0.0
+            },
+            "applicable_metrics": [
+              "RC",
+              "ICC",
+              "BI",
+              "SC"
+            ],
+            "mean_score": 0.6957896649837494
+          },
+          {
+            "strategy": "paragraph",
+            "regions": [
+              [
+                0,
+                46
+              ]
+            ],
+            "metrics": {
+              "RC": 1.0,
+              "ICC": 0.7831586599349976,
+              "DCC": null,
+              "BI": 1.0,
+              "SC": 0.0
+            },
+            "applicable_metrics": [
+              "RC",
+              "ICC",
+              "BI",
+              "SC"
+            ],
+            "mean_score": 0.6957896649837494
+          },
+          {
+            "strategy": "sentence",
+            "regions": [
+              [
+                0,
+                46
+              ]
+            ],
+            "metrics": {
+              "RC": 1.0,
+              "ICC": 0.7831586599349976,
+              "DCC": null,
+              "BI": 1.0,
+              "SC": 0.0
+            },
+            "applicable_metrics": [
+              "RC",
+              "ICC",
+              "BI",
+              "SC"
+            ],
+            "mean_score": 0.6957896649837494
+          }
+        ],
+        "backend": {
+          "upstream_commit": "ea87ce8e1a97888f3f179e7f1359ff7f43fb179d",
+          "embedding_model": "jinaai/jina-embeddings-v3",
+          "coreference_model": "sapienzanlp/maverick-mes-ontonotes",
+          "device": "cpu",
+          "package_version": "0.1.0",
+          "sentence_model": "en_core_web_sm",
+          "token_unit": "regex_word",
+          "window_context_tokens": 3000,
+          "block_tolerance_chars": 5
+        }
+      }
+    ],
+    "512": [
+      {
+        "strategy": "recursive_full",
+        "mean_score": 0.6957896649837494,
+        "minimum_tokens": 100,
+        "maximum_tokens": 512,
+        "candidates": [
+          {
+            "strategy": "recursive_full",
+            "regions": [
+              [
+                0,
+                46
+              ]
+            ],
+            "metrics": {
+              "RC": 1.0,
+              "ICC": 0.7831586599349976,
+              "DCC": null,
+              "BI": 1.0,
+              "SC": 0.0
+            },
+            "applicable_metrics": [
+              "RC",
+              "ICC",
+              "BI",
+              "SC"
+            ],
+            "mean_score": 0.6957896649837494
+          },
+          {
+            "strategy": "recursive_half",
+            "regions": [
+              [
+                0,
+                46
+              ]
+            ],
+            "metrics": {
+              "RC": 1.0,
+              "ICC": 0.7831586599349976,
+              "DCC": null,
+              "BI": 1.0,
+              "SC": 0.0
+            },
+            "applicable_metrics": [
+              "RC",
+              "ICC",
+              "BI",
+              "SC"
+            ],
+            "mean_score": 0.6957896649837494
+          },
+          {
+            "strategy": "paragraph",
+            "regions": [
+              [
+                0,
+                46
+              ]
+            ],
+            "metrics": {
+              "RC": 1.0,
+              "ICC": 0.7831586599349976,
+              "DCC": null,
+              "BI": 1.0,
+              "SC": 0.0
+            },
+            "applicable_metrics": [
+              "RC",
+              "ICC",
+              "BI",
+              "SC"
+            ],
+            "mean_score": 0.6957896649837494
+          },
+          {
+            "strategy": "sentence",
+            "regions": [
+              [
+                0,
+                46
+              ]
+            ],
+            "metrics": {
+              "RC": 1.0,
+              "ICC": 0.7831586599349976,
+              "DCC": null,
+              "BI": 1.0,
+              "SC": 0.0
+            },
+            "applicable_metrics": [
+              "RC",
+              "ICC",
+              "BI",
+              "SC"
+            ],
+            "mean_score": 0.6957896649837494
+          }
+        ],
+        "backend": {
+          "upstream_commit": "ea87ce8e1a97888f3f179e7f1359ff7f43fb179d",
+          "embedding_model": "jinaai/jina-embeddings-v3",
+          "coreference_model": "sapienzanlp/maverick-mes-ontonotes",
+          "device": "cpu",
+          "package_version": "0.1.0",
+          "sentence_model": "en_core_web_sm",
+          "token_unit": "regex_word",
+          "window_context_tokens": 3000,
+          "block_tolerance_chars": 5
+        }
+      }
+    ],
+    "32": [
+      {
+        "strategy": "paragraph",
+        "mean_score": 0.5704691966374715,
+        "minimum_tokens": 32,
+        "maximum_tokens": 32,
+        "candidates": [
+          {
+            "strategy": "recursive_full",
+            "regions": [
+              [
+                0,
+                22
+              ],
+              [
+                22,
+                46
+              ]
+            ],
+            "metrics": {
+              "RC": 1.0,
+              "ICC": 0.822709321975708,
+              "DCC": 0.9319552183151245,
+              "BI": 0.0,
+              "SC": 0.0
+            },
+            "applicable_metrics": [
+              "RC",
+              "ICC",
+              "DCC",
+              "BI",
+              "SC"
+            ],
+            "mean_score": 0.5509329080581665
+          },
+          {
+            "strategy": "recursive_half",
+            "regions": [
+              [
+                0,
+                8
+              ],
+              [
+                8,
+                24
+              ],
+              [
+                24,
+                39
+              ],
+              [
+                39,
+                46
+              ]
+            ],
+            "metrics": {
+              "RC": 0.0,
+              "ICC": 0.8358648419380188,
+              "DCC": 0.8018199801445007,
+              "BI": 0.0,
+              "SC": 0.0
+            },
+            "applicable_metrics": [
+              "RC",
+              "ICC",
+              "DCC",
+              "BI",
+              "SC"
+            ],
+            "mean_score": 0.32753696441650393
+          },
+          {
+            "strategy": "paragraph",
+            "regions": [
+              [
+                0,
+                32
+              ],
+              [
+                32,
+                46
+              ]
+            ],
+            "metrics": {
+              "RC": 0.6666666666666667,
+              "ICC": 0.8344766497612,
+              "DCC": 0.851202666759491,
+              "BI": 0.0,
+              "SC": 0.5
+            },
+            "applicable_metrics": [
+              "RC",
+              "ICC",
+              "DCC",
+              "BI",
+              "SC"
+            ],
+            "mean_score": 0.5704691966374715
+          },
+          {
+            "strategy": "sentence",
+            "regions": [
+              [
+                0,
+                22
+              ],
+              [
+                22,
+                46
+              ]
+            ],
+            "metrics": {
+              "RC": 1.0,
+              "ICC": 0.822709321975708,
+              "DCC": 0.9319552183151245,
+              "BI": 0.0,
+              "SC": 0.0
+            },
+            "applicable_metrics": [
+              "RC",
+              "ICC",
+              "DCC",
+              "BI",
+              "SC"
+            ],
+            "mean_score": 0.5509329080581665
+          }
+        ],
+        "backend": {
+          "upstream_commit": "ea87ce8e1a97888f3f179e7f1359ff7f43fb179d",
+          "embedding_model": "jinaai/jina-embeddings-v3",
+          "coreference_model": "sapienzanlp/maverick-mes-ontonotes",
+          "device": "cpu",
+          "package_version": "0.1.0",
+          "sentence_model": "en_core_web_sm",
+          "token_unit": "regex_word",
+          "window_context_tokens": 3000,
+          "block_tolerance_chars": 5
+        }
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "document_id": 0,
+      "start_token": 0,
+      "end_token": 8,
+      "text": "albert einstein was a german-born theoretical physicist."
+    },
+    {
+      "document_id": 0,
+      "start_token": 22,
+      "end_token": 39,
+      "text": "in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime."
+    }
+  ],
+  "model": "qwen3.8:27b",
+  "base_url": "http://192.168.1.14:11434",
+  "think": false,
+  "generation_options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 64,
+    "num_ctx": 4096
+  },
+  "note": "Single example; Adaptive Chunking uses the paper metrics with a SQuAD candidate pool. Identical prompts reuse one model response.",
+  "results": [
+    {
+      "method": "Query-Anchored",
+      "chunk_limit": 128,
+      "context_budget": 512,
+      "evidence_recall": 1.0,
+      "precision": 0.5434782608695652,
+      "completeness": 1,
+      "context_tokens": 46,
+      "exact_match": 1.0,
+      "answer_f1": 1.0,
+      "no_query_match": false,
+      "preprocessing_ms": 0.0,
+      "retrieval_ms": 0.18662300135474652,
+      "prediction": "Albert Einstein",
+      "generation_status": "complete",
+      "generation_error": null,
+      "selected_spans": [
+        {
+          "document_id": 0,
+          "start_token": 0,
+          "end_token": 21,
+          "start_char": 0,
+          "end_char": 139,
+          "text": "albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern",
+          "matched_terms": [
+            "developed",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.46285714285714286,
+          "token_count": 21
+        },
+        {
+          "document_id": 0,
+          "start_token": 21,
+          "end_token": 46,
+          "start_char": 140,
+          "end_char": 316,
+          "text": "physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics",
+          "matched_terms": [
+            "general",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.45599999999999996,
+          "token_count": 25
+        }
+      ],
+      "prompt": "Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.\n\nContext:\nalbert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern\nphysics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics\n\nQuestion: Which scientist developed the theory of general relativity?\nAnswer:"
+    },
+    {
+      "method": "Fixed-Size",
+      "chunk_limit": 128,
+      "context_budget": 512,
+      "evidence_recall": 1.0,
+      "precision": 0.5434782608695652,
+      "completeness": 1,
+      "context_tokens": 46,
+      "exact_match": 1.0,
+      "answer_f1": 1.0,
+      "no_query_match": false,
+      "preprocessing_ms": 0.02610099909361452,
+      "retrieval_ms": 0.023779997718520463,
+      "prediction": "Albert Einstein",
+      "generation_status": "complete",
+      "generation_error": null,
+      "selected_spans": [
+        {
+          "document_id": 0,
+          "start_token": 0,
+          "end_token": 46,
+          "start_char": 0,
+          "end_char": 316,
+          "text": "albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics",
+          "matched_terms": [
+            "developed",
+            "general",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.5991304347826086,
+          "token_count": 46
+        }
+      ],
+      "prompt": "Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.\n\nContext:\nalbert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics\n\nQuestion: Which scientist developed the theory of general relativity?\nAnswer:"
+    },
+    {
+      "method": "Adaptive-Chunking",
+      "chunk_limit": 128,
+      "context_budget": 512,
+      "evidence_recall": 1.0,
+      "precision": 0.5434782608695652,
+      "completeness": 1,
+      "context_tokens": 46,
+      "exact_match": 1.0,
+      "answer_f1": 1.0,
+      "no_query_match": false,
+      "preprocessing_ms": 2454.0770160092507,
+      "retrieval_ms": 0.02728999243117869,
+      "prediction": "Albert Einstein",
+      "generation_status": "complete",
+      "generation_error": null,
+      "selected_spans": [
+        {
+          "document_id": 0,
+          "start_token": 0,
+          "end_token": 46,
+          "start_char": 0,
+          "end_char": 316,
+          "text": "albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics",
+          "matched_terms": [
+            "developed",
+            "general",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.5991304347826086,
+          "token_count": 46
+        }
+      ],
+      "prompt": "Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.\n\nContext:\nalbert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics\n\nQuestion: Which scientist developed the theory of general relativity?\nAnswer:"
+    },
+    {
+      "method": "Query-Anchored",
+      "chunk_limit": 128,
+      "context_budget": 1024,
+      "evidence_recall": 1.0,
+      "precision": 0.5434782608695652,
+      "completeness": 1,
+      "context_tokens": 46,
+      "exact_match": 1.0,
+      "answer_f1": 1.0,
+      "no_query_match": false,
+      "preprocessing_ms": 0.0,
+      "retrieval_ms": 0.11275199358351529,
+      "prediction": "Albert Einstein",
+      "generation_status": "complete",
+      "generation_error": null,
+      "selected_spans": [
+        {
+          "document_id": 0,
+          "start_token": 0,
+          "end_token": 21,
+          "start_char": 0,
+          "end_char": 139,
+          "text": "albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern",
+          "matched_terms": [
+            "developed",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.46285714285714286,
+          "token_count": 21
+        },
+        {
+          "document_id": 0,
+          "start_token": 21,
+          "end_token": 46,
+          "start_char": 140,
+          "end_char": 316,
+          "text": "physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics",
+          "matched_terms": [
+            "general",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.45599999999999996,
+          "token_count": 25
+        }
+      ],
+      "prompt": "Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.\n\nContext:\nalbert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern\nphysics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics\n\nQuestion: Which scientist developed the theory of general relativity?\nAnswer:"
+    },
+    {
+      "method": "Fixed-Size",
+      "chunk_limit": 128,
+      "context_budget": 1024,
+      "evidence_recall": 1.0,
+      "precision": 0.5434782608695652,
+      "completeness": 1,
+      "context_tokens": 46,
+      "exact_match": 1.0,
+      "answer_f1": 1.0,
+      "no_query_match": false,
+      "preprocessing_ms": 0.01906100078485906,
+      "retrieval_ms": 0.01361999602522701,
+      "prediction": "Albert Einstein",
+      "generation_status": "complete",
+      "generation_error": null,
+      "selected_spans": [
+        {
+          "document_id": 0,
+          "start_token": 0,
+          "end_token": 46,
+          "start_char": 0,
+          "end_char": 316,
+          "text": "albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics",
+          "matched_terms": [
+            "developed",
+            "general",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.5991304347826086,
+          "token_count": 46
+        }
+      ],
+      "prompt": "Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.\n\nContext:\nalbert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics\n\nQuestion: Which scientist developed the theory of general relativity?\nAnswer:"
+    },
+    {
+      "method": "Adaptive-Chunking",
+      "chunk_limit": 128,
+      "context_budget": 1024,
+      "evidence_recall": 1.0,
+      "precision": 0.5434782608695652,
+      "completeness": 1,
+      "context_tokens": 46,
+      "exact_match": 1.0,
+      "answer_f1": 1.0,
+      "no_query_match": false,
+      "preprocessing_ms": 0.006560992915183306,
+      "retrieval_ms": 0.012200005585327744,
+      "prediction": "Albert Einstein",
+      "generation_status": "complete",
+      "generation_error": null,
+      "selected_spans": [
+        {
+          "document_id": 0,
+          "start_token": 0,
+          "end_token": 46,
+          "start_char": 0,
+          "end_char": 316,
+          "text": "albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics",
+          "matched_terms": [
+            "developed",
+            "general",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.5991304347826086,
+          "token_count": 46
+        }
+      ],
+      "prompt": "Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.\n\nContext:\nalbert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics\n\nQuestion: Which scientist developed the theory of general relativity?\nAnswer:"
+    },
+    {
+      "method": "Query-Anchored",
+      "chunk_limit": 256,
+      "context_budget": 512,
+      "evidence_recall": 1.0,
+      "precision": 0.5434782608695652,
+      "completeness": 1,
+      "context_tokens": 46,
+      "exact_match": 1.0,
+      "answer_f1": 1.0,
+      "no_query_match": false,
+      "preprocessing_ms": 0.0,
+      "retrieval_ms": 0.08389100548811257,
+      "prediction": "Albert Einstein",
+      "generation_status": "complete",
+      "generation_error": null,
+      "selected_spans": [
+        {
+          "document_id": 0,
+          "start_token": 0,
+          "end_token": 21,
+          "start_char": 0,
+          "end_char": 139,
+          "text": "albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern",
+          "matched_terms": [
+            "developed",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.46285714285714286,
+          "token_count": 21
+        },
+        {
+          "document_id": 0,
+          "start_token": 21,
+          "end_token": 46,
+          "start_char": 140,
+          "end_char": 316,
+          "text": "physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics",
+          "matched_terms": [
+            "general",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.45599999999999996,
+          "token_count": 25
+        }
+      ],
+      "prompt": "Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.\n\nContext:\nalbert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern\nphysics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics\n\nQuestion: Which scientist developed the theory of general relativity?\nAnswer:"
+    },
+    {
+      "method": "Fixed-Size",
+      "chunk_limit": 256,
+      "context_budget": 512,
+      "evidence_recall": 1.0,
+      "precision": 0.5434782608695652,
+      "completeness": 1,
+      "context_tokens": 46,
+      "exact_match": 1.0,
+      "answer_f1": 1.0,
+      "no_query_match": false,
+      "preprocessing_ms": 0.01768999209161848,
+      "retrieval_ms": 0.012869990314356983,
+      "prediction": "Albert Einstein",
+      "generation_status": "complete",
+      "generation_error": null,
+      "selected_spans": [
+        {
+          "document_id": 0,
+          "start_token": 0,
+          "end_token": 46,
+          "start_char": 0,
+          "end_char": 316,
+          "text": "albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics",
+          "matched_terms": [
+            "developed",
+            "general",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.5991304347826086,
+          "token_count": 46
+        }
+      ],
+      "prompt": "Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.\n\nContext:\nalbert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics\n\nQuestion: Which scientist developed the theory of general relativity?\nAnswer:"
+    },
+    {
+      "method": "Adaptive-Chunking",
+      "chunk_limit": 256,
+      "context_budget": 512,
+      "evidence_recall": 1.0,
+      "precision": 0.5434782608695652,
+      "completeness": 1,
+      "context_tokens": 46,
+      "exact_match": 1.0,
+      "answer_f1": 1.0,
+      "no_query_match": false,
+      "preprocessing_ms": 0.5772989970864728,
+      "retrieval_ms": 0.018060003640130162,
+      "prediction": "Albert Einstein",
+      "generation_status": "complete",
+      "generation_error": null,
+      "selected_spans": [
+        {
+          "document_id": 0,
+          "start_token": 0,
+          "end_token": 46,
+          "start_char": 0,
+          "end_char": 316,
+          "text": "albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics",
+          "matched_terms": [
+            "developed",
+            "general",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.5991304347826086,
+          "token_count": 46
+        }
+      ],
+      "prompt": "Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.\n\nContext:\nalbert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics\n\nQuestion: Which scientist developed the theory of general relativity?\nAnswer:"
+    },
+    {
+      "method": "Query-Anchored",
+      "chunk_limit": 256,
+      "context_budget": 1024,
+      "evidence_recall": 1.0,
+      "precision": 0.5434782608695652,
+      "completeness": 1,
+      "context_tokens": 46,
+      "exact_match": 1.0,
+      "answer_f1": 1.0,
+      "no_query_match": false,
+      "preprocessing_ms": 0.0,
+      "retrieval_ms": 0.08933100616559386,
+      "prediction": "Albert Einstein",
+      "generation_status": "complete",
+      "generation_error": null,
+      "selected_spans": [
+        {
+          "document_id": 0,
+          "start_token": 0,
+          "end_token": 21,
+          "start_char": 0,
+          "end_char": 139,
+          "text": "albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern",
+          "matched_terms": [
+            "developed",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.46285714285714286,
+          "token_count": 21
+        },
+        {
+          "document_id": 0,
+          "start_token": 21,
+          "end_token": 46,
+          "start_char": 140,
+          "end_char": 316,
+          "text": "physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics",
+          "matched_terms": [
+            "general",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.45599999999999996,
+          "token_count": 25
+        }
+      ],
+      "prompt": "Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.\n\nContext:\nalbert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern\nphysics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics\n\nQuestion: Which scientist developed the theory of general relativity?\nAnswer:"
+    },
+    {
+      "method": "Fixed-Size",
+      "chunk_limit": 256,
+      "context_budget": 1024,
+      "evidence_recall": 1.0,
+      "precision": 0.5434782608695652,
+      "completeness": 1,
+      "context_tokens": 46,
+      "exact_match": 1.0,
+      "answer_f1": 1.0,
+      "no_query_match": false,
+      "preprocessing_ms": 0.017669997760094702,
+      "retrieval_ms": 0.012940014130435884,
+      "prediction": "Albert Einstein",
+      "generation_status": "complete",
+      "generation_error": null,
+      "selected_spans": [
+        {
+          "document_id": 0,
+          "start_token": 0,
+          "end_token": 46,
+          "start_char": 0,
+          "end_char": 316,
+          "text": "albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics",
+          "matched_terms": [
+            "developed",
+            "general",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.5991304347826086,
+          "token_count": 46
+        }
+      ],
+      "prompt": "Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.\n\nContext:\nalbert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics\n\nQuestion: Which scientist developed the theory of general relativity?\nAnswer:"
+    },
+    {
+      "method": "Adaptive-Chunking",
+      "chunk_limit": 256,
+      "context_budget": 1024,
+      "evidence_recall": 1.0,
+      "precision": 0.5434782608695652,
+      "completeness": 1,
+      "context_tokens": 46,
+      "exact_match": 1.0,
+      "answer_f1": 1.0,
+      "no_query_match": false,
+      "preprocessing_ms": 0.004289991920813918,
+      "retrieval_ms": 0.011069991160184145,
+      "prediction": "Albert Einstein",
+      "generation_status": "complete",
+      "generation_error": null,
+      "selected_spans": [
+        {
+          "document_id": 0,
+          "start_token": 0,
+          "end_token": 46,
+          "start_char": 0,
+          "end_char": 316,
+          "text": "albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics",
+          "matched_terms": [
+            "developed",
+            "general",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.5991304347826086,
+          "token_count": 46
+        }
+      ],
+      "prompt": "Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.\n\nContext:\nalbert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics\n\nQuestion: Which scientist developed the theory of general relativity?\nAnswer:"
+    },
+    {
+      "method": "Query-Anchored",
+      "chunk_limit": 512,
+      "context_budget": 512,
+      "evidence_recall": 1.0,
+      "precision": 0.5434782608695652,
+      "completeness": 1,
+      "context_tokens": 46,
+      "exact_match": 1.0,
+      "answer_f1": 1.0,
+      "no_query_match": false,
+      "preprocessing_ms": 0.0,
+      "retrieval_ms": 0.08018100925255567,
+      "prediction": "Albert Einstein",
+      "generation_status": "complete",
+      "generation_error": null,
+      "selected_spans": [
+        {
+          "document_id": 0,
+          "start_token": 0,
+          "end_token": 21,
+          "start_char": 0,
+          "end_char": 139,
+          "text": "albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern",
+          "matched_terms": [
+            "developed",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.46285714285714286,
+          "token_count": 21
+        },
+        {
+          "document_id": 0,
+          "start_token": 21,
+          "end_token": 46,
+          "start_char": 140,
+          "end_char": 316,
+          "text": "physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics",
+          "matched_terms": [
+            "general",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.45599999999999996,
+          "token_count": 25
+        }
+      ],
+      "prompt": "Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.\n\nContext:\nalbert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern\nphysics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics\n\nQuestion: Which scientist developed the theory of general relativity?\nAnswer:"
+    },
+    {
+      "method": "Fixed-Size",
+      "chunk_limit": 512,
+      "context_budget": 512,
+      "evidence_recall": 1.0,
+      "precision": 0.5434782608695652,
+      "completeness": 1,
+      "context_tokens": 46,
+      "exact_match": 1.0,
+      "answer_f1": 1.0,
+      "no_query_match": false,
+      "preprocessing_ms": 0.016991005395539105,
+      "retrieval_ms": 0.011690004612319171,
+      "prediction": "Albert Einstein",
+      "generation_status": "complete",
+      "generation_error": null,
+      "selected_spans": [
+        {
+          "document_id": 0,
+          "start_token": 0,
+          "end_token": 46,
+          "start_char": 0,
+          "end_char": 316,
+          "text": "albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics",
+          "matched_terms": [
+            "developed",
+            "general",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.5991304347826086,
+          "token_count": 46
+        }
+      ],
+      "prompt": "Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.\n\nContext:\nalbert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics\n\nQuestion: Which scientist developed the theory of general relativity?\nAnswer:"
+    },
+    {
+      "method": "Adaptive-Chunking",
+      "chunk_limit": 512,
+      "context_budget": 512,
+      "evidence_recall": 1.0,
+      "precision": 0.5434782608695652,
+      "completeness": 1,
+      "context_tokens": 46,
+      "exact_match": 1.0,
+      "answer_f1": 1.0,
+      "no_query_match": false,
+      "preprocessing_ms": 0.5496489902725443,
+      "retrieval_ms": 0.017559999832883477,
+      "prediction": "Albert Einstein",
+      "generation_status": "complete",
+      "generation_error": null,
+      "selected_spans": [
+        {
+          "document_id": 0,
+          "start_token": 0,
+          "end_token": 46,
+          "start_char": 0,
+          "end_char": 316,
+          "text": "albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics",
+          "matched_terms": [
+            "developed",
+            "general",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.5991304347826086,
+          "token_count": 46
+        }
+      ],
+      "prompt": "Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.\n\nContext:\nalbert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics\n\nQuestion: Which scientist developed the theory of general relativity?\nAnswer:"
+    },
+    {
+      "method": "Query-Anchored",
+      "chunk_limit": 512,
+      "context_budget": 1024,
+      "evidence_recall": 1.0,
+      "precision": 0.5434782608695652,
+      "completeness": 1,
+      "context_tokens": 46,
+      "exact_match": 1.0,
+      "answer_f1": 1.0,
+      "no_query_match": false,
+      "preprocessing_ms": 0.0,
+      "retrieval_ms": 0.08789100684225559,
+      "prediction": "Albert Einstein",
+      "generation_status": "complete",
+      "generation_error": null,
+      "selected_spans": [
+        {
+          "document_id": 0,
+          "start_token": 0,
+          "end_token": 21,
+          "start_char": 0,
+          "end_char": 139,
+          "text": "albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern",
+          "matched_terms": [
+            "developed",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.46285714285714286,
+          "token_count": 21
+        },
+        {
+          "document_id": 0,
+          "start_token": 21,
+          "end_token": 46,
+          "start_char": 140,
+          "end_char": 316,
+          "text": "physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics",
+          "matched_terms": [
+            "general",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.45599999999999996,
+          "token_count": 25
+        }
+      ],
+      "prompt": "Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.\n\nContext:\nalbert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern\nphysics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics\n\nQuestion: Which scientist developed the theory of general relativity?\nAnswer:"
+    },
+    {
+      "method": "Fixed-Size",
+      "chunk_limit": 512,
+      "context_budget": 1024,
+      "evidence_recall": 1.0,
+      "precision": 0.5434782608695652,
+      "completeness": 1,
+      "context_tokens": 46,
+      "exact_match": 1.0,
+      "answer_f1": 1.0,
+      "no_query_match": false,
+      "preprocessing_ms": 0.017629994545131922,
+      "retrieval_ms": 0.012329997844062746,
+      "prediction": "Albert Einstein",
+      "generation_status": "complete",
+      "generation_error": null,
+      "selected_spans": [
+        {
+          "document_id": 0,
+          "start_token": 0,
+          "end_token": 46,
+          "start_char": 0,
+          "end_char": 316,
+          "text": "albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics",
+          "matched_terms": [
+            "developed",
+            "general",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.5991304347826086,
+          "token_count": 46
+        }
+      ],
+      "prompt": "Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.\n\nContext:\nalbert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics\n\nQuestion: Which scientist developed the theory of general relativity?\nAnswer:"
+    },
+    {
+      "method": "Adaptive-Chunking",
+      "chunk_limit": 512,
+      "context_budget": 1024,
+      "evidence_recall": 1.0,
+      "precision": 0.5434782608695652,
+      "completeness": 1,
+      "context_tokens": 46,
+      "exact_match": 1.0,
+      "answer_f1": 1.0,
+      "no_query_match": false,
+      "preprocessing_ms": 0.003979992470704019,
+      "retrieval_ms": 0.010510004358366132,
+      "prediction": "Albert Einstein",
+      "generation_status": "complete",
+      "generation_error": null,
+      "selected_spans": [
+        {
+          "document_id": 0,
+          "start_token": 0,
+          "end_token": 46,
+          "start_char": 0,
+          "end_char": 316,
+          "text": "albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics",
+          "matched_terms": [
+            "developed",
+            "general",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.5991304347826086,
+          "token_count": 46
+        }
+      ],
+      "prompt": "Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.\n\nContext:\nalbert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics\n\nQuestion: Which scientist developed the theory of general relativity?\nAnswer:"
+    },
+    {
+      "method": "Query-Anchored",
+      "chunk_limit": 32,
+      "context_budget": 64,
+      "evidence_recall": 1.0,
+      "precision": 0.5434782608695652,
+      "completeness": 1,
+      "context_tokens": 46,
+      "exact_match": 1.0,
+      "answer_f1": 1.0,
+      "no_query_match": false,
+      "preprocessing_ms": 0.0,
+      "retrieval_ms": 0.07764199108351022,
+      "prediction": "Albert Einstein",
+      "generation_status": "complete",
+      "generation_error": null,
+      "selected_spans": [
+        {
+          "document_id": 0,
+          "start_token": 0,
+          "end_token": 21,
+          "start_char": 0,
+          "end_char": 139,
+          "text": "albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern",
+          "matched_terms": [
+            "developed",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.46285714285714286,
+          "token_count": 21
+        },
+        {
+          "document_id": 0,
+          "start_token": 21,
+          "end_token": 46,
+          "start_char": 140,
+          "end_char": 316,
+          "text": "physics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics",
+          "matched_terms": [
+            "general",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.45599999999999996,
+          "token_count": 25
+        }
+      ],
+      "prompt": "Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.\n\nContext:\nalbert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern\nphysics. in 1915, einstein completed the theory of general relativity, which describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics\n\nQuestion: Which scientist developed the theory of general relativity?\nAnswer:"
+    },
+    {
+      "method": "Fixed-Size",
+      "chunk_limit": 32,
+      "context_budget": 64,
+      "evidence_recall": 1.0,
+      "precision": 0.5434782608695652,
+      "completeness": 1,
+      "context_tokens": 46,
+      "exact_match": 1.0,
+      "answer_f1": 1.0,
+      "no_query_match": false,
+      "preprocessing_ms": 0.017389989807270467,
+      "retrieval_ms": 0.01558999065309763,
+      "prediction": "Albert Einstein",
+      "generation_status": "complete",
+      "generation_error": null,
+      "selected_spans": [
+        {
+          "document_id": 0,
+          "start_token": 0,
+          "end_token": 32,
+          "start_char": 0,
+          "end_char": 216,
+          "text": "albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which",
+          "matched_terms": [
+            "developed",
+            "general",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.61625,
+          "token_count": 32
+        },
+        {
+          "document_id": 0,
+          "start_token": 32,
+          "end_token": 46,
+          "start_char": 217,
+          "end_char": 316,
+          "text": "describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics",
+          "matched_terms": [],
+          "relevance_score": 0.0,
+          "token_count": 14
+        }
+      ],
+      "prompt": "Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.\n\nContext:\nalbert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which\ndescribes gravity as the curvature of spacetime. his research also contributed to quantum mechanics\n\nQuestion: Which scientist developed the theory of general relativity?\nAnswer:"
+    },
+    {
+      "method": "Adaptive-Chunking",
+      "chunk_limit": 32,
+      "context_budget": 64,
+      "evidence_recall": 1.0,
+      "precision": 0.5434782608695652,
+      "completeness": 1,
+      "context_tokens": 46,
+      "exact_match": 1.0,
+      "answer_f1": 1.0,
+      "no_query_match": false,
+      "preprocessing_ms": 1859.5431150024524,
+      "retrieval_ms": 0.0318609963869676,
+      "prediction": "Albert Einstein",
+      "generation_status": "complete",
+      "generation_error": null,
+      "selected_spans": [
+        {
+          "document_id": 0,
+          "start_token": 0,
+          "end_token": 32,
+          "start_char": 0,
+          "end_char": 216,
+          "text": "albert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which",
+          "matched_terms": [
+            "developed",
+            "general",
+            "relativity",
+            "theory"
+          ],
+          "relevance_score": 0.61625,
+          "token_count": 32
+        },
+        {
+          "document_id": 0,
+          "start_token": 32,
+          "end_token": 46,
+          "start_char": 217,
+          "end_char": 316,
+          "text": "describes gravity as the curvature of spacetime. his research also contributed to quantum mechanics",
+          "matched_terms": [],
+          "relevance_score": 0.0,
+          "token_count": 14
+        }
+      ],
+      "prompt": "Answer the question using only the context. Return only the short answer, without explanation. If the context does not answer it, return UNKNOWN.\n\nContext:\nalbert einstein was a german-born theoretical physicist. he developed the theory of special relativity in 1905. his work transformed modern physics. in 1915, einstein completed the theory of general relativity, which\ndescribes gravity as the curvature of spacetime. his research also contributed to quantum mechanics\n\nQuestion: Which scientist developed the theory of general relativity?\nAnswer:"
+    }
+  ]
+}

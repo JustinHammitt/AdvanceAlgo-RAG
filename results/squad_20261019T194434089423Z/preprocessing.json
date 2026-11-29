@@ -1,0 +1,362 @@
+[
+  {
+    "title": "Super_Bowl_50",
+    "chunk_limit": 128,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 1.9433310080785304
+  },
+  {
+    "title": "Super_Bowl_50",
+    "chunk_limit": 128,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 4.083175997948274
+  },
+  {
+    "title": "Super_Bowl_50",
+    "chunk_limit": 256,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 1.8590599938761443
+  },
+  {
+    "title": "Super_Bowl_50",
+    "chunk_limit": 256,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 4.092215996934101
+  },
+  {
+    "title": "Super_Bowl_50",
+    "chunk_limit": 512,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 1.7692589899525046
+  },
+  {
+    "title": "Super_Bowl_50",
+    "chunk_limit": 512,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 4.222457995638251
+  },
+  {
+    "title": "Computational_complexity_theory",
+    "chunk_limit": 128,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 2.031622003414668
+  },
+  {
+    "title": "Computational_complexity_theory",
+    "chunk_limit": 128,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 3.404825009056367
+  },
+  {
+    "title": "Computational_complexity_theory",
+    "chunk_limit": 256,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 1.3663019926752895
+  },
+  {
+    "title": "Computational_complexity_theory",
+    "chunk_limit": 256,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 3.3433229982620105
+  },
+  {
+    "title": "Computational_complexity_theory",
+    "chunk_limit": 512,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 1.3017709861742333
+  },
+  {
+    "title": "Computational_complexity_theory",
+    "chunk_limit": 512,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 3.2985829893732443
+  },
+  {
+    "title": "Amazon_rainforest",
+    "chunk_limit": 128,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 0.9826230088947341
+  },
+  {
+    "title": "Amazon_rainforest",
+    "chunk_limit": 128,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 2.008428011322394
+  },
+  {
+    "title": "Amazon_rainforest",
+    "chunk_limit": 256,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 0.6397010001819581
+  },
+  {
+    "title": "Amazon_rainforest",
+    "chunk_limit": 256,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 1.9904960063286126
+  },
+  {
+    "title": "Amazon_rainforest",
+    "chunk_limit": 512,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 0.6938430014997721
+  },
+  {
+    "title": "Amazon_rainforest",
+    "chunk_limit": 512,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 1.6800770099507645
+  },
+  {
+    "title": "Geology",
+    "chunk_limit": 128,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 1.1923830024898052
+  },
+  {
+    "title": "Geology",
+    "chunk_limit": 128,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 2.5704610015964136
+  },
+  {
+    "title": "Geology",
+    "chunk_limit": 256,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 0.8158819982782006
+  },
+  {
+    "title": "Geology",
+    "chunk_limit": 256,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 2.3138840042520314
+  },
+  {
+    "title": "Geology",
+    "chunk_limit": 512,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 0.8704950014362112
+  },
+  {
+    "title": "Geology",
+    "chunk_limit": 512,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 3.1240270036505535
+  },
+  {
+    "title": "Fresno,_California",
+    "chunk_limit": 128,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 1.3670040061697364
+  },
+  {
+    "title": "Fresno,_California",
+    "chunk_limit": 128,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 3.003453995916061
+  },
+  {
+    "title": "Fresno,_California",
+    "chunk_limit": 256,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 1.102597001590766
+  },
+  {
+    "title": "Fresno,_California",
+    "chunk_limit": 256,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 2.936010991106741
+  },
+  {
+    "title": "Fresno,_California",
+    "chunk_limit": 512,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 1.0713060037232935
+  },
+  {
+    "title": "Fresno,_California",
+    "chunk_limit": 512,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 25.76064299501013
+  },
+  {
+    "title": "French_and_Indian_War",
+    "chunk_limit": 128,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 2.3143600119510666
+  },
+  {
+    "title": "French_and_Indian_War",
+    "chunk_limit": 128,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 4.242040988174267
+  },
+  {
+    "title": "French_and_Indian_War",
+    "chunk_limit": 256,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 1.7757190071279183
+  },
+  {
+    "title": "French_and_Indian_War",
+    "chunk_limit": 256,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 4.165869002463296
+  },
+  {
+    "title": "French_and_Indian_War",
+    "chunk_limit": 512,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 1.6987260023597628
+  },
+  {
+    "title": "French_and_Indian_War",
+    "chunk_limit": 512,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 4.183040000498295
+  },
+  {
+    "title": "Construction",
+    "chunk_limit": 128,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 0.9901899902615696
+  },
+  {
+    "title": "Construction",
+    "chunk_limit": 128,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 2.0878329960396513
+  },
+  {
+    "title": "Construction",
+    "chunk_limit": 256,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 0.680034005199559
+  },
+  {
+    "title": "Construction",
+    "chunk_limit": 256,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 1.8827379972208291
+  },
+  {
+    "title": "Construction",
+    "chunk_limit": 512,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 0.6831639911979437
+  },
+  {
+    "title": "Construction",
+    "chunk_limit": 512,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 1.7047950095729902
+  },
+  {
+    "title": "Civil_disobedience",
+    "chunk_limit": 128,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 1.2843659933423623
+  },
+  {
+    "title": "Civil_disobedience",
+    "chunk_limit": 128,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 2.928139001596719
+  },
+  {
+    "title": "Civil_disobedience",
+    "chunk_limit": 256,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 1.0007789969677106
+  },
+  {
+    "title": "Civil_disobedience",
+    "chunk_limit": 256,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 2.691322995815426
+  },
+  {
+    "title": "Civil_disobedience",
+    "chunk_limit": 512,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 0.9886500047286972
+  },
+  {
+    "title": "Civil_disobedience",
+    "chunk_limit": 512,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 2.6193130033789203
+  },
+  {
+    "title": "Private_school",
+    "chunk_limit": 128,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 1.1819229985121638
+  },
+  {
+    "title": "Private_school",
+    "chunk_limit": 128,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 2.6909729931503534
+  },
+  {
+    "title": "Private_school",
+    "chunk_limit": 256,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 0.8821480005281046
+  },
+  {
+    "title": "Private_school",
+    "chunk_limit": 256,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 2.3697370052104816
+  },
+  {
+    "title": "Private_school",
+    "chunk_limit": 512,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 0.8788679988356307
+  },
+  {
+    "title": "Private_school",
+    "chunk_limit": 512,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 2.263044996652752
+  },
+  {
+    "title": "Chloroplast",
+    "chunk_limit": 128,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 2.7443620056146756
+  },
+  {
+    "title": "Chloroplast",
+    "chunk_limit": 128,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 5.495382996741682
+  },
+  {
+    "title": "Chloroplast",
+    "chunk_limit": 256,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 2.2816590062575415
+  },
+  {
+    "title": "Chloroplast",
+    "chunk_limit": 256,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 5.110423997393809
+  },
+  {
+    "title": "Chloroplast",
+    "chunk_limit": 512,
+    "method": "Fixed-Size",
+    "preprocessing_ms": 2.2258380049606785
+  },
+  {
+    "title": "Chloroplast",
+    "chunk_limit": 512,
+    "method": "Sentence-Adaptive",
+    "preprocessing_ms": 5.0551210006233305
+  }
+]
